@@ -1,0 +1,47 @@
+\section{Related Work}
+\label{sec:related}
+
+Our work sits at the intersection of three literatures: Bayesian hypothesis testing, equivalence /
+interval-null testing, and AI alignment evaluation.
+
+\para{Quantifying evidence for a null.} Frequentist NHST cannot support a null: a non-significant
+$p$ conflates a true null, insufficient power, and a small-but-real effect. Bayes factors promise
+to quantify evidence \emph{for} a null, but \citet{smithson2019bayes} proves a sharp caveat. In the
+small-effect / large-$n$ regime---exactly that of alignment evaluations---a large Bayes factor
+favouring a \emph{point} null versus a \emph{vague} alternative can co-occur, for the same data,
+with Bayes factors favouring \emph{specific} alternatives (``Lindley cases''). His recommended fix,
+which we adopt directly, is to define a ROPE around zero and examine the evidence as a function of
+the alternative, concluding ``genuine robustness'' only when the support region containing zero lies
+\emph{entirely inside} the ROPE. \citet{johnson2022bff} make this practical with Bayes-factor
+functions (the Bayes factor as a function of a standardised effect size), which visually separate an
+informative null from an uninformative, underpowered one. \citet{robert2015demise} supplies the
+adversarial view---Bayes factors are prior-sensitive---motivating our sensitivity analysis. Unlike
+this line of work, which is methodological and demonstrated on continuous psychology data, we build
+a deployable three-way diagnostic and validate it on alignment-shaped binomial data.
+
+\para{Equivalence and interval-null testing.} \citet{lakens2018tost} introduces two one-sided tests
+(TOST) and the smallest effect size of interest (SESOI) that defines a ROPE width; this is the
+\emph{fair} frequentist comparator for ``absence of effect,'' not naive NHST, and we benchmark
+against it throughout. \citet{kruschke2018rope} formalises the Bayesian ROPE\,+\,HDI decision rule
+we generalise from a two-way (accept/reject) to a three-way (robust / real / inconclusive) verdict.
+Work connecting Bayes factors and ROPE decisions~\citep{kruschke2018rope} guides our choice between
+an interval-null Bayes factor and a ROPE-on-posterior rule; we use both, the Bayes factor as a
+graded evidence axis and the HDI-vs-ROPE relation as the decision. Building on these, we add the
+explicit \regC (insensitive-design) verdict that neither TOST nor a binary ROPE rule names directly.
+
+\para{Calibration and Bayesian workflow.} A method can be accurate on average yet miscalibrated.
+\citet{schad2021workflow} lay out a principled Bayesian workflow---prior predictive checks, SBC,
+sensitivity analysis---and SBC for Bayes-factor null tests has been demonstrated on continuous
+data~\citep{schad2021workflow}. We run the first such calibration on alignment-shaped binomial
+(per-behaviour) data, the regime our diagnostic actually operates in.
+
+\para{AI alignment evaluation.} Alignment interventions are routinely tested against behaviours that
+produce small, context-dependent effects. \citet{perez2022discovering} provide model-written
+sycophancy evaluations; \citet{wei2023sycophancy} show a concrete intervention (synthetic data) that
+reduces sycophancy, a prototype of an ``intervention with a possibly-null effect.''
+\citet{chao2024jailbreakbench} release \jbb, whose artifacts give per-behaviour binary jailbreak
+outcomes for many model/attack pairs at $n{=}100$---real binomial data in precisely the underpowered
+regime we study. The nearest bridge to our framing,~\citet{huang2025computational}, casts GenAI
+safety as hypothesis testing in general terms; we make the testing concrete, three-way, calibrated,
+and applied. To our knowledge, no prior work applies formal Bayesian model comparison to triage
+alignment null results into robustness, weak-intervention, and insensitive-design.

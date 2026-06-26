@@ -1,0 +1,97 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{The three regimes}
+\label{sec:regimes}
+
+We frame the interpretation of an observed null as a choice among three competing explanations,
+each defined by a ground-truth data-generating process (\tabref{tab:regimes}). \regA is genuine
+robustness: the true effect lies \emph{inside} the ROPE and $n$ is adequate. \regB is an
+insufficient-but-real intervention: the true effect is small but \emph{outside} the ROPE, with
+adequate $n$. \regC is an insensitive design: a meaningful true effect exists, but $n$ is tiny or
+noise is high, so the experiment cannot resolve it. The central safety concern is that \regC is read
+as \regA---an underpowered study mistaken for a demonstration of robustness.
+
+\begin{table}[t]
+\centering
+\caption{The three regimes that an observed null can arise from. Only the ground-truth generator
+distinguishes them; the observed $p>.05$ does not. ROPE = region of practical equivalence.}
+\label{tab:regimes}
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Regime} & \textbf{Hypothesis} & \textbf{True effect} & \textbf{Design} \\
+\midrule
+\regA & genuine robustness        & inside ROPE              & adequate $n$ \\
+\regB & insufficient strength     & small, outside ROPE      & adequate $n$ \\
+\regC & insensitive design        & meaningful, outside ROPE & tiny $n$ / high noise \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Methods compared}
+\label{sec:methods}
+
+We compare three readings of a null, all implemented in \texttt{src/bayes\_methods.py}.
+
+\para{NHST (the target to beat).} A Welch $t$-test (continuous) or two-proportion $z$-test
+(binomial). It can output ``effect (\regB)'' or ``no effect,'' but has \emph{no mechanism to flag
+\regC}: it cannot represent an insensitive design as a distinct verdict. This is the core blindness
+we expose.
+
+\para{TOST (the fair frequentist comparator).} Two one-sided tests~\citep{lakens2018tost} give a
+genuinely three-way outcome: equivalent (\regA), different (\regB), or inconclusive (\regC). This,
+not naive NHST, is the principled frequentist way to argue for absence of effect, so we treat it as
+the strong baseline.
+
+\para{ROPE\,+\,Bayes factor (ours).} We combine a graded evidence measure with an HDI-vs-ROPE
+decision. For continuous outcomes we use the default JZS Bayes factor (scale $r=0.707$, via
+\texttt{pingouin}); for binomial outcomes an interval-null Beta-Binomial Savage--Dickey Bayes factor
+with Beta$(1,1)$ priors on each rate. We then compute the $95\%$ HDI on the effect (a proportion
+difference or standardised mean difference) and apply the decision rule:
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item $\text{HDI} \subset \text{ROPE}$ $\Rightarrow$ \regA (genuine robustness)---concluded
+        \emph{only} when the estimate is both null \emph{and} precise, per the Smithson guardrail.
+  \item $\text{HDI} \cap \text{ROPE} = \emptyset$ $\Rightarrow$ \regB (real effect resolved).
+  \item HDI straddles a ROPE boundary \emph{and} is wider than the ROPE itself
+        ($\geq 2\cdot\text{rope\_half}$) $\Rightarrow$ \regC (intrinsically unresolved). A $95\%$ HDI
+        wider than the ROPE can never be contained in it, so the design cannot demonstrate
+        equivalence regardless of where it is centred---a pre-specified, first-principles threshold,
+        not tuned on the test data.
+\end{itemize}
+The Bayes factor $\bfa$ is reported alongside the verdict as a continuous evidence axis with
+Jeffreys / Lee--Wagenmakers verbal labels, giving information TOST's binary accept/reject discards.
+
+\para{Settings.} ROPE / SESOI is $\pm0.05$ on a proportion difference (binomial) and $\pm0.10$\,SD
+(continuous), taken from the literature and fixed in advance; $\alpha=0.05$; priors Beta$(1,1)$ on
+rates and JZS scale $r=0.707$. All Bayes factors are analytic or conjugate (no MCMC) for speed and
+stability.
+
+\subsection{Experiments}
+\label{sec:experiments}
+
+\para{Exp 1 --- Simulation with ground truth (primary).} $400$ experiments per cell $\times$ $3$
+regimes $\times$ $2$ outcome types ($2{,}400$ total). Because we know the true regime, we score
+three-way classification accuracy and confusion against the label, with bootstrap $95\%$ confidence
+intervals.
+
+\para{Exp 2 --- SBC calibration.} $1{,}500$ trials at $n\in\{50,200,800\}$. We check rank uniformity
+(Kolmogorov--Smirnov and $\chi^2$) of the binomial difference posterior the ROPE rule depends on.
+
+\para{Exp 3 --- \jbb (real data).} $18$ artifacts of real LLM outputs with per-behaviour binary
+\texttt{jailbroken} outcomes ($n{=}100$); all between-model contrasts under the same attack serve as
+intervention analogues. We focus on the small ($|\text{ASR gap}|\le 0.10$), NHST-non-significant
+contrasts---the cases where the three-way distinction bites.
+
+\para{Exp 4 --- Live LLM (real model).} An anti-sycophancy system-prompt intervention on \gpt via
+OpenRouter, $150$ \citet{perez2022discovering} items $\times$ $2$ conditions ($300$ real API calls,
+temperature $0$). This is a positive control: a genuine effect the diagnostic should flag as \regB.
+
+\para{Exp 5 --- Recommendations and real-data sensitivity.} Required-$n$ curves from simulation; and
+a subsample of the Exp 4 effect to show the \emph{same} real effect degrade from ``detected
+(\regB)'' to ``underpowered (\regC)'' as $n$ shrinks.
+
+\para{Reproducibility.} Python 3.10 with \texttt{pymc}, \texttt{arviz}, \texttt{pingouin},
+\texttt{scipy}, \texttt{statsmodels}, in an isolated \texttt{uv} venv. Seeds are fixed
+($42/2024/99/7/321$); the full pipeline runs CPU-only in roughly $3.5$ minutes for Exp 1 plus under
+a minute each for Exp 2/3/5 and about $47$\,s for the live-LLM run. All code is in \texttt{src/},
+results in \texttt{results/}.

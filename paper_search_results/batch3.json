@@ -1,0 +1,818 @@
+[
+  {
+    "source": "arxiv",
+    "title": "An Application of Computable Distributions to the Semantics of Probabilistic Programs",
+    "authors": [
+      "Daniel Huang",
+      "Greg Morrisett",
+      "Bas Spitters"
+    ],
+    "year": 2018,
+    "arxiv_id": "1806.07966v2",
+    "pdf_url": "https://arxiv.org/pdf/1806.07966v2",
+    "abstract": "In this chapter, we explore how (Type-2) computable distributions can be used to give both (algorithmic) sampling and distributional semantics to probabilistic programs with continuous distributions. Towards this end, we sketch an encoding of computable distributions in a fragment of Haskell and show how topological domains can be used to model the resulting PCF-like language. We also examine the implications that a (Type-2) computable semantics has for implementing conditioning. We hope to draw out the connection between an approach based on (Type-2) computability and ordinary programming throughout the chapter as well as highlight the relation with constructive mathematics (via realizability)."
+  },
+  {
+    "source": "arxiv",
+    "title": "Reactive Probabilistic Programming",
+    "authors": [
+      "Guillaume Baudart",
+      "Louis Mandel",
+      "Eric Atkinson",
+      "Benjamin Sherman",
+      "Marc Pouzet",
+      "Michael Carbin"
+    ],
+    "year": 2019,
+    "arxiv_id": "1908.07563v2",
+    "pdf_url": "https://arxiv.org/pdf/1908.07563v2",
+    "abstract": "Synchronous modeling is at the heart of programming languages like Lustre, Esterel, or Scade used routinely for implementing safety critical control software, e.g., fly-by-wire and engine control in planes. However, to date these languages have had limited modern support for modeling uncertainty -- probabilistic aspects of software's environment or behavior -- even though modeling uncertainty is a primary activity when designing a control system.   In this paper we present ProbZelus the first synchronous probabilistic programming language. ProbZelus conservatively provides the facilities of a synchronous language to write control software, with probabilistic constructs to model uncertainties and perform inference-in-the-loop.   We present the design and implementation of the language. We propose a measure-theoretic semantics of probabilistic stream functions and a simple type discipline to separate deterministic and probabilistic expressions. We demonstrate a semantics-preserving compilation into a first-order functional language that lends itself to a simple presentation of inference algorithms for streaming models. We also redesign the delayed sampling inference algorithm to provide efficient streaming inference. Together with an evaluation on several reactive applications, our results demonstrate that ProbZelus enables the design of reactive probabilistic applications and efficient, bounded memory inference."
+  },
+  {
+    "source": "arxiv",
+    "title": "On the Implementation of the Probabilistic Logic Programming Language ProbLog",
+    "authors": [
+      "Angelika Kimmig",
+      "Bart Demoen",
+      "Luc De Raedt",
+      "V\u00edtor Santos Costa",
+      "Ricardo Rocha"
+    ],
+    "year": 2010,
+    "arxiv_id": "1006.4442v1",
+    "pdf_url": "https://arxiv.org/pdf/1006.4442v1",
+    "abstract": "The past few years have seen a surge of interest in the field of probabilistic logic learning and statistical relational learning. In this endeavor, many probabilistic logics have been developed. ProbLog is a recent probabilistic extension of Prolog motivated by the mining of large biological networks. In ProbLog, facts can be labeled with probabilities. These facts are treated as mutually independent random variables that indicate whether these facts belong to a randomly sampled program. Different kinds of queries can be posed to ProbLog programs. We introduce algorithms that allow the efficient execution of these queries, discuss their implementation on top of the YAP-Prolog system, and evaluate their performance in the context of large networks of biological entities."
+  },
+  {
+    "source": "arxiv",
+    "title": "Compositional Stochastic Modeling and Probabilistic Programming",
+    "authors": [
+      "Eric Mjolsness"
+    ],
+    "year": 2012,
+    "arxiv_id": "1212.0582v1",
+    "pdf_url": "https://arxiv.org/pdf/1212.0582v1",
+    "abstract": "Probabilistic programming is related to a compositional approach to stochastic modeling by switching from discrete to continuous time dynamics. In continuous time, an operator-algebra semantics is available in which processes proceeding in parallel (and possibly interacting) have summed time-evolution operators. From this foundation, algorithms for simulation, inference and model reduction may be systematically derived. The useful consequences are potentially far-reaching in computational science, machine learning and beyond. Hybrid compositional stochastic modeling/probabilistic programming approaches may also be possible."
+  },
+  {
+    "source": "arxiv",
+    "title": "Compiling Stan to Generative Probabilistic Languages and Extension to Deep Probabilistic Programming",
+    "authors": [
+      "Guillaume Baudart",
+      "Javier Burroni",
+      "Martin Hirzel",
+      "Louis Mandel",
+      "Avraham Shinnar"
+    ],
+    "year": 2018,
+    "arxiv_id": "1810.00873v5",
+    "pdf_url": "https://arxiv.org/pdf/1810.00873v5",
+    "abstract": "Stan is a probabilistic programming language that is popular in the statistics community, with a high-level syntax for expressing probabilistic models. Stan differs by nature from generative probabilistic programming languages like Church, Anglican, or Pyro. This paper presents a comprehensive compilation scheme to compile any Stan model to a generative language and proves its correctness. We use our compilation scheme to build two new backends for the Stanc3 compiler targeting Pyro and NumPyro. Experimental results show that the NumPyro backend yields a 2.3x speedup compared to Stan in geometric mean over 26 benchmarks. Building on Pyro we extend Stan with support for explicit variational inference guides and deep probabilistic models. That way, users familiar with Stan get access to new features without having to learn a fundamentally new language."
+  },
+  {
+    "source": "arxiv",
+    "title": "Hamiltonian Monte Carlo for Probabilistic Programs with Discontinuities",
+    "authors": [
+      "Bradley Gram-Hansen",
+      "Yuan Zhou",
+      "Tobias Kohn",
+      "Tom Rainforth",
+      "Hongseok Yang",
+      "Frank Wood"
+    ],
+    "year": 2018,
+    "arxiv_id": "1804.03523v2",
+    "pdf_url": "https://arxiv.org/pdf/1804.03523v2",
+    "abstract": "Hamiltonian Monte Carlo (HMC) is arguably the dominant statistical inference algorithm used in most popular \"first-order differentiable\" Probabilistic Programming Languages (PPLs). However, the fact that HMC uses derivative information causes complications when the target distribution is non-differentiable with respect to one or more of the latent variables. In this paper, we show how to use extensions to HMC to perform inference in probabilistic programs that contain discontinuities. To do this, we design a Simple first-order Probabilistic Programming Language (SPPL) that contains a sufficient set of language restrictions together with a compilation scheme. This enables us to preserve both the statistical and syntactic interpretation of if-else statements in the probabilistic program, within the scope of first-order PPLs. We also provide a corresponding mathematical formalism that ensures any joint density denoted in such a language has a suitably low measure of discontinuities."
+  },
+  {
+    "source": "arxiv",
+    "title": "Explanations as Programs in Probabilistic Logic Programming",
+    "authors": [
+      "Germ\u00e1n Vidal"
+    ],
+    "year": 2022,
+    "arxiv_id": "2210.03021v2",
+    "pdf_url": "https://arxiv.org/pdf/2210.03021v2",
+    "abstract": "The generation of comprehensible explanations is an essential feature of modern artificial intelligence systems. In this work, we consider probabilistic logic programming, an extension of logic programming which can be useful to model domains with relational structure and uncertainty. Essentially, a program specifies a probability distribution over possible worlds (i.e., sets of facts). The notion of explanation is typically associated with that of a world, so that one often looks for the most probable world as well as for the worlds where the query is true. Unfortunately, such explanations exhibit no causal structure. In particular, the chain of inferences required for a specific prediction (represented by a query) is not shown. In this paper, we propose a novel approach where explanations are represented as programs that are generated from a given query by a number of unfolding-like transformations. Here, the chain of inferences that proves a given query is made explicit. Furthermore, the generated explanations are minimal (i.e., contain no irrelevant information) and can be parameterized w.r.t. a specification of visible predicates, so that the user may hide uninteresting details from explanations."
+  },
+  {
+    "source": "arxiv",
+    "title": "Inference Over Programs That Make Predictions",
+    "authors": [
+      "Yura Perov"
+    ],
+    "year": 2018,
+    "arxiv_id": "1810.01190v1",
+    "pdf_url": "https://arxiv.org/pdf/1810.01190v1",
+    "abstract": "This abstract extends on the previous work (arXiv:1407.2646, arXiv:1606.00075) on program induction using probabilistic programming. It describes possible further steps to extend that work, such that, ultimately, automatic probabilistic program synthesis can generalise over any reasonable set of inputs and outputs, in particular in regard to text, image and video data."
+  },
+  {
+    "source": "arxiv",
+    "title": "Optimizing Probabilities in Probabilistic Logic Programs",
+    "authors": [
+      "Damiano Azzolini",
+      "Fabrizio Riguzzi"
+    ],
+    "year": 2021,
+    "arxiv_id": "2108.03095v1",
+    "pdf_url": "https://arxiv.org/pdf/2108.03095v1",
+    "abstract": "Probabilistic Logic Programming is an effective formalism for encoding problems characterized by uncertainty. Some of these problems may require the optimization of probability values subject to constraints among probability distributions of random variables. Here, we introduce a new class of probabilistic logic programs, namely Probabilistic Optimizable Logic Programs, and we provide an effective algorithm to find the best assignment to probabilities of random variables, such that a set of constraints is satisfied and an objective function is optimized. This paper is under consideration for acceptance in Theory and Practice of Logic Programming."
+  },
+  {
+    "source": "arxiv",
+    "title": "Inference and learning in probabilistic logic programs using weighted Boolean formulas",
+    "authors": [
+      "Daan Fierens",
+      "Guy Van den Broeck",
+      "Joris Renkens",
+      "Dimitar Shterionov",
+      "Bernd Gutmann",
+      "Ingo Thon",
+      "Gerda Janssens",
+      "Luc De Raedt"
+    ],
+    "year": 2013,
+    "arxiv_id": "1304.6810v1",
+    "pdf_url": "https://arxiv.org/pdf/1304.6810v1",
+    "abstract": "Probabilistic logic programs are logic programs in which some of the facts are annotated with probabilities. This paper investigates how classical inference and learning tasks known from the graphical model community can be tackled for probabilistic logic programs. Several such tasks such as computing the marginals given evidence and learning from (partial) interpretations have not really been addressed for probabilistic logic programs before.   The first contribution of this paper is a suite of efficient algorithms for various inference tasks. It is based on a conversion of the program and the queries and evidence to a weighted Boolean formula. This allows us to reduce the inference tasks to well-studied tasks such as weighted model counting, which can be solved using state-of-the-art methods known from the graphical model and knowledge compilation literature. The second contribution is an algorithm for parameter estimation in the learning from interpretations setting. The algorithm employs Expectation Maximization, and is built on top of the developed inference algorithms.   The proposed approach is experimentally evaluated. The results show that the inference algorithms improve upon the state-of-the-art in probabilistic logic programming and that it is indeed possible to learn the parameters of a probabilistic logic program from interpretations."
+  },
+  {
+    "source": "arxiv",
+    "title": "Probabilistic Answer Set Programming with Discrete and Continuous Random Variables",
+    "authors": [
+      "Damiano Azzolini",
+      "Fabrizio Riguzzi"
+    ],
+    "year": 2024,
+    "arxiv_id": "2409.20274v1",
+    "pdf_url": "https://arxiv.org/pdf/2409.20274v1",
+    "abstract": "Probabilistic Answer Set Programming under the credal semantics (PASP) extends Answer Set Programming with probabilistic facts that represent uncertain information. The probabilistic facts are discrete with Bernoulli distributions. However, several real-world scenarios require a combination of both discrete and continuous random variables. In this paper, we extend the PASP framework to support continuous random variables and propose Hybrid Probabilistic Answer Set Programming (HPASP). Moreover, we discuss, implement, and assess the performance of two exact algorithms based on projected answer set enumeration and knowledge compilation and two approximate algorithms based on sampling. Empirical results, also in line with known theoretical results, show that exact inference is feasible only for small instances, but knowledge compilation has a huge positive impact on the performance. Sampling allows handling larger instances, but sometimes requires an increasing amount of memory. Under consideration in Theory and Practice of Logic Programming (TPLP)."
+  },
+  {
+    "source": "arxiv",
+    "title": "Papers presented at the 32nd International Conference on Logic Programming (ICLP 2016)",
+    "authors": [
+      "Manuel Carro",
+      "Andy King"
+    ],
+    "year": 2016,
+    "arxiv_id": "1608.05440v1",
+    "pdf_url": "https://arxiv.org/pdf/1608.05440v1",
+    "abstract": "This is the list of the full papers accepted for presentation at the 32nd International Conference on Logic Programming, New York City, USA, October 18-21, 2016.   In addition to the main conference itself, ICLP hosted four pre-conference workshops, the Autumn School on Logic Programing, and a Doctoral Consortium.   The final versions of the full papers will be published in a special issue of the journal Theory and Practice of Logic Programming (TPLP). We received eighty eight abstract submissions, of which twenty seven papers were accepted for publication as TPLP rapid communications.   Papers deemed of sufficiently high quality to be presented as the conference, but not enough to be appear in TPLP, will be published as Technical Communications in the OASIcs series. Fifteen papers fell into this category."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Bayesian workflow for disease transmission modeling in Stan",
+    "authors": [
+      "L\u00e9o Grinsztajn",
+      "Elizaveta Semenova",
+      "Charles C. Margossian",
+      "J. Riou"
+    ],
+    "year": 2020,
+    "arxiv_id": "2006.02985",
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sim.9164",
+    "citations": 84,
+    "abstract": "This tutorial shows how to build, fit, and criticize disease transmission models in Stan, and should be useful to researchers interested in modeling the severe acute respiratory syndrome coronavirus 2 (SARS\u2010CoV\u20102) pandemic and other infectious diseases in a Bayesian framework. Bayesian modeling provides a principled way to quantify uncertainty and incorporate both data and prior knowledge into the model estimates. Stan is an expressive probabilistic programming language that abstracts the inference and allows users to focus on the modeling. As a result, Stan code is readable and easily extensible, which makes the modeler's work more transparent. Furthermore, Stan's main inference engine, Hamiltonian Monte Carlo sampling, is amiable to diagnostics, which means the user can verify whether the obtained inference is reliable. In this tutorial, we demonstrate how to formulate, fit, and diagnose a compartmental transmission model in Stan, first with a simple susceptible\u2010infected\u2010recovered model, then with a more elaborate transmission model used during the SARS\u2010CoV\u20102 pandemic. We also cover advanced topics which can further help practitioners fit sophisticated models; notably, how to use simulations to probe the model and priors, and computational techniques to scale\u2010up models based on ordinary differential equations."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "The stantargets R package: a workflow framework for efficient reproducible Stan-powered Bayesian data analysis pipelines",
+    "authors": [
+      "Will Landau"
+    ],
+    "year": 2021,
+    "arxiv_id": null,
+    "pdf_url": "https://doi.org/10.21105/joss.03193",
+    "citations": 2,
+    "abstract": "Real-world Bayesian data analysis is a thorough process of investigation and experimentation. Statisticians iteratively refine and compare multiple models to improve inference and understand model behavior (Gelman et al., 2020). Intermediate results inform downstream model-building decisions, and the final models do not always agree with the initial choices. A typical step of this empirical development process requires a computational method such as Markov chain Monte Carlo to approximate the posterior distribution of the model parameters given the data (Gelman et al., 2014). Even with fast and flexible probabilistic programming languages like Stan (Stan Development Team, 2012), this computation can take several minutes or hours to complete, and successive iterations become expensive enough to obstruct the research."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Toward a principled Bayesian workflow in cognitive science.",
+    "authors": [
+      "D. Schad",
+      "M. Betancourt",
+      "S. Vasishth"
+    ],
+    "year": 2019,
+    "arxiv_id": "1904.12765",
+    "pdf_url": "http://arxiv.org/pdf/1904.12765",
+    "citations": 208,
+    "abstract": "Experiments in research on memory, language, and in other areas of cognitive science are increasingly being analyzed using Bayesian methods. This has been facilitated by the development of probabilistic programming languages such as Stan, and easily accessible front-end packages such as brms. The utility of Bayesian methods, however, ultimately depends on the relevance of the Bayesian model, in particular whether or not it accurately captures the structure of the data and the data analyst's domain expertise. Even with powerful software, the analyst is responsible for verifying the utility of their model. To demonstrate this point, we introduce a principled Bayesian workflow (Betancourt, 2018) to cognitive science. Using a concrete working example, we describe basic questions one should ask about the model: prior predictive checks, computational faithfulness, model sensitivity, and posterior predictive checks. The running example for demonstrating the workflow is data on reading times with a linguistic manipulation of object versus subject relative clause sentences. This principled Bayesian workflow also demonstrates how to use domain knowledge to inform prior distributions. It provides guidelines and checks for valid data analysis, avoiding overfitting complex models to noise, and capturing relevant data structure in a probabilistic model. Given the increasing use of Bayesian methods, we aim to discuss how these methods can be properly employed to obtain robust answers to scientific questions. All data and code accompanying this article are available from https://osf.io/b2vx9/. (PsycInfo Database Record (c) 2020 APA, all rights reserved)."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Prior-Posterior Derived-Predictive Consistency Checks for Post-Estimation Calculated Quantities of Interest (QOI-Check)",
+    "authors": [
+      "Holger Sennhenn-Reulen"
+    ],
+    "year": 2024,
+    "arxiv_id": "2412.15809",
+    "pdf_url": "https://arxiv.org/pdf/2412.15809.pdf",
+    "citations": 0,
+    "abstract": "With flexible modeling software - such as the probabilistic programming language Stan - growing in popularity, quantities of interest (QOIs) calculated post-estimation are increasingly desired and customly implemented, both by statistical software developers and applied scientists. Examples of QOI include the marginal expectation of a multilevel model with a non-linear link function, or an ANOVA decomposition of a bivariate regression spline. For this, the QOI-Check is introduced, a systematic approach to ensure proper calibration and correct interpretation of QOIs. It contributes to Bayesian Workflow, and aims to improve the interpretability and trust in post-estimation conclusions based on QOIs. The QOI-Check builds upon Simulation Based Calibration (SBC), and the Holdout Predictive Check (HPC). SBC verifies computational reliability of Bayesian inference algorithms by consistency check of posterior with prior when the posterior is estimated on prior-predicted data, while HPC ensures robust inference by assessing consistency of model predictions with holdout data. SBC and HPC are combined in QOI-Checking for validating post-estimation QOI calculation and interpretation in the context of a (hypothetical) population definition underlying the QOI."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Stan: A Probabilistic Programming Language",
+    "authors": [
+      "Bob Carpenter",
+      "A. Gelman",
+      "M. Hoffman",
+      "Daniel Lee",
+      "Ben Goodrich",
+      "M. Betancourt",
+      "Marcus A. Brubaker",
+      "Jiqiang Guo"
+    ],
+    "year": 2017,
+    "arxiv_id": null,
+    "pdf_url": "https://www.jstatsoft.org/index.php/jss/article/view/v076i01/v76i01.pdf",
+    "citations": 7428,
+    "abstract": "Stan is a probabilistic programming language for specifying statistical models. A Stan program imperatively defines a log probability function over parameters conditioned on specified data and constants. As of version 2.14.0, Stan provides full Bayesian inference for continuous-variable models through Markov chain Monte Carlo methods such as the No-U-Turn sampler, an adaptive form of Hamiltonian Monte Carlo sampling. Penalized maximum likelihood estimates are calculated using optimization methods such as the limited memory Broyden-Fletcher-Goldfarb-Shanno algorithm. Stan is also a platform for computing log densities and their gradients and Hessians, which can be used in alternative algorithms such as variational Bayes, expectation propagation, and marginal inference using approximate integration. To this end, Stan is set up so that the densities, gradients, and Hessians, along with intermediate quantities of the algorithm such as acceptance probabilities, are easily accessible. Stan can be called from the command line using the cmdstan package, through R using the rstan package, and through Python using the pystan package. All three interfaces support sampling and optimization-based inference with diagnostics and posterior analysis. rstan and pystan also provide access to log probabilities, gradients, Hessians, parameter transforms, and specialized plotting."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "What do we need from a probabilistic programming language to support Bayesian workflow?",
+    "authors": [
+      "Bob Carpenter"
+    ],
+    "year": 2021,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 1,
+    "abstract": ""
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Probabilistic Programming with Sufficient Statistics for faster Bayesian Computation",
+    "authors": [
+      "Clemens Pichler",
+      "Jack Jewson",
+      "Alejandra Avalos-Pacheco"
+    ],
+    "year": 2025,
+    "arxiv_id": "2502.04990",
+    "pdf_url": "https://arxiv.org/pdf/2502.04990.pdf",
+    "citations": 0,
+    "abstract": "Probabilistic programming methods have revolutionised Bayesian inference, making it easier than ever for practitioners to perform Markov-chain-Monte-Carlo sampling from non-conjugate posterior distributions. Here we focus on Stan, arguably the most used probabilistic programming tool for Bayesian inference (Carpenter et al., 2017), and its interface with R via the brms (Burkner, 2017) and rstanarm (Goodrich et al., 2024) packages. Although easy to implement, these tools can become computationally prohibitive when applied to datasets with many observations or models with numerous parameters. While the use of sufficient statistics is well-established in theory, it has been surprisingly overlooked in state-of-the-art Stan software. We show that when the likelihood can be written in terms of sufficient statistics, considerable computational improvements can be made to current implementations. We demonstrate how this approach provides accurate inference at a fraction of the time than state-of-the-art implementations for Gaussian linear regression models with non-conjugate priors, hierarchical random effects models, and factor analysis models. Our results also show that moderate computational gains can be achieved even in models where the likelihood can only be partially written in terms of sufficient statistics."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Linking phenotypic and genotypic variation: a relaxed phylogenetic approach using the probabilistic programming language Stan",
+    "authors": [
+      "Patrick Gemmell"
+    ],
+    "year": 2024,
+    "arxiv_id": null,
+    "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2024/01/25/2024.01.23.576950.full.pdf",
+    "citations": 0,
+    "abstract": ""
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Round effects in economic experiments\u2014A novel probabilistic programming approach to round-dependent response behaviour",
+    "authors": [
+      "Alexa Leyens",
+      "Philipp Feisthauer",
+      "Jan B\u00f6rner",
+      "Monika Hartmann",
+      "Hugo Storm"
+    ],
+    "year": 2025,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 1,
+    "abstract": "Respondents in multi-round experimental studies can show round-dependent response behaviour, subsumed as round effects, which can distort the analysis of study results. In this paper, we develop a novel probabilistic programming approach to capturing round effects. We apply our model to experiment data, investigating the relevance of three theoretically defined types of round effects: preference learning, institutional learning and fatigue effects. By using a Bayesian modelling workflow featuring the specification of a data generating process and extensive model inspection prior to data analysis, we demonstrate the high adaptability and transparency of our approach, as well as its value for future experimental research."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "brms: An R Package for Bayesian Multilevel Models Using Stan",
+    "authors": [
+      "P. B\u00fcrkner"
+    ],
+    "year": 2017,
+    "arxiv_id": null,
+    "pdf_url": "https://www.jstatsoft.org/index.php/jss/article/view/v080i01/v80i01.pdf",
+    "citations": 9035,
+    "abstract": "The brms package implements Bayesian multilevel models in R using the probabilistic programming language Stan. A wide range of distributions and link functions are supported, allowing users to fit - among others - linear, robust linear, binomial, Poisson, survival, ordinal, zero-inflated, hurdle, and even non-linear models all in a multilevel context. Further modeling options include autocorrelation of the response variable, user defined covariance structures, censored data, as well as meta-analytic standard errors. Prior specifications are flexible and explicitly encourage users to apply prior distributions that actually reflect their beliefs. In addition, model fit can easily be assessed and compared with the Watanabe-Akaike information criterion and leave-one-out cross-validation."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Sine-G family of distributions in Bayesian survival modeling: A baseline hazard approach for proportional hazard regression with application to right-censored oncology datasets using R and STAN",
+    "authors": [
+      "Abdisalam Hassan Muse",
+      "Amani Almohaimeed",
+      "H. Alqifari",
+      "C. Chesneau"
+    ],
+    "year": 2025,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 4,
+    "abstract": "In medical research and clinical practice, Bayesian survival modeling is a powerful technique for assessing time-to-event data. It allows for the incorporation of prior knowledge about the model\u2019s parameters and provides a more comprehensive understanding of the underlying hazard rate function. In this paper, we propose a Bayesian survival modeling strategy for proportional hazards regression models that employs the Sine-G family of distributions as baseline hazards. The Sine-G family contains flexible distributions that can capture a wide range of hazard forms, including increasing, decreasing, and bathtub-shaped hazards. In order to capture the underlying hazard rate function, we examine the flexibility and effectiveness of several distributions within the Sine-G family, such as the Gompertz, Lomax, Weibull, and exponentiated exponential distributions. The proposed approach is implemented using the R programming language and the STAN probabilistic programming framework. To evaluate the proposed approach, we use a right-censored survival dataset of gastric cancer patients, which allows for precise determination of the hazard rate function while accounting for censoring. The Watanabe Akaike information criterion and the leave-one-out information criterion are employed to evaluate the performance of various baseline hazards."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Probabilistic programming for embedding theory and quantifying uncertainty in econometric analysis",
+    "authors": [
+      "Hugo Storm",
+      "T. Heckelei",
+      "Kathy Baylis"
+    ],
+    "year": 2024,
+    "arxiv_id": null,
+    "pdf_url": "https://academic.oup.com/erae/article-pdf/51/3/589/58814986/jbae016.pdf",
+    "citations": 4,
+    "abstract": "The replication crisis in empirical research calls for a more mindful approach to how we apply and report statistical models. For empirical research to have a lasting (policy) impact, these concerns are crucial. In this paper, we present Probabilistic Programming (PP) as a way forward. The PP workflow with an explicit data-generating process enhances the communication of model assumptions, code testing and consistency between theory and estimation. By simplifying Bayesian analysis, it also offers advantages for the interpretation, communication and modelling of uncertainty. We outline the advantages of PP to encourage its adoption in our community."
+  },
+  {
+    "source": "arxiv",
+    "title": "Sensitivity Analysis for Linear Estimators",
+    "authors": [
+      "Jacob Dorn",
+      "Luther Yap"
+    ],
+    "year": 2023,
+    "arxiv_id": "2309.06305v3",
+    "pdf_url": "https://arxiv.org/pdf/2309.06305v3",
+    "abstract": "We propose a novel sensitivity analysis framework for linear estimators with identification failures that can be viewed as seeing the wrong outcome distribution. Our approach measures the degree of identification failure through the change in measure between the observed distribution and a hypothetical target distribution that would identify the causal parameter of interest. The framework yields a sensitivity analysis that generalizes existing bounds for Average Potential Outcome (APO), Regression Discontinuity (RD), and instrumental variables (IV) exclusion failure designs. Our partial identification results extend results from the APO context to allow even unbounded likelihood ratios. Our proposed sensitivity analysis consistently estimates sharp bounds under plausible conditions and estimates valid bounds under mild conditions. We find that our method performs well in simulations even when targeting a discontinuous and nearly infinite bound."
+  },
+  {
+    "source": "arxiv",
+    "title": "Co-design of a novel CMOS highly parallel, low-power, multi-chip neural network accelerator",
+    "authors": [
+      "W Hokenmaier",
+      "R Jurasek",
+      "E Bowen",
+      "R Granger",
+      "D Odom"
+    ],
+    "year": 2024,
+    "arxiv_id": "2409.19389v1",
+    "pdf_url": "https://arxiv.org/pdf/2409.19389v1",
+    "abstract": "Why do security cameras, sensors, and siri use cloud servers instead of on-board computation? The lack of very-low-power, high-performance chips greatly limits the ability to field untethered edge devices. We present the NV-1, a new low-power ASIC AI processor that greatly accelerates parallel processing (> 10X) with dramatic reduction in energy consumption (> 100X), via many parallel combined processor-memory units, i.e., a drastically non-von-Neumann architecture, allowing very large numbers of independent processing streams without bottlenecks due to typical monolithic memory. The current initial prototype fab arises from a successful co-development effort between algorithm- and software-driven architectural design and VLSI design realities. An innovative communication protocol minimizes power usage, and data transport costs among nodes were vastly reduced by eliminating the address bus, through local target address matching. Throughout the development process, the software and architecture teams were able to innovate alongside the circuit design team's implementation effort. A digital twin of the proposed hardware was developed early on to ensure that the technical implementation met the architectural specifications, and indeed the predicted performance metrics have now been thoroughly verified in real hardware test data. The resulting device is currently being used in a fielded edge sensor application; additional proofs of principle are in progress demonstrating the proof on the ground of this new real-world extremely low-power high-performance ASIC device."
+  },
+  {
+    "source": "arxiv",
+    "title": "Mixed-Integer Optimization for Bio-Inspired Robust Power Network Design",
+    "authors": [
+      "Hao Huang",
+      "Varuneswara Panyam",
+      "Mohammad Rasoul Narimani",
+      "Astrid Layton",
+      "Katherine R. Davis"
+    ],
+    "year": 2020,
+    "arxiv_id": "2010.16033v2",
+    "pdf_url": "https://arxiv.org/pdf/2010.16033v2",
+    "abstract": "Power systems are susceptible to natural threats including hurricanes and floods. Modern power grids are also increasingly threatened by cyber attacks. Existing approaches that help improve power system security and resilience may not be sufficient; this is evidenced by the continued challenge to supply energy to all customers during severe events. This paper presents an approach to address this challenge through bio-inspired power system network design to improve system reliability and resilience against disturbances. Inspired by naturally robust ecosystems, this paper considers the optimal ecological robustness that recognizes a unique balance between pathway efficiency and redundancy to ensure the survivability against disruptive events for given networks. This paper presents an approach that maximizes ecological robustness in transmission network design by formulating a mixed-integer nonlinear programming optimization problem with power system constraints. The results show the increase of the optimized power system's robustness and the improved reliability with less violations under N-x contingencies."
+  },
+  {
+    "source": "arxiv",
+    "title": "Simulation-based Sensitivity Analysis for Non-ignorable Missing Data",
+    "authors": [
+      "Peng Yin",
+      "Jian Qing Shi"
+    ],
+    "year": 2015,
+    "arxiv_id": "1501.05788v1",
+    "pdf_url": "https://arxiv.org/pdf/1501.05788v1",
+    "abstract": "Sensitivity analysis is popular in dealing with missing data problems particularly for non-ignorable missingness. It analyses how sensitively the conclusions may depend on assumptions about missing data e.g. missing data mechanism (MDM). We called models under certain assumptions sensitivity models. To make sensitivity analysis useful in practice we need to define some simple and interpretable statistical quantities to assess the sensitivity models. However, the assessment is difficult when the missing data mechanism is missing not at random (MNAR). We propose a novel approach in this paper on attempting to investigate those assumptions based on the nearest-neighbour (KNN) distances of simulated datasets from various MNAR models. The method is generic and it has been applied successfully to several specific models in this paper including meta-analysis model with publication bias, analysis of incomplete longitudinal data and regression analysis with non-ignorable missing covariates."
+  },
+  {
+    "source": "arxiv",
+    "title": "Development and high-power testing of an X-band dielectric-loaded power extractor",
+    "authors": [
+      "Jiahang Shao",
+      "Chunguang Jing",
+      "Eric Wisniewski",
+      "Gwanghui Ha",
+      "Manoel Conde",
+      "Wanming Liu",
+      "John Power",
+      "Lianmin Zheng"
+    ],
+    "year": 2019,
+    "arxiv_id": "1907.01069v1",
+    "pdf_url": "https://arxiv.org/pdf/1907.01069v1",
+    "abstract": "Dielectric loaded structures are promising candidates for use in the structure wakefield acceleration (SWFA) technique, for both the collinear wakefield and the two-beam acceleration (CWA and TBA respectively) approaches, due to their low fabrication cost, low rf losses, and the potential to withstand high gradient. A short pulse (<=20 ns) TBA program is under development at the Argonne Wakefield Accelerator (AWA) facility where dielectric loaded structures are being used for both the power extractor/transfer structure (PETS) and the accelerator. In this study, an X-band 11.7 GHz dielectric PETS was developed and tested at the AWA facility to demonstrate high power wakefield generation. The PETS was driven by a train of eight electron bunches separated by 769.2 ps (9 times of the X-band rf period) in order to achieve coherent wakefield superposition. A total train charge of 360 nC was passed through the PETS structure to generate ~200 MW, ~3 ns flat-top rf pulses without rf breakdown. A future experiment is being planned to increase the generated rf power to approximately ~1 GW by optimizing the structure design and improving the drive beam quality."
+  },
+  {
+    "source": "arxiv",
+    "title": "Exploring Feasible Design Spaces for Heterogeneous Constraints",
+    "authors": [
+      "Amir M. Mirzendehdel",
+      "Morad Behandish",
+      "Saigopal Nelaturi"
+    ],
+    "year": 2019,
+    "arxiv_id": "1907.01117v2",
+    "pdf_url": "https://arxiv.org/pdf/1907.01117v2",
+    "abstract": "We demonstrate an approach of exploring design spaces to simultaneously satisfy kinematics- and physics-based requirements. We present a classification of constraints and solvers to enable postponing optimization as far down the design workflow as possible. The solvers are organized into two broad classes of design space 'pruning' and 'exploration' by considering the types of constraints they can satisfy. We show that pointwise constraints define feasible design subspaces that can be represented and computed as first-class entities by their maximal feasible elements. The design space is pruned upfront by intersecting maximal elements, without premature optimization. To solve for other constraints, we apply topology optimization (TO), starting from the pruned feasible space. The optimization is steered by a topological sensitivity field (TSF) that measures the global changes in violation of constraints with respect to local topological punctures. The TSF for global objective functions is augmented with TSF for global constraints, and penalized/filtered to incorporate local constraints, including set constraints converted to differentiable (in)equality constraints. We demonstrate application of the proposed workflow to nontrivial examples in design and manufacturing. Among other examples, we show how to explore pruned design spaces via TO to simultaneously satisfy physics-based constraints (e.g., minimize compliance and mass) as well as kinematics-based constraints (e.g., maximize accessibility for machining)."
+  },
+  {
+    "source": "arxiv",
+    "title": "Input-output analysis and decentralized optimal control of inter-area oscillations in power systems",
+    "authors": [
+      "Xiaofan Wu",
+      "Florian D\u00f6rfler",
+      "Mihailo R. Jovanovi\u0107"
+    ],
+    "year": 2015,
+    "arxiv_id": "1502.03221v2",
+    "pdf_url": "https://arxiv.org/pdf/1502.03221v2",
+    "abstract": "Local and inter-area oscillations in bulk power systems are typically identified using spatial profiles of poorly damped modes, and they are mitigated via carefully tuned decentralized controllers. In this paper, we employ non-modal tools to analyze and control inter-area oscillations. Our input-output analysis examines power spectral density and variance amplification of stochastically forced systems and offers new insights relative to modal approaches. To improve upon the limitations of conventional wide-area control strategies, we also study the problem of signal selection and optimal design of sparse and block-sparse wide-area controllers. In our design, we preserve rotational symmetry of the power system by allowing only relative angle measurements in the distributed controllers. For the IEEE 39 New England model, we examine performance tradeoffs and robustness of different control architectures and show that optimal retuning of fully-decentralized control strategies can effectively guard against local and inter-area oscillations."
+  },
+  {
+    "source": "arxiv",
+    "title": "Numerical Design of Distributive Mixing Elements",
+    "authors": [
+      "Sebastian Hube",
+      "Marek Behr",
+      "Stefanie Elgeti",
+      "Malte Sch\u00f6n",
+      "Jana Sasse",
+      "Christian Hopmann"
+    ],
+    "year": 2021,
+    "arxiv_id": "2108.08131v1",
+    "pdf_url": "https://arxiv.org/pdf/2108.08131v1",
+    "abstract": "This paper presents a novel shape-optimization technique for the design of mixing elements in single-screw extruders. Extruders enable the continuous production of constant-cross-section profiles. Equipped with one or several screw-shaped rotors, extruders transport polymer particles towards the outlet. Due to shear heating, melting is induced and a melt stream is created, which can be further processed. While many variants of multi-screw extruders exist, a significant share of all extrusion machines is made up of single-screw extruders due to their comparatively low operating costs and complexity. While the reduced complexity yields economic benefits, single-screw extruders' mixing capabilities, i.e., their ability to produce a melt with a homogeneous material and temperature distribution, suffer compared to multi-screw extruders. To compensate for this shortcoming, so-called mixing elements are added to the screw to enhance mixing by recurring flow reorientations. In view of the largely unintuitive flow characteristics of polymer melts, we present an optimization framework that allows designing these mixing elements numerically based on finite-element simulations of the melt flow. To reduce the computational demand required by shape optimization of a complete mixing section, we only focus on the shape optimization of a single mixing element. This paper presents advances in three aspects of numerical design: (1) A combination of free-form deformation and surface splines is presented, allowing to parameterize the mixing element's shape by very few variables. (2) The combination of this concept with a linear-elasticity-based mesh update method to deform the computational domain without the need for remeshing is demonstrated. (3) A simple yet robust and sensitive objective formulation to assess distributive mixing in laminar flows based on a measure for the interfacial area is proposed."
+  },
+  {
+    "source": "arxiv",
+    "title": "Twenty five years after KLS: A celebration of non-equilibrium statistical mechanics",
+    "authors": [
+      "R. K. P. Zia"
+    ],
+    "year": 2009,
+    "arxiv_id": "0911.5421v1",
+    "pdf_url": "https://arxiv.org/pdf/0911.5421v1",
+    "abstract": "When Lenz proposed a simple model for phase transitions in magnetism, he couldn't have imagined that the \"Ising model\" was to become a jewel in field of equilibrium statistical mechanics. Its role spans the spectrum, from a good pedagogical example to a universality class in critical phenomena. A quarter century ago, Katz, Lebowitz and Spohn found a similar treasure. By introducing a seemingly trivial modification to the Ising lattice gas, they took it into the vast realms of non-equilibrium statistical mechanics. An abundant variety of unexpected behavior emerged and caught many of us by surprise. We present a brief review of some of the new insights garnered and some of the outstanding puzzles, as well as speculate on the model's role in the future of non-equilibrium statistical physics."
+  },
+  {
+    "source": "arxiv",
+    "title": "Parametric Sensitivity Analysis for Stochastic Molecular Systems using Information Theoretic Metrics",
+    "authors": [
+      "Anastasios Tsourtis",
+      "Yannis Pantazis",
+      "Markos A. Katsoulakis",
+      "Vagelis Harmandaris"
+    ],
+    "year": 2014,
+    "arxiv_id": "1412.6482v1",
+    "pdf_url": "https://arxiv.org/pdf/1412.6482v1",
+    "abstract": "In this paper we extend the parametric sensitivity analysis (SA) methodology proposed in Ref. [Y. Pantazis and M. A. Katsoulakis, J. Chem. Phys. 138, 054115 (2013)] to continuous time and continuous space Markov processes represented by stochastic differential equations and, particularly, stochastic molecular dynamics as described by the Langevin equation. The utilized SA method is based on the computation of the information-theoretic (and thermodynamic) quantity of relative entropy rate (RER) and the associated Fisher information matrix (FIM) between path distributions. A major advantage of the pathwise SA method is that both RER and pathwise FIM depend only on averages of the force field therefore they are tractable and computable as ergodic averages from a single run of the molecular dynamics simulation both in equilibrium and in non-equilibrium steady state regimes. We validate the performance of the extended SA method to two different molecular stochastic systems, a standard Lennard-Jones fluid and an all-atom methane liquid and compare the obtained parameter sensitivities with parameter sensitivities on three popular and well-studied observable functions, namely, the radial distribution function, the mean squared displacement and the pressure. Results show that the RER-based sensitivities are highly correlated with the observable-based sensitivities."
+  },
+  {
+    "source": "arxiv",
+    "title": "Four Papers on Contemporary Software Design Strategies for Statistical Methodologists",
+    "authors": [
+      "Vincent Carey",
+      "Dianne Cook"
+    ],
+    "year": 2014,
+    "arxiv_id": "1409.8415v1",
+    "pdf_url": "https://arxiv.org/pdf/1409.8415v1",
+    "abstract": "Software design impacts much of statistical analysis and, as technology changes, dramatically so in recent years, it is exciting to learn how statistical software is adapting and changing. This leads to the collection of papers published here, written by John Chambers, Duncan Temple Lang, Michael Lawrence, Martin Morgan, Yihui Xie, Heike Hofmann and Xiaoyue Cheng."
+  },
+  {
+    "source": "arxiv",
+    "title": "Approximately Optimal Subset Selection for Statistical Design and Modelling",
+    "authors": [
+      "Yu Wang",
+      "Nhu D. Le",
+      "James V. Zidek"
+    ],
+    "year": 2017,
+    "arxiv_id": "1709.00151v3",
+    "pdf_url": "https://arxiv.org/pdf/1709.00151v3",
+    "abstract": "We study the problem of optimal subset selection from a set of correlated random variables. In particular, we consider the associated combinatorial optimization problem of maximizing the determinant of a symmetric positive definite matrix that characterizes the chosen subset. This problem arises in many domains, such as experimental designs, regression modeling, and environmental statistics. We establish an efficient polynomial-time algorithm using Determinantal Point Process for approximating the optimal solution to the problem. We demonstrate the advantages of our methods by presenting computational results for both synthetic and real data sets."
+  },
+  {
+    "source": "arxiv",
+    "title": "The expected demise of the Bayes factor",
+    "authors": [
+      "Christian P. Robert"
+    ],
+    "year": 2015,
+    "arxiv_id": "1506.08292v2",
+    "pdf_url": "https://arxiv.org/pdf/1506.08292v2",
+    "abstract": "This note is a discussion commenting on the paper by Ly et al. on \"Harold Jeffreys's Default Bayes Factor Hypothesis Tests: Explanation, Extension, and Application in Psychology\" and on the perceived shortcomings of the classical Bayesian approach to testing, while reporting on an alternative approach advanced by Kamary, Mengersen, Robert and Rousseau (2014. arxiv:1412.2044) as a solution to this quintessential inference problem."
+  },
+  {
+    "source": "arxiv",
+    "title": "Default Bayes Factors for Testing the (In)equality of Several Population Variances",
+    "authors": [
+      "Fabian Dablander",
+      "Don van den Bergh",
+      "Eric-Jan Wagenmakers",
+      "Alexander Ly"
+    ],
+    "year": 2020,
+    "arxiv_id": "2003.06278v2",
+    "pdf_url": "https://arxiv.org/pdf/2003.06278v2",
+    "abstract": "Testing the (in)equality of variances is an important problem in many statistical applications. We develop default Bayes factor tests to assess the (in)equality of two or more population variances, as well as a test for whether the population variances equal a specific value. The resulting test can be used to check assumptions for commonly used procedures such as the $t$-test or ANOVA, or test substantive hypotheses concerning variances directly. We show that our Bayes factor fulfills a number of desiderata. Researchers may have directed hypotheses such as $\u03c3_{1}^{2} > \u03c3_{2}^{2}$, they may want to extend $\\mathcal{H}_{0}$ to have a null-region, or wish to combine hypotheses about equality with hypotheses about inequality, for example $\u03c3_{1}^{2} = \u03c3_{2}^{2} > (\u03c3_{3}^{2}, \u03c3_{4}^{2})$. We extend our Bayes factor test to allow for these deviations from our proposed default and illustrate it on a number of practical examples. Our procedure is implemented in the R package $bfvartest$."
+  },
+  {
+    "source": "arxiv",
+    "title": "Higher Order Binaries with Time Dependent Coefficients and Two Factors - Model for Defaultable Bond with Discrete Default Information",
+    "authors": [
+      "Hyong-Chol O",
+      "Yong-Gon Kim",
+      "Dong-Hyok Kim"
+    ],
+    "year": 2013,
+    "arxiv_id": "1305.6868v4",
+    "pdf_url": "https://arxiv.org/pdf/1305.6868v4",
+    "abstract": "In this article, we consider a 2 factors-model for pricing defaultable bond with discrete default intensity and barrier where the 2 factors are stochastic risk free short rate process and firm value process. We assume that the default event occurs in an expected manner when the firm value reaches a given default barrier at predetermined discrete announcing dates or in an unexpected manner at the first jump time of a Poisson process with given default intensity given by a step function of time variable. Then our pricing model is given by a solving problem of several linear PDEs with variable coefficients and terminal value of binary type in every subinterval between the two adjacent announcing dates. Our main approach is to use higher order binaries. We first provide the pricing formulae of higher order binaries with time dependent coefficients and consider their integrals on the last expiry date variable. Then using the pricing formulae of higher binary options and their integrals, we give the pricing formulae of defaultable bonds in both cases of exogenous and endogenous default recoveries and credit spread analysis."
+  },
+  {
+    "source": "arxiv",
+    "title": "Empirical Bayes factors for common hypothesis tests",
+    "authors": [
+      "Frank Dudbridge"
+    ],
+    "year": 2023,
+    "arxiv_id": "2301.11057v4",
+    "pdf_url": "https://arxiv.org/pdf/2301.11057v4",
+    "abstract": "Bayes factors for composite hypotheses have difficulty in encoding vague prior knowledge, as improper priors cannot be used and objective priors may be subjectively unreasonable. To address these issues I revisit the posterior Bayes factor, in which the posterior distribution from the data at hand is re-used in the Bayes factor for the same data. I argue that this is biased when calibrated against proper Bayes factors, but propose adjustments to allow interpretation on the same scale. In the important case of a regular normal model, the bias in log scale is half the number of parameters. The resulting empirical Bayes factor is closely related to the widely applicable information criterion. I develop test-based empirical Bayes factors for several standard tests and propose an extension to multiple testing closely related to the optimal discovery procedure. When only a P-value is available, an approximate empirical Bayes factor is 10p. I propose interpreting the strength of Bayes factors on a logarithmic scale with base 3.73, reflecting the sharpest distinction between weaker and stronger belief. This provides an objective framework for interpreting statistical evidence, and realises a Bayesian/frequentist compromise."
+  },
+  {
+    "source": "arxiv",
+    "title": "Bayes Factors Based on Test Statistics and Non-Local Moment Prior Densities",
+    "authors": [
+      "Saptati Datta",
+      "Rachael Shudde",
+      "Valen E. Johnson"
+    ],
+    "year": 2023,
+    "arxiv_id": "2310.16213v2",
+    "pdf_url": "https://arxiv.org/pdf/2310.16213v2",
+    "abstract": "We describe Bayes factors based on z, t, $\u03c7^2$, and F statistics when non-local moment prior distributions are used to define alternative hypotheses. The non-local alternative prior distributions are centered on standardized effects. The prior densities include a dispersion parameter that can be used to model prior precision and the variation of effect sizes across replicated experiments. We examine the convergence rates of Bayes factors under true null and true alternative hypotheses and show how these Bayes factors can be used to construct Bayes factor functions. An example illustrates the application of resulting Bayes factors to psychological experiments."
+  },
+  {
+    "source": "arxiv",
+    "title": "A general approximation to nested Bayes factors with informed priors",
+    "authors": [
+      "Franti\u0161ek Barto\u0161",
+      "Eric-Jan Wagenmakers"
+    ],
+    "year": 2022,
+    "arxiv_id": "2203.01435v2",
+    "pdf_url": "https://arxiv.org/pdf/2203.01435v2",
+    "abstract": "A staple of Bayesian model comparison and hypothesis testing, Bayes factors are often used to quantify the relative predictive performance of two rival hypotheses. The computation of Bayes factors can be challenging, however, and this has contributed to the popularity of convenient approximations such as the BIC. Unfortunately, these approximations can fail in the case of informed prior distributions. Here we address this problem by outlining an approximation to informed Bayes factors for a focal parameter $\u03b8$. The approximation is computationally simple and requires only the maximum likelihood estimate $\\hat\u03b8$ and its standard error. The approximation uses an estimated likelihood of $\u03b8$ and assumes that the posterior distribution for $\u03b8$ is unaffected by the choice of prior distribution for the nuisance parameters. The resulting Bayes factor for the null hypothesis $\\mathcal{H}_0: \u03b8= \u03b8_0$ versus the alternative hypothesis $\\mathcal{H}_1: \u03b8\\sim g(\u03b8)$ is then easily obtained using the Savage--Dickey density ratio. Three real-data examples highlight the speed and closeness of the approximation compared to bridge sampling and Laplace's method. The proposed approximation facilitates Bayesian reanalyses of standard frequentist results, encourages application of Bayesian tests with informed priors, and alleviates the computational challenges that often frustrate both Bayesian sensitivity analyses and Bayes factor design analyses. The approximation is shown to suffer under small sample sizes and when the posterior distribution of the focal parameter is substantially influenced by the prior distributions on the nuisance parameters. The proposed methodology may also be used to approximate the posterior distribution for $\u03b8$ under $\\mathcal{H}_1$."
+  },
+  {
+    "source": "arxiv",
+    "title": "Testing Deep Learning Models: A First Comparative Study of Multiple Testing Techniques",
+    "authors": [
+      "Mohit Kumar Ahuja",
+      "Arnaud Gotlieb",
+      "Helge Spieker"
+    ],
+    "year": 2022,
+    "arxiv_id": "2202.12139v1",
+    "pdf_url": "https://arxiv.org/pdf/2202.12139v1",
+    "abstract": "Deep Learning (DL) has revolutionized the capabilities of vision-based systems (VBS) in critical applications such as autonomous driving, robotic surgery, critical infrastructure surveillance, air and maritime traffic control, etc. By analyzing images, voice, videos, or any type of complex signals, DL has considerably increased the situation awareness of these systems. At the same time, while relying more and more on trained DL models, the reliability and robustness of VBS have been challenged and it has become crucial to test thoroughly these models to assess their capabilities and potential errors. To discover faults in DL models, existing software testing methods have been adapted and refined accordingly. In this article, we provide an overview of these software testing methods, namely differential, metamorphic, mutation, and combinatorial testing, as well as adversarial perturbation testing and review some challenges in their deployment for boosting perception systems used in VBS. We also provide a first experimental comparative study on a classical benchmark used in VBS and discuss its results."
+  },
+  {
+    "source": "arxiv",
+    "title": "BFpack: Flexible Bayes Factor Testing of Scientific Theories in R",
+    "authors": [
+      "Joris Mulder",
+      "Xin Gu",
+      "Anton Olsson-Collentine",
+      "Andrew Tomarken",
+      "Florian B\u00f6ing-Messing",
+      "Herbert Hoijtink",
+      "Marlyne Meijerink",
+      "Donald R. Williams"
+    ],
+    "year": 2019,
+    "arxiv_id": "1911.07728v1",
+    "pdf_url": "https://arxiv.org/pdf/1911.07728v1",
+    "abstract": "There has been a tremendous methodological development of Bayes factors for hypothesis testing in the social and behavioral sciences, and related fields. This development is due to the flexibility of the Bayes factor for testing multiple hypotheses simultaneously, the ability to test complex hypotheses involving equality as well as order constraints on the parameters of interest, and the interpretability of the outcome as the weight of evidence provided by the data in support of competing scientific theories. The available software tools for Bayesian hypothesis testing are still limited however. In this paper we present a new R-package called BFpack that contains functions for Bayes factor hypothesis testing for the many common testing problems. The software includes novel tools (i) for Bayesian exploratory testing (null vs positive vs negative effects), (ii) for Bayesian confirmatory testing (competing hypotheses with equality and/or order constraints), (iii) for common statistical analyses, such as linear regression, generalized linear models, (multivariate) analysis of (co)variance, correlation analysis, and random intercept models, (iv) using default priors, and (v) while allowing data to contain missing observations that are missing at random."
+  },
+  {
+    "source": "arxiv",
+    "title": "Fully Bayes factors with a generalized g-prior",
+    "authors": [
+      "Yuzo Maruyama",
+      "Edward I. George"
+    ],
+    "year": 2008,
+    "arxiv_id": "0801.4410v4",
+    "pdf_url": "https://arxiv.org/pdf/0801.4410v4",
+    "abstract": "For the normal linear model variable selection problem, we propose selection criteria based on a fully Bayes formulation with a generalization of Zellner's $g$-prior which allows for $p>n$. A special case of the prior formulation is seen to yield tractable closed forms for marginal densities and Bayes factors which reveal new model evaluation characteristics of potential interest."
+  },
+  {
+    "source": "arxiv",
+    "title": "A tutorial on generalizing the default Bayesian t-test via posterior sampling and encompassing priors",
+    "authors": [
+      "Thomas J. Faulkenberry"
+    ],
+    "year": 2018,
+    "arxiv_id": "1812.03092v2",
+    "pdf_url": "https://arxiv.org/pdf/1812.03092v2",
+    "abstract": "With the advent of so-called default Bayesian hypothesis tests, scientists in applied fields have gained access to a powerful and principled method for testing hypotheses. However, such default tests usually come with a compromise, requiring the analyst to accept a one-size-fits-all approach to hypothesis testing. Further, such tests may not have the flexibility to test problems the scientist really cares about. In this tutorial, I demonstrate a flexible approach to generalizing one specific default test (the JZS t-test; Rouder et al., 2009) that is becoming increasingly popular in the social and behavioral sciences. The approach uses two theoretical results, the Savage-Dickey density ratio (Dickey and Lientz, 1980) and the technique of encompassing priors (Klugkist et al., 2005) in combination with MCMC sampling via an easy-to-use probabilistic modeling package for R called Greta. Through a comprehensive mathematical description of the techniques as well as illustrative examples, the reader is presented with a general, flexible workflow that can be extended to solve problems relevant to his or her own work."
+  },
+  {
+    "source": "arxiv",
+    "title": "Optimal Dividend Strategy for an Insurance Group with Contagious Default Risk",
+    "authors": [
+      "Zhuo Jin",
+      "Huafu Liao",
+      "Yue Yang",
+      "Xiang Yu"
+    ],
+    "year": 2019,
+    "arxiv_id": "1909.09511v6",
+    "pdf_url": "https://arxiv.org/pdf/1909.09511v6",
+    "abstract": "This paper studies the optimal dividend for a multi-line insurance group, in which each subsidiary runs a product line and is exposed to some external credit risk. The default contagion is considered such that one default event may increase the default probabilities of all surviving subsidiaries. The total dividend problem for the insurance group is investigated and we find that the optimal dividend strategy is still of the barrier type. Furthermore, we show that the optimal barrier of each subsidiary is modulated by the default state. That is, how many and which subsidiaries have defaulted will determine the dividend threshold of each surviving subsidiary. These conclusions are based on the analysis of the associated recursive system of Hamilton-Jacobi-Bellman variational inequalities (HJBVIs). The existence of the classical solution is established and the verification theorem is proved. In the case of two subsidiaries, the value function and optimal barriers are given in analytical forms, allowing us to conclude that the optimal barrier of one subsidiary decreases if the other subsidiary defaults."
+  },
+  {
+    "source": "arxiv",
+    "title": "Comparing Bayes factors and hierarchical inference for testing general relativity with gravitational waves",
+    "authors": [
+      "Maximiliano Isi",
+      "Will M. Farr",
+      "Katerina Chatziioannou"
+    ],
+    "year": 2022,
+    "arxiv_id": "2204.10742v1",
+    "pdf_url": "https://arxiv.org/pdf/2204.10742v1",
+    "abstract": "In the context of testing general relativity with gravitational waves, constraints obtained with multiple events are typically combined either through a hierarchical formalism or though a combined multiplicative Bayes factor. We show that the well-known dependence of Bayes factors on the analysis priors in regions of the parameter space without likelihood support can lead to strong confidence in favor of incorrect conclusions when one employs the multiplicative Bayes factor. Bayes factors $\\mathcal{O}(1)$ are ambivalent as they depend sensitively on the analysis priors, which are rarely set in a principled way; additionally, combined Bayes factors $>\\mathcal{O}(10^3)$ can be obtained in favor of the incorrect conclusion depending on the analysis priors when many $\\mathcal{O}(1)$ Bayes factors are multiplied, and specifically when the priors are much wider than the underlying population. The hierarchical analysis that instead infers the ensemble distribution of the individual beyond-general-relativity constraints does not suffer from this problem, and generically converges to favor the correct conclusion. Rather than a naive multiplication, a more reliable Bayes factor can be computed from the hierarchical analysis. We present a number of toy models showing that the practice of multiplying Bayes Factors can lead to incorrect conclusions."
+  },
+  {
+    "source": "arxiv",
+    "title": "P-value evaluation, variability index and biomarker categorization for adaptively weighted Fisher's meta-analysis method in omics applications",
+    "authors": [
+      "Zhiguang Huo",
+      "Shaowu Tang",
+      "Yongseok Park",
+      "George Tseng"
+    ],
+    "year": 2017,
+    "arxiv_id": "1708.05084v1",
+    "pdf_url": "https://arxiv.org/pdf/1708.05084v1",
+    "abstract": "Meta-analysis methods have been widely used to combine results from multiple clinical or genomic studies to increase statistical power and ensure robust and accurate conclusion. Adaptively weighted Fisher's method (AW-Fisher) is an effective approach to combine p-values from $K$ independent studies and to provide better biological interpretation by characterizing which studies contribute to meta-analysis. Currently, AW-Fisher suffers from lack of fast, accurate p-value computation and variability estimate of AW weights. When the number of studies $K$ is large, the $3^K - 1$ possible differential expression pattern categories can become intractable. In this paper, we apply an importance sampling technique with spline interpolation to increase accuracy and speed of p-value calculation. Using resampling techniques, we propose a variability index for the AW weight estimator and a co-membership matrix to characterize pattern similarities between genes. The co-membership matrix is further used to categorize differentially expressed genes based on their meta-patterns for further biological investigation. The superior performance of the proposed methods is shown in simulations. These methods are also applied to two real applications to demonstrate intriguing biological findings."
+  },
+  {
+    "source": "arxiv",
+    "title": "A Weibo Dataset for the 2022 Russo-Ukrainian Crisis",
+    "authors": [
+      "Yi R. Fung",
+      "Heng Ji"
+    ],
+    "year": 2022,
+    "arxiv_id": "2203.05967v1",
+    "pdf_url": "https://arxiv.org/pdf/2203.05967v1",
+    "abstract": "Online social networks such as Twitter and Weibo play an important role in how people stay informed and exchange reactions. Each crisis encompasses a new opportunity to study the portability of models for various tasks (e.g., information extraction, complex event understanding, misinformation detection, etc.), due to differences in domain, entities, and event types. We present the Russia-Ukraine Crisis Weibo (RUW) dataset, with over 3.5M user posts and comments in the first release. Our data is available at https://github.com/yrf1/RussiaUkraine_weibo_dataset."
+  },
+  {
+    "source": "arxiv",
+    "title": "Crisis Domain Adaptation Using Sequence-to-sequence Transformers",
+    "authors": [
+      "Congcong Wang",
+      "Paul Nulty",
+      "David Lillis"
+    ],
+    "year": 2021,
+    "arxiv_id": "2110.08015v1",
+    "pdf_url": "https://arxiv.org/pdf/2110.08015v1",
+    "abstract": "User-generated content (UGC) on social media can act as a key source of information for emergency responders in crisis situations. However, due to the volume concerned, computational techniques are needed to effectively filter and prioritise this content as it arises during emerging events. In the literature, these techniques are trained using annotated content from previous crises. In this paper, we investigate how this prior knowledge can be best leveraged for new crises by examining the extent to which crisis events of a similar type are more suitable for adaptation to new events (cross-domain adaptation). Given the recent successes of transformers in various language processing tasks, we propose CAST: an approach for Crisis domain Adaptation leveraging Sequence-to-sequence Transformers. We evaluate CAST using two major crisis-related message classification datasets. Our experiments show that our CAST-based best run without using any target data achieves the state of the art performance in both in-domain and cross-domain contexts. Moreover, CAST is particularly effective in one-to-one cross-domain adaptation when trained with a larger language model. In many-to-one adaptation where multiple crises are jointly used as the source domain, CAST further improves its performance. In addition, we find that more similar events are more likely to bring better adaptation performance whereas fine-tuning using dissimilar events does not help for adaptation. To aid reproducibility, we open source our code to the community."
+  },
+  {
+    "source": "arxiv",
+    "title": "IQ: Intrinsic measure for quantifying the heterogeneity in meta-analysis",
+    "authors": [
+      "Ke Yang",
+      "Enxuan Lin",
+      "Tiejun Tong"
+    ],
+    "year": 2021,
+    "arxiv_id": "2109.05755v2",
+    "pdf_url": "https://arxiv.org/pdf/2109.05755v2",
+    "abstract": "Quantifying the heterogeneity is an important issue in meta-analysis, and among the existing measures, the $I^2$ statistic is the most commonly used measure in the literature. In this paper, we show that the $I^2$ statistic was, in fact, defined as problematic or even completely wrong from the very beginning. To confirm this statement, we first present a motivating example to show that the $I^2$ statistic is heavily dependent on the study sample sizes, and consequently it may yield contradictory results for the amount of heterogeneity. Moreover, by drawing a connection between ANOVA and meta-analysis, the $I^2$ statistic is shown to have, mistakenly, applied the sampling errors of the estimators rather than the variances of the study populations. Inspired by this, we introduce an Intrinsic measure for Quantifying the heterogeneity in meta-analysis, and meanwhile study its statistical properties to clarify why it is superior to the existing measures. We further propose an optimal estimator, referred to as the IQ statistic, for the new measure of heterogeneity that can be readily applied in meta-analysis. Simulations and real data analysis demonstrate that the IQ statistic provides a nearly unbiased estimate of the true heterogeneity and it is also independent of the study sample sizes."
+  },
+  {
+    "source": "arxiv",
+    "title": "A novel density-based approach for estimating unknown means, distribution visualisations and meta-analyses of quantiles",
+    "authors": [
+      "Alysha M De Livera",
+      "Luke Prendergast",
+      "Udara Kumaranathunga"
+    ],
+    "year": 2024,
+    "arxiv_id": "2411.10971v1",
+    "pdf_url": "https://arxiv.org/pdf/2411.10971v1",
+    "abstract": "In meta-analysis with continuous outcomes, the use of effect sizes based on the means is the most common. It is often found, however, that only the quantile summary measures are reported in some studies, and in certain scenarios, a meta-analysis of the quantiles themselves are of interest. We propose a novel density-based approach to support the implementation of a comprehensive meta-analysis, when only the quantile summary measures are reported. The proposed approach uses flexible quantile-based distributions and percentile matching to estimate the unknown parameters without making any prior assumptions about the underlying distributions. Using simulated and real data, we show that the proposed novel density-based approach works as well as or better than the widely-used methods in estimating the means using quantile summaries without assuming a distribution apriori, and provides a novel tool for distribution visualisations. In addition to this, we introduce quantile-based meta-analysis methods for situations where a comparison of quantiles between groups themselves are of interest and found to be more suitable. Using both real and simulated data, we also demonstrate the applicability of these quantile-based methods."
+  },
+  {
+    "source": "arxiv",
+    "title": "Generative AI and Creativity: A Systematic Literature Review and Meta-Analysis",
+    "authors": [
+      "Niklas Holzner",
+      "Sebastian Maier",
+      "Stefan Feuerriegel"
+    ],
+    "year": 2025,
+    "arxiv_id": "2505.17241v1",
+    "pdf_url": "https://arxiv.org/pdf/2505.17241v1",
+    "abstract": "Generative artificial intelligence (GenAI) is increasingly used to support a wide range of human tasks, yet empirical evidence on its effect on creativity remains scattered. Can GenAI generate ideas that are creative? To what extent can it support humans in generating ideas that are both creative and diverse? In this study, we conduct a meta-analysis to evaluate the effect of GenAI on the performance in creative tasks. For this, we first perform a systematic literature search, based on which we identify n = 28 relevant studies (m = 8214 participants) for inclusion in our meta-analysis. We then compute standardized effect sizes based on Hedges' g. We compare different outcomes: (i) how creative GenAI is; (ii) how creative humans augmented by GenAI are; and (iii) the diversity of ideas by humans augmented by GenAI. Our results show no significant difference in creative performance between GenAI and humans (g = -0.05), while humans collaborating with GenAI significantly outperform those working without assistance (g = 0.27). However, GenAI has a significant negative effect on the diversity of ideas for such collaborations between humans and GenAI (g = -0.86). We further analyze heterogeneity across different GenAI models (e.g., GPT-3.5, GPT-4), different tasks (e.g., creative writing, ideation, divergent thinking), and different participant populations (e.g., laypeople, business, academia). Overall, our results position GenAI as an augmentative tool that can support, rather than replace, human creativity-particularly in tasks benefiting from ideation support."
+  },
+  {
+    "source": "arxiv",
+    "title": "Prediction intervals for random-effects meta-analysis based on confidence distributions and Edgington's method",
+    "authors": [
+      "David Kronthaler",
+      "Leonhard Held"
+    ],
+    "year": 2025,
+    "arxiv_id": "2510.13216v2",
+    "pdf_url": "https://arxiv.org/pdf/2510.13216v2",
+    "abstract": "Statistical inference about the average effect in random-effects meta-analysis has been considered insufficient in the presence of substantial between-study heterogeneity. Predictive distributions are well-suited for quantifying heterogeneity since they are interpretable on the effect scale and provide clinically relevant information about future events. We construct predictive distributions accounting for uncertainty through confidence distributions from Edgington's $p$-value combination method and the generalized heterogeneity statistic. Simulation results suggest that 95% prediction intervals typically achieve nominal coverage when more than three studies are available and effectively reflect skewness of effect estimates in scenarios with 20 or less studies. Formulations that ignore uncertainty in heterogeneity estimation typically fail to achieve correct coverage, underscoring the need for this adjustment in random-effects meta-analysis."
+  },
+  {
+    "source": "arxiv",
+    "title": "Null-null components of the generalized Einstein tensor for Lovelock models",
+    "authors": [
+      "Alessandro Pesci"
+    ],
+    "year": 2015,
+    "arxiv_id": "1503.01884v3",
+    "pdf_url": "https://arxiv.org/pdf/1503.01884v3",
+    "abstract": "For spherical symmetry, we provide expressions for the radial null-null components of the generalized Einstein tensor $E_{ab}$ for Lovelock models for diagonal $E_{ab}$ in terms of the metric and of the radial null-null components of the Ricci tensor. We show they can be usefully employed for example in obtaining the Birkhoff-like theorem for Lovelock models, as well as in providing a relation between the null energy and null convergence conditions for the same models."
+  },
+  {
+    "source": "arxiv",
+    "title": "Meta-analysis of Bayesian analyses",
+    "authors": [
+      "Paul Blomstedt",
+      "Diego Mesquita",
+      "Omar Rivasplata",
+      "Jarno Lintusaari",
+      "Tuomas Sivula",
+      "Jukka Corander",
+      "Samuel Kaski"
+    ],
+    "year": 2019,
+    "arxiv_id": "1904.04484v2",
+    "pdf_url": "https://arxiv.org/pdf/1904.04484v2",
+    "abstract": "Meta-analysis aims to generalize results from multiple related statistical analyses through a combined analysis. While the natural outcome of a Bayesian study is a posterior distribution, traditional Bayesian meta-analyses proceed by combining summary statistics (i.e., point-valued estimates) computed from data. In this paper, we develop a framework for combining posterior distributions from multiple related Bayesian studies into a meta-analysis. Importantly, the method is capable of reusing pre-computed posteriors from computationally costly analyses, without needing the implementation details from each study. Besides providing a consensus across studies, the method enables updating the local posteriors post-hoc and therefore refining them by sharing statistical strength between the studies, without rerunning the original analyses. We illustrate the wide applicability of the framework by combining results from likelihood-free Bayesian analyses, which would be difficult to carry out using standard methodology."
+  },
+  {
+    "source": "arxiv",
+    "title": "Federated Learning in Distributed Medical Databases: Meta-Analysis of Large-Scale Subcortical Brain Data",
+    "authors": [
+      "Santiago Silva",
+      "Boris Gutman",
+      "Eduardo Romero",
+      "Paul M Thompson",
+      "Andre Altmann",
+      "Marco Lorenzi"
+    ],
+    "year": 2018,
+    "arxiv_id": "1810.08553v4",
+    "pdf_url": "https://arxiv.org/pdf/1810.08553v4",
+    "abstract": "At this moment, databanks worldwide contain brain images of previously unimaginable numbers. Combined with developments in data science, these massive data provide the potential to better understand the genetic underpinnings of brain diseases. However, different datasets, which are stored at different institutions, cannot always be shared directly due to privacy and legal concerns, thus limiting the full exploitation of big data in the study of brain disorders. Here we propose a federated learning framework for securely accessing and meta-analyzing any biomedical data without sharing individual information. We illustrate our framework by investigating brain structural relationships across diseases and clinical cohorts. The framework is first tested on synthetic data and then applied to multi-centric, multi-database studies including ADNI, PPMI, MIRIAD and UK Biobank, showing the potential of the approach for further applications in distributed analysis of multi-centric cohorts"
+  },
+  {
+    "source": "arxiv",
+    "title": "AI chatbots versus human healthcare professionals: a systematic review and meta-analysis of empathy in patient care",
+    "authors": [
+      "Alastair Howcroft",
+      "Amber Bennett-Weston",
+      "Ahmad Khan",
+      "Joseff Griffiths",
+      "Simon Gay",
+      "Jeremy Howick"
+    ],
+    "year": 2026,
+    "arxiv_id": "2602.05628v1",
+    "pdf_url": "https://arxiv.org/pdf/2602.05628v1",
+    "abstract": "Background: Empathy is widely recognized for improving patient outcomes, including reduced pain and anxiety and improved satisfaction, and its absence can cause harm. Meanwhile, use of artificial intelligence (AI)-based chatbots in healthcare is rapidly expanding, with one in five general practitioners using generative AI to assist with tasks such as writing letters. Some studies suggest AI chatbots can outperform human healthcare professionals (HCPs) in empathy, though findings are mixed and lack synthesis.   Sources of data: We searched multiple databases for studies comparing AI chatbots using large language models with human HCPs on empathy measures. We assessed risk of bias with ROBINS-I and synthesized findings using random-effects meta-analysis where feasible, whilst avoiding double counting.   Areas of agreement: We identified 15 studies (2023-2024). Thirteen studies reported statistically significantly higher empathy ratings for AI, with only two studies situated in dermatology favouring human responses. Of the 15 studies, 13 provided extractable data and were suitable for pooling. Meta-analysis of those 13 studies, all utilising ChatGPT-3.5/4, showed a standardized mean difference of 0.87 (95% CI, 0.54-1.20) favouring AI (P < .00001), roughly equivalent to a two-point increase on a 10-point scale.   Areas of controversy: Studies relied on text-based assessments that overlook non-verbal cues and evaluated empathy through proxy raters.   Growing points: Our findings indicate that, in text-only scenarios, AI chatbots are frequently perceived as more empathic than human HCPs.   Areas timely for developing research: Future research should validate these findings with direct patient evaluations and assess whether emerging voice-enabled AI systems can deliver similar empathic advantages."
+  },
+  {
+    "source": "arxiv",
+    "title": "Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging",
+    "authors": [
+      "Richard Osuala",
+      "Kaisar Kushibar",
+      "Lidia Garrucho",
+      "Akis Linardos",
+      "Zuzanna Szafranowska",
+      "Stefan Klein",
+      "Ben Glocker",
+      "Oliver Diaz"
+    ],
+    "year": 2021,
+    "arxiv_id": "2107.09543v2",
+    "pdf_url": "https://arxiv.org/pdf/2107.09543v2",
+    "abstract": "Despite technological and medical advances, the detection, interpretation, and treatment of cancer based on imaging data continue to pose significant challenges. These include inter-observer variability, class imbalance, dataset shifts, inter- and intra-tumour heterogeneity, malignancy determination, and treatment effect uncertainty. Given the recent advancements in Generative Adversarial Networks (GANs), data synthesis, and adversarial training, we assess the potential of these technologies to address a number of key challenges of cancer imaging. We categorise these challenges into (a) data scarcity and imbalance, (b) data access and privacy, (c) data annotation and segmentation, (d) cancer detection and diagnosis, and (e) tumour profiling, treatment planning and monitoring. Based on our analysis of 164 publications that apply adversarial training techniques in the context of cancer imaging, we highlight multiple underexplored solutions with research potential. We further contribute the Synthesis Study Trustworthiness Test (SynTRUST), a meta-analysis framework for assessing the validation rigour of medical image synthesis studies. SynTRUST is based on 26 concrete measures of thoroughness, reproducibility, usefulness, scalability, and tenability. Based on SynTRUST, we analyse 16 of the most promising cancer imaging challenge solutions and observe a high validation rigour in general, but also several desirable improvements. With this work, we strive to bridge the gap between the needs of the clinical cancer imaging community and the current and prospective research on data synthesis and adversarial networks in the artificial intelligence community."
+  }
+]

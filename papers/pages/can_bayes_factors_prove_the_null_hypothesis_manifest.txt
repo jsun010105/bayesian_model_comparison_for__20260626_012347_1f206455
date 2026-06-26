@@ -1,0 +1,11 @@
+PDF: papers/can_bayes_factors_prove_the_null_hypothesis.pdf
+Total pages: 17
+Pages per chunk: 3
+
+Chunks:
+  can_bayes_factors_prove_the_null_hypothesis_chunk_001.pdf: pages 1-3
+  can_bayes_factors_prove_the_null_hypothesis_chunk_002.pdf: pages 4-6
+  can_bayes_factors_prove_the_null_hypothesis_chunk_003.pdf: pages 7-9
+  can_bayes_factors_prove_the_null_hypothesis_chunk_004.pdf: pages 10-12
+  can_bayes_factors_prove_the_null_hypothesis_chunk_005.pdf: pages 13-15
+  can_bayes_factors_prove_the_null_hypothesis_chunk_006.pdf: pages 16-17

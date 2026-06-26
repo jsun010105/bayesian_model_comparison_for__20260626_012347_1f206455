@@ -1,0 +1,19 @@
+[project]
+name = "research-workspace"
+version = "0.1.0"
+description = "Bayesian model comparison for disambiguating null effects in AI alignment interventions"
+requires-python = ">=3.10"
+dependencies = [
+    "pymc>=6.0.1",
+    "arviz>=1.2.0",
+    "pingouin>=0.6.1",
+    "scipy>=1.18.0",
+    "statsmodels>=0.14.6",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "matplotlib>=3.11.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

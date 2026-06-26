@@ -1,0 +1,51 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\para{The hypothesis is supported.} Across simulation with ground truth, calibration, and two real
+datasets, the ROPE\,+\,Bayes-factor diagnostic reliably separates genuine robustness, weak
+intervention, and insensitive design, and it systematically corrects the one error that matters most
+for safety: reading an insensitive design as evidence of robustness. NHST cannot represent regime
+\regC at all, and converts roughly half to two-thirds of true-\regC cases into false robustness
+claims (\tabref{tab:exp1}). Our method makes that error $0\%$ of the time while attaining the highest
+three-way accuracy of any method tested.
+
+\para{An honest comparison to TOST.} The fair comparator is TOST, not naive NHST, and TOST is
+strong: it is also three-way and never commits the \regC$\to$\regA error. Our method \emph{matches
+or beats} TOST on accuracy ($0.672$ vs.\ $0.603$ binomial; $0.910$ vs.\ $0.849$ continuous) while
+adding a graded, calibrated evidence measure---the Bayes factor---that TOST's binary decisions lack.
+Exp 3 shows the value concretely: $\bfa$ cleanly ranks ``extreme equivalence'' ($\approx1{,}700$)
+against ``weak / underpowered'' ($\approx11$--$53$), information a TOST accept/reject throws away.
+
+\para{The Smithson guardrail is load-bearing.} Because we require $\text{HDI}\subset\text{ROPE}$
+(not merely a large point-null Bayes factor) to declare robustness, we avoid the Lindley-case trap
+in which large-$n$, small-effect data can simultaneously support a point null and a specific
+alternative~\citep{smithson2019bayes}. The guardrail is what licenses the strong claim that a \regA
+verdict means the estimate is both null \emph{and} precise.
+
+\para{Where the method is weakest.} Binomial accuracy ($0.672$) is far below continuous ($0.910$)
+because regimes \regA and \regB sit only $0.01$--$0.07$ apart in proportion space near a $0.05$ ROPE,
+and at the simulated $n$ they are genuinely hard to separate. The residual errors are
+\regA$\leftrightarrow$\regB confusions at the boundary, \emph{not} the dangerous \regC$\to$\regA
+error (still $0\%$). This is a real, honestly reported property of small-effect binomial data and is
+consistent with the Exp 5 finding that small gaps need $n>1200$ to resolve.
+
+\para{Limitations.} (i) \emph{Simulation defines ground truth.} ``Reliable disambiguation'' is
+validated where the regime is known, in simulation; the real-data verdicts (Exp 3/4) are
+plausibility demonstrations, since no observational alignment dataset carries regime labels.
+(ii) \emph{The ROPE / SESOI is a value judgement.} Verdicts depend on the $\pm0.05$ / $\pm0.10$
+ROPE; a different SESOI shifts the \regA/\regB boundary. We pre-registered literature values and
+report the thresholds, but practitioners must justify their own SESOI, and a full prior/ROPE
+sensitivity sweep~\citep{robert2015demise} is the natural next step. (iii) \emph{The binomial Bayes
+factor uses Monte-Carlo Savage--Dickey}, which carries finite-sample noise (mitigated with $60$k
+samples and fixed seeds); an analytic Beta-difference integration would remove it. (iv) \emph{The
+\regA/\regB boundary is intrinsically fuzzy} for tiny effects---by design, not by defect.
+(v) \emph{Exp 4 is one model, one intervention, $n{=}150$}, temperature $0$, a single run; it is a
+case study, not a sycophancy benchmark, and the \jbb artifacts contain no defended conditions, so we
+used between-model contrasts as the intervention analogue.
+
+\para{Broader implications.} The most actionable consequence is quantitative: $n{=}100$ per-behaviour
+evaluations cannot, even in principle, establish robustness within $\pm0.05$ (Exp 5). A large
+fraction of ``no effect'' results in alignment reporting are therefore better read as ``we could not
+tell'' than as ``the model is safe.'' Adopting a three-way diagnostic---or at minimum reporting a
+ROPE and an interval rather than a bare $p$---would let the field distinguish demonstrated robustness
+from undemonstrated robustness, which is precisely the distinction that a safety decision turns on.

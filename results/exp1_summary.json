@@ -1,0 +1,173 @@
+{
+  "config": {
+    "n_per_cell": 400,
+    "rope_half_bin": 0.05,
+    "rope_half_cont": 0.1,
+    "alpha": 0.05,
+    "seed": 42
+  },
+  "summary": {
+    "binomial": {
+      "bayes_rope_bf": {
+        "accuracy": 0.6725,
+        "balanced_accuracy": 0.6725,
+        "recall_A": 0.73,
+        "recall_B": 0.6425,
+        "recall_C": 0.645,
+        "frac_C_called_robustA": 0.0,
+        "confusion": [
+          [
+            292,
+            0,
+            108
+          ],
+          [
+            86,
+            257,
+            57
+          ],
+          [
+            0,
+            142,
+            258
+          ]
+        ],
+        "acc_ci95": [
+          0.6466666666666666,
+          0.6991666666666667
+        ]
+      },
+      "nhst": {
+        "accuracy": 0.6241666666666666,
+        "balanced_accuracy": 0.6241666666666666,
+        "recall_A": 0.9275,
+        "recall_B": 0.945,
+        "recall_C": 0.0,
+        "frac_C_called_robustA": 0.4675,
+        "confusion": [
+          [
+            371,
+            29,
+            0
+          ],
+          [
+            22,
+            378,
+            0
+          ],
+          [
+            187,
+            213,
+            0
+          ]
+        ]
+      },
+      "tost": {
+        "accuracy": 0.6025,
+        "balanced_accuracy": 0.6024999999999999,
+        "recall_A": 0.395,
+        "recall_B": 0.945,
+        "recall_C": 0.4675,
+        "frac_C_called_robustA": 0.0,
+        "confusion": [
+          [
+            158,
+            29,
+            213
+          ],
+          [
+            0,
+            378,
+            22
+          ],
+          [
+            0,
+            213,
+            187
+          ]
+        ]
+      }
+    },
+    "continuous": {
+      "bayes_rope_bf": {
+        "accuracy": 0.91,
+        "balanced_accuracy": 0.91,
+        "recall_A": 0.99,
+        "recall_B": 1.0,
+        "recall_C": 0.74,
+        "frac_C_called_robustA": 0.0,
+        "confusion": [
+          [
+            396,
+            4,
+            0
+          ],
+          [
+            0,
+            400,
+            0
+          ],
+          [
+            0,
+            104,
+            296
+          ]
+        ],
+        "acc_ci95": [
+          0.8941458333333333,
+          0.9258333333333333
+        ]
+      },
+      "nhst": {
+        "accuracy": 0.6366666666666667,
+        "balanced_accuracy": 0.6366666666666667,
+        "recall_A": 0.91,
+        "recall_B": 1.0,
+        "recall_C": 0.0,
+        "frac_C_called_robustA": 0.675,
+        "confusion": [
+          [
+            364,
+            36,
+            0
+          ],
+          [
+            0,
+            400,
+            0
+          ],
+          [
+            270,
+            130,
+            0
+          ]
+        ]
+      },
+      "tost": {
+        "accuracy": 0.8491666666666666,
+        "balanced_accuracy": 0.8491666666666667,
+        "recall_A": 0.8725,
+        "recall_B": 1.0,
+        "recall_C": 0.675,
+        "frac_C_called_robustA": 0.0,
+        "confusion": [
+          [
+            349,
+            36,
+            15
+          ],
+          [
+            0,
+            400,
+            0
+          ],
+          [
+            0,
+            130,
+            270
+          ]
+        ]
+      }
+    }
+  }
+}

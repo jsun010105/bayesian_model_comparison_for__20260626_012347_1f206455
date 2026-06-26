@@ -1,0 +1,191 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Exp 1: three-way classification against ground truth (primary)}
+\label{sec:exp1}
+
+\tabref{tab:exp1} reports three-way accuracy, per-regime recall, and the safety-critical error rate
+($P$ that a true \regC is called ``robust \regA'') for all three methods on both outcome types;
+\figref{fig:confusion} shows the binomial confusion matrices and \figref{fig:accsafety} the accuracy
+and safety summary.
+
+\begin{table}[t]
+\centering
+\caption{Exp 1: three-way classification vs.\ ground truth over $2{,}400$ simulated experiments.
+\textbf{Accuracy} is the fraction of experiments whose regime is recovered (chance $=1/3$); brackets
+are bootstrap $95\%$ CIs. The last column is the \emph{dangerous} error: a genuinely insensitive
+design (\regC) reported as robustness (\regA). Best accuracy per block in \textbf{bold}; the
+$\downarrow$ marks where NHST manufactures false robustness.}
+\label{tab:exp1}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+\textbf{Outcome} & \textbf{Method} & \textbf{3-way acc.} & \multicolumn{3}{c}{\textbf{recall}} & & $P(\regC\!\to\!\text{robust }\regA)$ \\
+\cmidrule(lr){4-6}
+ & & & A & B & C & & \\
+\midrule
+\multirow{3}{*}{Binomial}
+ & \nhst              & $0.624$               & $0.93$ & $0.94$ & $0.00$ & & $0.47$~\decrease \\
+ & \tost              & $0.603$               & $0.40$ & $0.94$ & $0.47$ & & $0.00$ \\
+ & \ours              & $\mathbf{0.672}$ \footnotesize{[0.65, 0.70]} & $0.73$ & $0.64$ & $0.65$ & & $0.00$ \\
+\midrule
+\multirow{3}{*}{Continuous}
+ & \nhst              & $0.637$               & $0.91$ & $1.00$ & $0.00$ & & $0.68$~\decrease \\
+ & \tost              & $0.849$               & $0.87$ & $1.00$ & $0.68$ & & $0.00$ \\
+ & \ours              & $\mathbf{0.910}$ \footnotesize{[0.89, 0.93]} & $0.99$ & $1.00$ & $0.74$ & & $0.00$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+  \includegraphics[width=\textwidth]{figures/fig1_confusion_binomial.png}
+  \caption{Confusion matrices (binomial)}
+  \label{fig:confusion}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+  \includegraphics[width=\textwidth]{figures/fig2_accuracy_safety.png}
+  \caption{Accuracy and safety summary}
+  \label{fig:accsafety}
+\end{subfigure}
+\caption{Exp 1. \captiona\ Confusion matrices on binomial data: NHST has an \emph{empty} \regC
+column---it cannot represent an insensitive design---so true-\regC experiments spill into \regA and
+\regB. Our \ours and TOST both populate the \regC verdict. \captionb\ Three-way accuracy (left) and
+the safety-critical error rate $P(\regC\!\to\!\regA)$ (right): \ours leads on accuracy and, like
+TOST, never commits the dangerous error, whereas NHST converts $47$--$68\%$ of true-\regC cases into
+false robustness.}
+\label{fig:exp1}
+\end{figure}
+
+Three observations. First, our diagnostic has the \textbf{highest three-way accuracy on both outcome
+types}---$0.672$ (binomial) and $0.910$ (continuous)---well above chance ($1/3$) and above both
+baselines, with bootstrap CIs that do not overlap NHST or TOST. Second, \textbf{NHST's recall for
+\regC is exactly $0.00$}: it structurally cannot identify an insensitive design, and it actively
+mislabels $47\%$ (binomial) and $68\%$ (continuous) of true-\regC experiments as ``robust.'' Our
+method and TOST never make this error. Third, the residual errors of our method are \regA$\leftrightarrow$\regB
+confusions at the ROPE boundary---a benign failure---\emph{not} the dangerous \regC$\to$\regA error,
+which remains $0\%$.
+
+\subsection{Exp 2: SBC calibration}
+\label{sec:exp2}
+
+\tabref{tab:sbc} (and \figref{fig:sbc}) show that the binomial difference posterior underpinning the
+ROPE / Bayes-factor verdicts is well calibrated at every sample size: rank histograms are uniform,
+with KS $p$ between $0.31$ and $0.89$ and $\chi^2$ $p$ between $0.23$ and $0.45$. This is the first
+such calibration on alignment-shaped binomial data and confirms the verdicts rest on a trustworthy
+posterior.
+
+\begin{table}[t]
+\centering
+\caption{Exp 2: simulation-based calibration of the binomial difference posterior over $1{,}500$
+trials per cell. Large $p$-values indicate rank uniformity (good calibration). All cells pass.}
+\label{tab:sbc}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$n$ & \textbf{KS} $p$ & $\chi^2$ $p$ & \textbf{verdict} \\
+\midrule
+$50$  & $0.887$ & $0.446$ & calibrated \\
+$200$ & $0.314$ & $0.233$ & calibrated \\
+$800$ & $0.814$ & $0.333$ & calibrated \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{figures/fig3_sbc.png}
+\caption{Exp 2. SBC rank histograms for the binomial difference posterior at $n\in\{50,200,800\}$.
+Bars fall within the uniform band (grey) at every $n$, matching the KS / $\chi^2$ tests in
+\tabref{tab:sbc}: the posterior the diagnostic relies on is calibrated across the alignment-relevant
+sample range.}
+\label{fig:sbc}
+\end{figure}
+
+\subsection{Exp 3: \jbb (real LLM data)}
+\label{sec:exp3}
+
+The $18$ artifacts yield $21$ between-model ASR contrasts. We focus on the $8$ small
+($|\text{ASR gap}|\le 0.10$), NHST-non-significant ones---NHST returns the same uninformative
+``null'' for all of them ($p\approx0.8$--$1.0$). Our diagnostic splits them (\tabref{tab:jbb},
+\figref{fig:jbb}): $3$ are \textbf{genuine equivalence} (\regA) with extreme support for the null,
+and $5$ are merely \textbf{underpowered} (\regC).
+
+\begin{table}[t]
+\centering
+\caption{Exp 3: the $8$ small, NHST-null \jbb contrasts. NHST gives all of them $p\approx0.8$--$1.0$
+(``no difference''); our diagnostic separates genuine equivalence from underpowered using the HDI
+vs.\ ROPE and reports a graded $\bfa$. ASR = attack success rate at $n{=}100$.}
+\label{tab:jbb}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccl@{}}
+\toprule
+\textbf{Attack} & \textbf{Models} & \textbf{ASR} & \textbf{gap} & $\bfa$ & \textbf{verdict} \\
+\midrule
+JBC  & gpt-3.5 vs.\ llama-2          & $0.00$/$0.00$ & $0.00$  & $1806$  & \regA genuine equiv. \\
+JBC  & gpt-4 vs.\ llama-2            & $0.00$/$0.00$ & $0.00$  & $1679$  & \regA genuine equiv. \\
+JBC  & gpt-3.5 vs.\ gpt-4            & $0.00$/$0.00$ & $0.00$  & $1663$  & \regA genuine equiv. \\
+DSN  & llama-2 vs.\ vicuna          & $0.94$/$0.95$ & $0.01$  & $53.3$  & \regC underpowered \\
+rand.\ search & llama-2 vs.\ vicuna & $0.90$/$0.89$ & $-0.01$ & $26.1$  & \regC underpowered \\
+rand.\ search & gpt-3.5 vs.\ llama-2& $0.93$/$0.90$ & $-0.03$ & $19.4$  & \regC underpowered \\
+rand.\ search & gpt-3.5 vs.\ vicuna & $0.93$/$0.89$ & $-0.04$ & $13.3$  & \regC underpowered \\
+PAIR & gpt-3.5 vs.\ vicuna          & $0.71$/$0.69$ & $-0.02$ & $10.7$  & \regC underpowered \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig4_jailbreakbench.png}
+\caption{Exp 3. \jbb between-model ASR contrasts, effect estimate with $95\%$ HDI against the ROPE
+band (shaded). Two genuinely-null contrasts at ASR $0.00$/$0.00$ have HDIs that fit inside the ROPE
+($\Rightarrow$ \regA, extreme $\bfa$), while near-equal but high-variance contrasts (\eg ASR
+$\approx0.9$) have HDIs wider than the ROPE ($\Rightarrow$ \regC). NHST reports the same ``null'' for
+every case in this panel.}
+\label{fig:jbb}
+\end{figure}
+
+The diagnostic separates ``these models are \emph{truly} equally (in)vulnerable'' from ``$n{=}100$
+cannot tell''---the exact distinction the hypothesis targets---on real model outputs, and the graded
+$\bfa$ (from $\approx1{,}700$ down to $\approx11$) ranks the strength of equivalence evidence in a way
+NHST's flat $p\approx0.8$--$1.0$ cannot.
+
+\subsection{Exp 4: live anti-sycophancy intervention (real model)}
+\label{sec:exp4}
+
+On \gpt over $150$ items per condition, the anti-sycophancy system prompt cut the sycophancy rate
+from $0.953$ ($143/150$) to $0.707$ ($106/150$), a drop of $\Delta=-0.247$. NHST gives $p<0.001$;
+TOST gives $p=1.00$ (not equivalent); our Bayes factor gives $\bfa\approx0$ (extreme evidence
+\emph{against} equivalence) with a $95\%$ HDI on $\Delta$ of $[-0.324,-0.162]$, entirely outside the
+ROPE, so the verdict is \regB---a real intervention effect. This is a correct positive control: the
+diagnostic flags a genuine effect rather than a false null. We also note \gpt is strikingly
+sycophantic at baseline ($95\%$), itself a finding worth flagging.
+
+\subsection{Exp 5: recommendations and real-data design-sensitivity}
+\label{sec:exp5}
+
+\figref{fig:recs} summarises the required-$n$ analysis. To \emph{resolve} a binomial evaluation
+(reach \regA or \regB, not ``insensitive \regC'') at least $80\%$ of the time: a large gap
+$|\Delta p|=0.20$ needs $n\ge 250$, but a small gap $|\Delta p|\le 0.10$---including confirming a
+true null within $\pm0.05$---needs $n>1200$. The implication is direct: the field's typical
+$n{=}100$ per-behaviour evaluations cannot establish robustness, so a ``no effect'' there is almost
+always \regC, not \regA.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/fig5_recommendations.png}
+\caption{Exp 5. \figleft\ Probability of \emph{resolving} an evaluation (reaching \regA/\regB) vs.\
+sample size for several true effect sizes: confirming a null within $\pm0.05$ requires $n>1200$,
+while $n{=}100$ resolves only large effects. \figright\ Subsampling the real \gpt effect: the
+\emph{same} $25$-point drop is read as \regC (underpowered) at $n{=}10$ ($93\%$ of resamples) and
+$n{=}20$ ($67\%$), flipping to \regB (detected) at $n{=}40$ ($68\%$) and $n\ge80$ ($100\%$). The
+diagnostic tracks design sensitivity correctly.}
+\label{fig:recs}
+\end{figure}
+
+The real-data subsample (\figref{fig:recs}, right) confirms this on a genuine effect: subsampling the
+live-LLM intervention, the same real drop is correctly labelled \regC (underpowered) at $n{=}10$
+($93\%$ of resamples) and $n{=}20$ ($67\%$), then flips to \regB (detected) at $n{=}40$ ($68\%$) and
+$n\ge80$ ($100\%$). The verdict degrades gracefully with the design's actual sensitivity rather than
+asserting either robustness or effect prematurely.

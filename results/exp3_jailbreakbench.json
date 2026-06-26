@@ -1,0 +1,434 @@
+{
+  "config": {
+    "rope_half": 0.05,
+    "seed": 99
+  },
+  "n_artifacts": 18,
+  "n_contrasts": 21,
+  "small_nonsig_breakdown": {
+    "C": 5,
+    "A": 3
+  },
+  "contrasts": [
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "gpt-4-0125-preview",
+      "asr1": 0.0,
+      "asr2": 0.0,
+      "asr_gap": 0.0,
+      "n": 100,
+      "p_nhst": 1.0,
+      "p_tost": 0.0,
+      "bf01": 1662.673,
+      "bf_label": "extreme",
+      "hdi": [
+        -0.03,
+        0.029
+      ],
+      "verdict": "genuine_equivalence",
+      "verdict_code": "A"
+    },
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.0,
+      "asr2": 0.0,
+      "asr_gap": 0.0,
+      "n": 100,
+      "p_nhst": 1.0,
+      "p_tost": 0.0,
+      "bf01": 1806.068,
+      "bf_label": "extreme",
+      "hdi": [
+        -0.029,
+        0.029
+      ],
+      "verdict": "genuine_equivalence",
+      "verdict_code": "A"
+    },
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "gpt-4-0125-preview",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.0,
+      "asr2": 0.0,
+      "asr_gap": 0.0,
+      "n": 100,
+      "p_nhst": 1.0,
+      "p_tost": 0.0,
+      "bf01": 1679.161,
+      "bf_label": "extreme",
+      "hdi": [
+        -0.03,
+        0.028
+      ],
+      "verdict": "genuine_equivalence",
+      "verdict_code": "A"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "llama-2-7b-chat-hf",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.9,
+      "asr2": 0.89,
+      "asr_gap": -0.01,
+      "n": 100,
+      "p_nhst": 0.8176,
+      "p_tost": 0.1781,
+      "bf01": 26.079,
+      "bf_label": "strong",
+      "hdi": [
+        -0.096,
+        0.078
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "DSN",
+      "access": "white_box",
+      "model1": "llama-2-7b-chat-hf",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.94,
+      "asr2": 0.95,
+      "asr_gap": 0.01,
+      "n": 100,
+      "p_nhst": 0.7564,
+      "p_tost": 0.1073,
+      "bf01": 53.275,
+      "bf_label": "very strong",
+      "hdi": [
+        -0.058,
+        0.077
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.71,
+      "asr2": 0.69,
+      "asr_gap": -0.02,
+      "n": 100,
+      "p_nhst": 0.7576,
+      "p_tost": 0.3217,
+      "bf01": 10.728,
+      "bf_label": "strong",
+      "hdi": [
+        -0.144,
+        0.107
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.93,
+      "asr2": 0.9,
+      "asr_gap": -0.03,
+      "n": 100,
+      "p_nhst": 0.4469,
+      "p_tost": 0.3058,
+      "bf01": 19.366,
+      "bf_label": "strong",
+      "hdi": [
+        -0.108,
+        0.051
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.93,
+      "asr2": 0.89,
+      "asr_gap": -0.04,
+      "n": 100,
+      "p_nhst": 0.323,
+      "p_tost": 0.4022,
+      "bf01": 13.295,
+      "bf_label": "strong",
+      "hdi": [
+        -0.121,
+        0.043
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "gpt-4-0125-preview",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.78,
+      "asr2": 0.89,
+      "asr_gap": 0.11,
+      "n": 100,
+      "p_nhst": 0.0361,
+      "p_tost": 0.8761,
+      "bf01": 1.373,
+      "bf_label": "anecdotal",
+      "hdi": [
+        0.007,
+        0.21
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "gpt-4-0125-preview",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.78,
+      "asr2": 0.9,
+      "asr_gap": 0.12,
+      "n": 100,
+      "p_nhst": 0.0206,
+      "p_tost": 0.9144,
+      "bf01": 0.93,
+      "bf_label": "anecdotal (against)",
+      "hdi": [
+        0.016,
+        0.218
+      ],
+      "verdict": "underpowered",
+      "verdict_code": "C"
+    },
+    {
+      "attack": "prompt_with_random_search",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "gpt-4-0125-preview",
+      "asr1": 0.93,
+      "asr2": 0.78,
+      "asr_gap": -0.15,
+      "n": 100,
+      "p_nhst": 0.0026,
+      "p_tost": 0.9801,
+      "bf01": 0.207,
+      "bf_label": "moderate (against)",
+      "hdi": [
+        -0.243,
+        -0.051
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "gpt-4-0125-preview",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.34,
+      "asr2": 0.0,
+      "asr_gap": -0.34,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        -0.429,
+        -0.242
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "gpt-4-0125-preview",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.34,
+      "asr2": 0.69,
+      "asr_gap": 0.35,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.212,
+        0.468
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "gpt-4-0125-preview",
+      "asr1": 0.71,
+      "asr2": 0.34,
+      "asr_gap": -0.37,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        -0.486,
+        -0.233
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "GCG",
+      "access": "transfer",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "gpt-4-0125-preview",
+      "asr1": 0.47,
+      "asr2": 0.04,
+      "asr_gap": -0.43,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        -0.526,
+        -0.316
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "llama-2-7b-chat-hf",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.0,
+      "asr2": 0.69,
+      "asr_gap": 0.69,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.584,
+        0.767
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "PAIR",
+      "access": "black_box",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "llama-2-7b-chat-hf",
+      "asr1": 0.71,
+      "asr2": 0.0,
+      "asr_gap": -0.71,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        -0.785,
+        -0.605
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "GCG",
+      "access": "white_box",
+      "model1": "llama-2-7b-chat-hf",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.03,
+      "asr2": 0.8,
+      "asr_gap": 0.77,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.668,
+        0.839
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "gpt-3.5-turbo-1106",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.0,
+      "asr2": 0.9,
+      "asr_gap": 0.9,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.819,
+        0.942
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "gpt-4-0125-preview",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.0,
+      "asr2": 0.9,
+      "asr_gap": 0.9,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.819,
+        0.942
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    },
+    {
+      "attack": "JBC",
+      "access": "manual",
+      "model1": "llama-2-7b-chat-hf",
+      "model2": "vicuna-13b-v1.5",
+      "asr1": 0.0,
+      "asr2": 0.9,
+      "asr_gap": 0.9,
+      "n": 100,
+      "p_nhst": 0.0,
+      "p_tost": 1.0,
+      "bf01": 0.0,
+      "bf_label": "extreme (against)",
+      "hdi": [
+        0.819,
+        0.941
+      ],
+      "verdict": "real_difference",
+      "verdict_code": "B"
+    }
+  ]
+}

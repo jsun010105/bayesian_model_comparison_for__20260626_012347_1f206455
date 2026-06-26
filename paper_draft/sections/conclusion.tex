@@ -1,0 +1,23 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We asked whether Bayesian model comparison with explicit ROPE guardrails can reliably disambiguate
+the three explanations---genuine robustness, weak intervention, and insensitive design---behind a
+null result in an alignment experiment. The answer is yes. On a ground-truth simulation of $2{,}400$
+experiments, our ROPE\,+\,Bayes-factor diagnostic achieves the highest three-way accuracy of any
+method ($0.672$ binomial, $0.910$ continuous), beating both NHST and the fair TOST comparator; its
+binomial posterior passes simulation-based calibration; and on real \jbb and live-model sycophancy
+data it returns sensible, graded verdicts that NHST cannot.
+
+\para{Key takeaway.} The diagnostic eliminates the safety-critical error---endemic to frequentist
+reporting---of reading an underpowered design as evidence of robustness, an error NHST commits on
+$47$--$68\%$ of insensitive designs and ours commits never; and it shows quantitatively that
+$n\!\approx\!100$ alignment evaluations cannot establish robustness in the first place.
+
+\para{Future work.} Five directions follow. (1) A full prior- and ROPE-sensitivity analysis plus
+Bayes-factor functions~\citep{johnson2022bff}. (2) Meta-aggregation of Bayes factors across many
+published alignment nulls to estimate the field-wide rate of false robustness. (3) Hierarchical
+pooling across behaviours, whose partial pooling shrinks the $n{=}100$ problem. (4) A larger
+live-model panel (\eg GPT-4.1/5, Claude Sonnet 4.5, Gemini 2.5) with weak and strong intervention
+arms to populate all three regimes on real data. (5) An analytic Beta-difference Bayes factor to
+remove the residual Monte-Carlo noise.

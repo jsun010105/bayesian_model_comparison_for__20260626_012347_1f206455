@@ -1,0 +1,18 @@
+AI alignment papers routinely report that an intervention ``had no significant effect'' on a
+misalignment behaviour such as sycophancy or jailbreak susceptibility. Under frequentist null
+hypothesis significance testing (NHST), this $p>.05$ is uninterpretable: it conflates a genuinely
+robust model, a real-but-weak intervention, and an experiment too small or noisy to detect
+anything. Mistaking the last case for the first declares safety the data never established. We
+build a Bayesian diagnostic---a region-of-practical-equivalence (ROPE) plus Bayes-factor decision
+rule that, heeding Smithson's ``Lindley-case'' warning, never infers robustness from a bare
+point-null Bayes factor---and test whether it can reliably tell these three regimes apart. On a
+ground-truth simulation of 2{,}400 alignment experiments it classifies the regimes at $0.67$
+(binomial) and $0.91$ (continuous) accuracy, beating both NHST ($0.62$/$0.64$) and the fair
+frequentist comparator TOST ($0.60$/$0.85$). Critically, NHST mislabels $47$--$68\%$ of genuinely
+insensitive designs as ``robust''---the dangerous error---while our diagnostic does so $0\%$ of the
+time; its binomial posterior passes simulation-based calibration ($\text{KS } p=0.31$--$0.89$). On
+real data it resolves $3$ of $8$ NHST-null \jbb model contrasts as genuine equivalence
+($\bfa\!\approx\!1{,}700$) and $5$ as merely underpowered, and correctly flags a live
+anti-sycophancy intervention on \gpt ($95.3\%\!\to\!70.7\%$) as a real effect. It also shows that
+confirming robustness within $\pm0.05$ needs $n>1200$, so the field's typical $n{=}100$ evaluations
+cannot establish robustness even in principle.

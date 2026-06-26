@@ -1,0 +1,71 @@
+\section{Introduction}
+\label{sec:intro}
+
+A safety evaluation that returns ``no significant change'' is, in practice, read as reassurance. An
+alignment intervention---a system prompt, a fine-tune, an activation steer---is applied, a
+misalignment behaviour such as sycophancy or jailbreak susceptibility is measured before and after,
+a frequentist test returns $p>.05$, and the reader concludes the model is robust. But a
+non-significant $p$ is not evidence of absence. It is consistent with at least three very different
+worlds: (\textbf{A}) the model is genuinely robust and the true effect is negligible; (\textbf{B})
+the intervention had a real but small effect that the test was powered to detect yet still sits
+near the boundary of what matters; and (\textbf{C}) the experiment was simply too small or too
+noisy to detect a real, meaningful effect. Conflating world \regC with world \regA means
+\emph{declaring safety the data never established}---a false-negative on a safety-critical decision.
+
+{\bf Why this matters now.} Alignment evaluations live in exactly the regime where this confusion
+is most damaging: per-behaviour binary outcomes (jailbroken / not, sycophantic / not) with small
+samples ($n\!\approx\!100$ is typical) and small-but-real effect sizes. In this small-effect,
+small-to-moderate-$n$ corner, the standard frequentist reading of a null is structurally unable to
+distinguish ``robust'' from ``underpowered.'' The cost of getting it wrong is not an inflated error
+bar in a psychology study; it is shipping a model that was never shown to be safe.
+
+{\bf The gap.} The statistics literature has long known that a frequentist non-significant $p$
+cannot support a null~\citep{lakens2018tost}, and Bayesian model comparison promises to
+\emph{quantify} evidence for a null via Bayes factors. But two obstacles have kept this from being
+applied to alignment. First, \citet{smithson2019bayes} shows that in the small-effect / large-$n$
+regime a bare point-null Bayes factor misleads (``Lindley cases''): the same data can support a
+point null \emph{and} a specific alternative. Second, calibration of Bayes-factor null tests has
+only been demonstrated on psychology-style continuous data, never on the binomial, per-behaviour
+data that alignment evaluations actually produce. No prior work applies formal Bayesian model
+comparison to \emph{triage} alignment null results into robustness / weak-intervention /
+insensitive-design.
+
+{\bf Our approach.} We close this gap with a three-way diagnostic built from a ROPE\,+\,Bayes-factor
+decision rule (\secref{sec:method}). The rule declares genuine robustness (\regA) only when the
+$95\%$ highest-density interval (HDI) on the effect lies \emph{entirely inside} a
+region of practical equivalence---following Smithson's guardrail, it never infers robustness from a
+large Bayes factor alone. It declares a real effect (\regB) when the HDI excludes the ROPE, and
+flags an insensitive design (\regC) when the HDI is wider than the ROPE itself and straddles a
+boundary, so the design \emph{cannot} demonstrate equivalence regardless of where the estimate
+sits. We validate this against ground truth in simulation, calibrate the binomial posterior with
+simulation-based calibration (SBC), and apply it to two real alignment datasets: \jbb artifacts of
+real LLM outputs and a live anti-sycophancy intervention run through \gpt.
+
+{\bf Results preview.} On $2{,}400$ simulated experiments with known regime labels, our diagnostic
+attains the highest three-way accuracy of any method on both outcome types---$0.672$ (binomial) and
+$0.910$ (continuous)---above NHST ($0.624$/$0.637$) and TOST ($0.603$/$0.849$). NHST mislabels
+$47\%$ (binomial) and $68\%$ (continuous) of genuinely insensitive designs as ``robust''; our
+method does so $0\%$ of the time. On \jbb it resolves $3$ of $8$ NHST-null model contrasts as
+genuine equivalence ($\bfa\!\approx\!1{,}700$) and $5$ as underpowered, a distinction NHST cannot
+make (all give $p\!\approx\!0.8$--$1.0$). And it shows quantitatively that confirming robustness
+within $\pm0.05$ needs $n>1200$, so $n{=}100$ evaluations cannot establish robustness in principle.
+
+\para{Contributions.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=2pt]
+  \item We formalise the interpretation of an alignment null as a \textbf{three-way classification}
+        (genuine robustness / weak intervention / insensitive design) and build a calibrated
+        ROPE\,+\,Bayes-factor diagnostic for it that respects the Smithson guardrail.
+  \item We \textbf{validate against ground truth}: on $2{,}400$ simulated experiments the diagnostic
+        beats both NHST and the fair TOST comparator on three-way accuracy, and---unlike NHST---never
+        commits the safety-critical error of reading an insensitive design as robustness.
+  \item We run the \textbf{first SBC calibration} of a Bayes-factor null test on alignment-shaped
+        binomial data, and apply the diagnostic to \textbf{real LLM data} (\jbb artifacts and a live
+        \gpt sycophancy intervention), producing concrete, graded verdicts NHST cannot.
+  \item We derive \textbf{design-sensitivity guidance}: confirming robustness within $\pm0.05$ needs
+        $n>1200$, exposing a systematic blind spot in the $n{=}100$ evaluations that dominate the field.
+\end{itemize}
+
+The rest of the paper reviews related work (\secref{sec:related}), details the diagnostic and
+experimental setup (\secref{sec:method}), presents results across simulation, calibration, and real
+data (\secref{sec:results}), and discusses interpretation and limitations
+(\secref{sec:discussion}).

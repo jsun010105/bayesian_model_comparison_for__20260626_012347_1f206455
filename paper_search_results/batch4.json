@@ -1,0 +1,1145 @@
+[
+  {
+    "source": "arxiv",
+    "title": "A tutorial on generalizing the default Bayesian t-test via posterior sampling and encompassing priors",
+    "authors": [
+      "Thomas J. Faulkenberry"
+    ],
+    "year": 2018,
+    "arxiv_id": "1812.03092v2",
+    "pdf_url": "https://arxiv.org/pdf/1812.03092v2",
+    "abstract": "With the advent of so-called default Bayesian hypothesis tests, scientists in applied fields have gained access to a powerful and principled method for testing hypotheses. However, such default tests usually come with a compromise, requiring the analyst to accept a one-size-fits-all approach to hypothesis testing. Further, such tests may not have the flexibility to test problems the scientist really cares about. In this tutorial, I demonstrate a flexible approach to generalizing one specific default test (the JZS t-test; Rouder et al., 2009) that is becoming increasingly popular in the social and behavioral sciences. The approach uses two theoretical results, the Savage-Dickey density ratio (Dickey and Lientz, 1980) and the technique of encompassing priors (Klugkist et al., 2005) in combination with MCMC sampling via an easy-to-use probabilistic modeling package for R called Greta. Through a comprehensive mathematical description of the techniques as well as illustrative examples, the reader is presented with a general, flexible workflow that can be extended to solve problems relevant to his or her own work."
+  },
+  {
+    "source": "arxiv",
+    "title": "An analytical approach to Bayesian evidence computation",
+    "authors": [
+      "Juan Garcia-Bellido"
+    ],
+    "year": 2023,
+    "arxiv_id": "2301.13783v1",
+    "pdf_url": "https://arxiv.org/pdf/2301.13783v1",
+    "abstract": "The Bayesian evidence is a key tool in model selection, allowing a comparison of models with different numbers of parameters. Its use in analysis of cosmological models has been limited by difficulties in calculating it, with current numerical algorithms requiring supercomputers. In this paper we give exact formulae for the Bayesian evidence in the case of Gaussian likelihoods with arbitrary correlations and top-hat priors, and approximate formulae for the case of likelihood distributions with leading non-Gaussianities (skewness and kurtosis). We apply these formulae to cosmological models with and without isocurvature components, and compare with results we previously obtained using numerical thermodynamic integration. We find that the results are of lower precision than the thermodynamic integration, while still being good enough to be useful."
+  },
+  {
+    "source": "arxiv",
+    "title": "Bayesian Variable Selection and Estimation for Group Lasso",
+    "authors": [
+      "Xiaofan Xu",
+      "Malay Ghosh"
+    ],
+    "year": 2015,
+    "arxiv_id": "1512.01013v1",
+    "pdf_url": "https://arxiv.org/pdf/1512.01013v1",
+    "abstract": "The paper revisits the Bayesian group lasso and uses spike and slab priors for group variable selection. In the process, the connection of our model with penalized regression is demonstrated, and the role of posterior median for thresholding is pointed out. We show that the posterior median estimator has the oracle property for group variable selection and estimation under orthogonal designs, while the group lasso has suboptimal asymptotic estimation rate when variable selection consistency is achieved. Next we consider bi-level selection problem and propose the Bayesian sparse group selection again with spike and slab priors to select variables both at the group level and also within a group. We demonstrate via simulation that the posterior median estimator of our spike and slab models has excellent performance for both variable selection and estimation."
+  },
+  {
+    "source": "arxiv",
+    "title": "Bayesian Model Selection Based on Proper Scoring Rules",
+    "authors": [
+      "A. Philip Dawid",
+      "Monica Musio"
+    ],
+    "year": 2014,
+    "arxiv_id": "1409.5291v2",
+    "pdf_url": "https://arxiv.org/pdf/1409.5291v2",
+    "abstract": "Bayesian model selection with improper priors is not well-defined because of the dependence of the marginal likelihood on the arbitrary scaling constants of the within-model prior densities. We show how this problem can be evaded by replacing marginal log-likelihood by a homogeneous proper scoring rule, which is insensitive to the scaling constants. Suitably applied, this will typically enable consistent selection of the true model."
+  },
+  {
+    "source": "arxiv",
+    "title": "Bayesian Nonparametric Weighted Sampling Inference",
+    "authors": [
+      "Yajuan Si",
+      "Natesh S. Pillai",
+      "Andrew Gelman"
+    ],
+    "year": 2013,
+    "arxiv_id": "1309.1799v4",
+    "pdf_url": "https://arxiv.org/pdf/1309.1799v4",
+    "abstract": "It has historically been a challenge to perform Bayesian inference in a design-based survey context. The present paper develops a Bayesian model for sampling inference in the presence of inverse-probability weights. We use a hierarchical approach in which we model the distribution of the weights of the nonsampled units in the population and simultaneously include them as predictors in a nonparametric Gaussian process regression. We use simulation studies to evaluate the performance of our procedure and compare it to the classical design-based estimator. We apply our method to the Fragile Family and Child Wellbeing Study. Our studies find the Bayesian nonparametric finite population estimator to be more robust than the classical design-based estimator without loss in efficiency, which works because we induce regularization for small cells and thus this is a way of automatically smoothing the highly variable weights."
+  },
+  {
+    "source": "arxiv",
+    "title": "Smoothing and mean-covariance estimation of functional data with a Bayesian hierarchical model",
+    "authors": [
+      "Jingjing Yang",
+      "Hongxiao Zhu",
+      "Taeryon Choi",
+      "Dennis D. Cox"
+    ],
+    "year": 2014,
+    "arxiv_id": "1402.5723v5",
+    "pdf_url": "https://arxiv.org/pdf/1402.5723v5",
+    "abstract": "Functional data, with basic observational units being functions (e.g., curves, surfaces) varying over a continuum, are frequently encountered in various applications. While many statistical tools have been developed for functional data analysis, the issue of smoothing all functional observations simultaneously is less studied. Existing methods often focus on smoothing each individual function separately, at the risk of removing important systematic patterns common across functions. We propose a nonparametric Bayesian approach to smooth all functional observations simultaneously and nonparametrically. In the proposed approach, we assume that the functional observations are independent Gaussian processes subject to a common level of measurement errors, enabling the borrowing of strength across all observations. Unlike most Gaussian process regression models that rely on pre-specified structures for the covariance kernel, we adopt a hierarchical framework by assuming a Gaussian process prior for the mean function and an Inverse-Wishart process prior for the covariance function. These prior assumptions induce an automatic mean-covariance estimation in the posterior inference in addition to the simultaneous smoothing of all observations. Such a hierarchical framework is flexible enough to incorporate functional data with different characteristics, including data measured on either common or uncommon grids, and data with either stationary or nonstationary covariance structures. Simulations and real data analysis demonstrate that, in comparison with alternative methods, the proposed Bayesian approach achieves better smoothing accuracy and comparable mean-covariance estimation results. Furthermore, it can successfully retain the systematic patterns in the functional observations that are usually neglected by the existing functional data analyses based on individual-curve smoothing."
+  },
+  {
+    "source": "arxiv",
+    "title": "Two-sample Bayesian Nonparametric Hypothesis Testing",
+    "authors": [
+      "Chris C. Holmes",
+      "Fran\u00e7ois Caron",
+      "Jim E. Griffin",
+      "David A. Stephens"
+    ],
+    "year": 2009,
+    "arxiv_id": "0910.5060v3",
+    "pdf_url": "https://arxiv.org/pdf/0910.5060v3",
+    "abstract": "In this article we describe Bayesian nonparametric procedures for two-sample hypothesis testing. Namely, given two sets of samples $\\mathbf{y}^{\\scriptscriptstyle(1)}\\;$\\stackrel{\\scriptscriptstyle{iid}}{\\s im}$\\;F^{\\scriptscriptstyle(1)}$ and $\\mathbf{y}^{\\scriptscriptstyle(2 )}\\;$\\stackrel{\\scriptscriptstyle{iid}}{\\sim}$\\;F^{\\scriptscriptstyle( 2)}$, with $F^{\\scriptscriptstyle(1)},F^{\\scriptscriptstyle(2)}$ unknown, we wish to evaluate the evidence for the null hypothesis $H_0:F^{\\scriptscriptstyle(1)}\\equiv F^{\\scriptscriptstyle(2)}$ versus the alternative $H_1:F^{\\scriptscriptstyle(1)}\\neq F^{\\scriptscriptstyle(2)}$. Our method is based upon a nonparametric P\u00f3lya tree prior centered either subjectively or using an empirical procedure. We show that the P\u00f3lya tree prior leads to an analytic expression for the marginal likelihood under the two hypotheses and hence an explicit measure of the probability of the null $\\mathrm{Pr}(H_0|\\{\\mathbf {y}^{\\scriptscriptstyle(1)},\\mathbf{y}^{\\scriptscriptstyle(2)}\\}\\mathbf{)}$."
+  },
+  {
+    "source": "arxiv",
+    "title": "Posterior Belief Assessment: Extracting Meaningful Subjective Judgements from Bayesian Analyses with Complex Statistical Models",
+    "authors": [
+      "Daniel Williamson",
+      "Michael Goldstein"
+    ],
+    "year": 2015,
+    "arxiv_id": "1512.00969v1",
+    "pdf_url": "https://arxiv.org/pdf/1512.00969v1",
+    "abstract": "In this paper, we are concerned with attributing meaning to the results of a Bayesian analysis for a problem which is sufficiently complex that we are unable to assert a precise correspondence between the expert probabilistic judgements of the analyst and the particular forms chosen for the prior specification and the likelihood for the analysis. In order to do this, we propose performing a finite collection of additional Bayesian analyses under alternative collections of prior and likelihood modelling judgements that we may also view as representative of our prior knowledge and the problem structure, and use these to compute posterior belief assessments for key quantities of interest. We show that these assessments are closer to our true underlying beliefs than the original Bayesian analysis and use the temporal sure preference principle to establish a probabilistic relationship between our true posterior judgements, our posterior belief assessment and our original Bayesian analysis to make this precise. We exploit second order exchangeability in order to generalise our approach to situations where there are infinitely many alternative Bayesian analyses we might consider as informative for our true judgements so that the method remains tractable even in these cases. We argue that posterior belief assessment is a tractable and powerful alternative to robust Bayesian analysis. We describe a methodology for computing posterior belief assessments in even the most complex of statistical models and illustrate with an example of calibrating an expensive ocean model in order to quantify uncertainty about global mean temperature in the real ocean."
+  },
+  {
+    "source": "arxiv",
+    "title": "Asymptotic Properties of Bayesian Predictive Densities When the Distributions of Data and Target Variables are Different",
+    "authors": [
+      "Fumiyasu Komaki"
+    ],
+    "year": 2015,
+    "arxiv_id": "1503.07643v1",
+    "pdf_url": "https://arxiv.org/pdf/1503.07643v1",
+    "abstract": "Bayesian predictive densities when the observed data $x$ and the target variable $y$ to be predicted have different distributions are investigated by using the framework of information geometry. The performance of predictive densities is evaluated by the Kullback--Leibler divergence. The parametric models are formulated as Riemannian manifolds. In the conventional setting in which $x$ and $y$ have the same distribution, the Fisher--Rao metric and the Jeffreys prior play essential roles. In the present setting in which $x$ and $y$ have different distributions, a new metric, which we call the predictive metric, constructed by using the Fisher information matrices of $x$ and $y$, and the volume element based on the predictive metric play the corresponding roles. It is shown that Bayesian predictive densities based on priors constructed by using non-constant positive superharmonic functions with respect to the predictive metric asymptotically dominate those based on the volume element prior of the predictive metric."
+  },
+  {
+    "source": "arxiv",
+    "title": "On default priors for robust Bayesian estimation with divergences",
+    "authors": [
+      "Tomoyuki Nakagawa",
+      "Shintaro Hashimoto"
+    ],
+    "year": 2020,
+    "arxiv_id": "2004.13991v3",
+    "pdf_url": "https://arxiv.org/pdf/2004.13991v3",
+    "abstract": "This paper presents objective priors for robust Bayesian estimation against outliers based on divergences. The minimum $\u03b3$-divergence estimator is well-known to work well estimation against heavy contamination. The robust Bayesian methods by using quasi-posterior distributions based on divergences have been also proposed in recent years. In objective Bayesian framework, the selection of default prior distributions under such quasi-posterior distributions is an important problem. In this study, we provide some properties of reference and moment matching priors under the quasi-posterior distribution based on the $\u03b3$-divergence. In particular, we show that the proposed priors are approximately robust under the condition on the contamination distribution without assuming any conditions on the contamination ratio. Some simulation studies are also presented."
+  },
+  {
+    "source": "arxiv",
+    "title": "Objective Bayesian Inference for Bilateral Data",
+    "authors": [
+      "Cyr Emile M'lan",
+      "Ming-Hui Chen"
+    ],
+    "year": 2015,
+    "arxiv_id": "1504.06523v1",
+    "pdf_url": "https://arxiv.org/pdf/1504.06523v1",
+    "abstract": "This paper presents three objective Bayesian methods for analyzing bilateral data under Dallal's model and the saturated model. Three parameters are of interest, namely, the risk difference, the risk ratio, and the odds ratio. We derive Jeffreys' prior and Bernardo's reference prior associated with the three parameters that characterize Dallal's model. We derive the functional forms of the posterior distributions of the risk difference and the risk ratio and discuss how to sample from their posterior distributions. We demonstrate the use of the proposed methodology with two real data examples. We also investigate small, moderate, and large sample properties of the proposed methodology and the frequentist counterpart via simulations."
+  },
+  {
+    "source": "arxiv",
+    "title": "Compound Poisson Processes, Latent Shrinkage Priors and Bayesian Nonconvex Penalization",
+    "authors": [
+      "Zhihua Zhang",
+      "Jin Li"
+    ],
+    "year": 2013,
+    "arxiv_id": "1308.6069v3",
+    "pdf_url": "https://arxiv.org/pdf/1308.6069v3",
+    "abstract": "In this paper we discuss Bayesian nonconvex penalization for sparse learning problems. We explore a nonparametric formulation for latent shrinkage parameters using subordinators which are one-dimensional L\u00e9vy processes. We particularly study a family of continuous compound Poisson subordinators and a family of discrete compound Poisson subordinators. We exemplify four specific subordinators: Gamma, Poisson, negative binomial and squared Bessel subordinators. The Laplace exponents of the subordinators are Bernstein functions, so they can be used as sparsity-inducing nonconvex penalty functions. We exploit these subordinators in regression problems, yielding a hierarchical model with multiple regularization parameters. We devise ECME (Expectation/Conditional Maximization Either) algorithms to simultaneously estimate regression coefficients and regularization parameters. The empirical evaluation of simulated data shows that our approach is feasible and effective in high-dimensional data analysis."
+  },
+  {
+    "source": "arxiv",
+    "title": "Confirming the Null: Remarks on Equivalence Testing and the Topology of Confirmation",
+    "authors": [
+      "Reid Dale"
+    ],
+    "year": 2024,
+    "arxiv_id": "2405.16331v1",
+    "pdf_url": "https://arxiv.org/pdf/2405.16331v1",
+    "abstract": "Null Hypothesis Statistical Testing is a dominant framework for conducting statistical analysis across the sciences. There remains considerable debate as to whether, and under what circumstances, evidence can be said to be confirmatory of a null hypothesis. This paper presents a modal logic of short-run frequentist confirmation developed by leveraging the duality between hypothesis testing and statistical estimation.   It is shown that a hypothesis is confirmable if and only if it satisfies the topological condition of having nonempty interior. Consequently, two-sided hypotheses are not statistically confirmable owing to defects in their topological structure. Equivalence hypotheses are, by contrast, confirmable."
+  },
+  {
+    "source": "arxiv",
+    "title": "Testing Deep Learning Models: A First Comparative Study of Multiple Testing Techniques",
+    "authors": [
+      "Mohit Kumar Ahuja",
+      "Arnaud Gotlieb",
+      "Helge Spieker"
+    ],
+    "year": 2022,
+    "arxiv_id": "2202.12139v1",
+    "pdf_url": "https://arxiv.org/pdf/2202.12139v1",
+    "abstract": "Deep Learning (DL) has revolutionized the capabilities of vision-based systems (VBS) in critical applications such as autonomous driving, robotic surgery, critical infrastructure surveillance, air and maritime traffic control, etc. By analyzing images, voice, videos, or any type of complex signals, DL has considerably increased the situation awareness of these systems. At the same time, while relying more and more on trained DL models, the reliability and robustness of VBS have been challenged and it has become crucial to test thoroughly these models to assess their capabilities and potential errors. To discover faults in DL models, existing software testing methods have been adapted and refined accordingly. In this article, we provide an overview of these software testing methods, namely differential, metamorphic, mutation, and combinatorial testing, as well as adversarial perturbation testing and review some challenges in their deployment for boosting perception systems used in VBS. We also provide a first experimental comparative study on a classical benchmark used in VBS and discuss its results."
+  },
+  {
+    "source": "arxiv",
+    "title": "Connecting Bayes factor and the Region of Practical Equivalence (ROPE) Procedure for testing interval null hypothesis",
+    "authors": [
+      "J. G. Liao",
+      "Vishal Midya",
+      "Arthur Berg"
+    ],
+    "year": 2019,
+    "arxiv_id": "1903.03153v2",
+    "pdf_url": "https://arxiv.org/pdf/1903.03153v2",
+    "abstract": "There has been strong recent interest in testing interval null hypothesis for improved scientific inference. For example, Lakens et al (2018) and Lakens and Harms (2017) use this approach to study if there is a pre-specified meaningful treatment effect in gerontology and clinical trials, which is different from the more traditional point null hypothesis that tests for any treatment effect. Two popular Bayesian approaches are available for interval null hypothesis testing. One is the standard Bayes factor and the other is the Region of Practical Equivalence (ROPE) procedure championed by Kruschke and others over many years. This paper establishes a formal connection between these two approaches with two benefits. First, it helps to better understand and improve the ROPE procedure. Second, it leads to a simple and effective algorithm for computing Bayes factor in a wide range of problems using draws from posterior distributions generated by standard Bayesian programs such as BUGS, JAGS and Stan. The tedious and error-prone task of coding custom-made software specific for Bayes factor is then avoided."
+  },
+  {
+    "source": "arxiv",
+    "title": "Null-null components of the generalized Einstein tensor for Lovelock models",
+    "authors": [
+      "Alessandro Pesci"
+    ],
+    "year": 2015,
+    "arxiv_id": "1503.01884v3",
+    "pdf_url": "https://arxiv.org/pdf/1503.01884v3",
+    "abstract": "For spherical symmetry, we provide expressions for the radial null-null components of the generalized Einstein tensor $E_{ab}$ for Lovelock models for diagonal $E_{ab}$ in terms of the metric and of the radial null-null components of the Ricci tensor. We show they can be usefully employed for example in obtaining the Birkhoff-like theorem for Lovelock models, as well as in providing a relation between the null energy and null convergence conditions for the same models."
+  },
+  {
+    "source": "arxiv",
+    "title": "Towards Explainable Test Case Prioritisation with Learning-to-Rank Models",
+    "authors": [
+      "Aurora Ram\u00edrez",
+      "Mario Berrios",
+      "Jos\u00e9 Ra\u00fal Romero",
+      "Robert Feldt"
+    ],
+    "year": 2024,
+    "arxiv_id": "2405.13786v1",
+    "pdf_url": "https://arxiv.org/pdf/2405.13786v1",
+    "abstract": "Test case prioritisation (TCP) is a critical task in regression testing to ensure quality as software evolves. Machine learning has become a common way to achieve it. In particular, learning-to-rank (LTR) algorithms provide an effective method of ordering and prioritising test cases. However, their use poses a challenge in terms of explainability, both globally at the model level and locally for particular results. Here, we present and discuss scenarios that require different explanations and how the particularities of TCP (multiple builds over time, test case and test suite variations, etc.) could influence them. We include a preliminary experiment to analyse the similarity of explanations, showing that they do not only vary depending on test case-specific predictions, but also on the relative ranks."
+  },
+  {
+    "source": "arxiv",
+    "title": "Non existence of closed and bounded null geodesics in Kerr spacetimes",
+    "authors": [
+      "Giulio Sanzeni"
+    ],
+    "year": 2023,
+    "arxiv_id": "2308.09631v3",
+    "pdf_url": "https://arxiv.org/pdf/2308.09631v3",
+    "abstract": "The Kerr-star spacetime is the extension over the horizons and in the negative radial region of the slowly rotating Kerr black hole. It is known that below the inner horizon, there exist both timelike and null (lightlike) closed curves. Nevertheless, we prove that null geodesics can be neither closed nor even contained in a compact subset of the Kerr-star spacetime."
+  },
+  {
+    "source": "arxiv",
+    "title": "Gravity at Finite Temperature, Equivalence Principle,and Local Lorentz Invariance",
+    "authors": [
+      "M. Gasperini"
+    ],
+    "year": 2021,
+    "arxiv_id": "2101.00458v2",
+    "pdf_url": "https://arxiv.org/pdf/2101.00458v2",
+    "abstract": "In this Chapter we illustrate the close connection between the violation of the weak equivalence principle typical of gravitational interactions at finite temperature, and similar violations induced by a breaking of the local Lorentz symmetry. We also discuss the physical implications of the effective repulsive forces possibly arising in such a generalized gravitational context, by considering, for an illustrative purpose, a quasi-Riemannian model of gravity with rotational symmetry as the local gauge group in tangent space."
+  },
+  {
+    "source": "arxiv",
+    "title": "Active Fuzzing for Testing and Securing Cyber-Physical Systems",
+    "authors": [
+      "Yuqi Chen",
+      "Bohan Xuan",
+      "Christopher M. Poskitt",
+      "Jun Sun",
+      "Fan Zhang"
+    ],
+    "year": 2020,
+    "arxiv_id": "2005.14124v2",
+    "pdf_url": "https://arxiv.org/pdf/2005.14124v2",
+    "abstract": "Cyber-physical systems (CPSs) in critical infrastructure face a pervasive threat from attackers, motivating research into a variety of countermeasures for securing them. Assessing the effectiveness of these countermeasures is challenging, however, as realistic benchmarks of attacks are difficult to manually construct, blindly testing is ineffective due to the enormous search spaces and resource requirements, and intelligent fuzzing approaches require impractical amounts of data and network access. In this work, we propose active fuzzing, an automatic approach for finding test suites of packet-level CPS network attacks, targeting scenarios in which attackers can observe sensors and manipulate packets, but have no existing knowledge about the payload encodings. Our approach learns regression models for predicting sensor values that will result from sampled network packets, and uses these predictions to guide a search for payload manipulations (i.e. bit flips) most likely to drive the CPS into an unsafe state. Key to our solution is the use of online active learning, which iteratively updates the models by sampling payloads that are estimated to maximally improve them. We evaluate the efficacy of active fuzzing by implementing it for a water purification plant testbed, finding it can automatically discover a test suite of flow, pressure, and over/underflow attacks, all with substantially less time, data, and network access than the most comparable approach. Finally, we demonstrate that our prediction models can also be utilised as countermeasures themselves, implementing them as anomaly detectors and early warning systems."
+  },
+  {
+    "source": "arxiv",
+    "title": "A null test of the equivalence principle using relativistic effects in galaxy surveys",
+    "authors": [
+      "Camille Bonvin",
+      "Felipe Oliveira Franco",
+      "Pierre Fleury"
+    ],
+    "year": 2020,
+    "arxiv_id": "2004.06457v2",
+    "pdf_url": "https://arxiv.org/pdf/2004.06457v2",
+    "abstract": "The weak equivalence principle is one of the cornerstone of general relativity. Its validity has been tested with impressive precision in the Solar System, with experiments involving baryonic matter and light. However, on cosmological scales and when dark matter is concerned, the validity of this principle is still unknown. In this paper we construct a null test that probes the validity of the equivalence principle for dark matter. Our test has the strong advantage that it can be applied on data without relying on any modelling of the theory of gravity. It involves a combination of redshift-space distortions and relativistic effects in the galaxy number-count fluctuation, that vanishes if and only if the equivalence principle holds. We show that the null test is very insensitive to typical uncertainties in other cosmological parameters, including the magnification bias parameter, and to non-linear effects, making this a robust null test for modified gravity."
+  },
+  {
+    "source": "arxiv",
+    "title": "Automated Test Generation for REST APIs: No Time to Rest Yet",
+    "authors": [
+      "Myeongsoo Kim",
+      "Qi Xin",
+      "Saurabh Sinha",
+      "Alessandro Orso"
+    ],
+    "year": 2022,
+    "arxiv_id": "2204.08348v3",
+    "pdf_url": "https://arxiv.org/pdf/2204.08348v3",
+    "abstract": "Modern web services routinely provide REST APIs for clients to access their functionality. These APIs present unique challenges and opportunities for automated testing, driving the recent development of many techniques and tools that generate test cases for API endpoints using various strategies. Understanding how these techniques compare to one another is difficult, as they have been evaluated on different benchmarks and using different metrics. To fill this gap, we performed an empirical study aimed to understand the landscape in automated testing of REST APIs and guide future research in this area. We first identified, through a systematic selection process, a set of 10 state-of-the-art REST API testing tools that included tools developed by both researchers and practitioners. We then applied these tools to a benchmark of 20 real-world open-source RESTful services and analyzed their performance in terms of code coverage achieved and unique failures triggered. This analysis allowed us to identify strengths, weaknesses, and limitations of the tools considered and of their underlying strategies, as well as implications of our findings for future research in this area."
+  },
+  {
+    "source": "arxiv",
+    "title": "Null electromagnetic fields and relative CR embeddings",
+    "authors": [
+      "Jonathan Earl Holland",
+      "George Sparling"
+    ],
+    "year": 2001,
+    "arxiv_id": "math-ph/0110041v4",
+    "pdf_url": "https://arxiv.org/pdf/math-ph/0110041v4",
+    "abstract": "This paper applies the notion of relative CR embeddings to study two related questions. First, it answers negatively the question posed by Penrose whether every shear-free null rotating congruence is analytic. Second, it proves that given any shear-free null rotating congruence, there exists a null electromagnetic field which is null with respect to the given congruence. In the course of answering these questions, we introduce some new techniques for studying null electromagnetic fields and shear-free congruences in general based on the notion of a relative CR embedding."
+  },
+  {
+    "source": "arxiv",
+    "title": "Principles of Equivalence: Their Role in Gravitation Physics and Experiments that Test Them",
+    "authors": [
+      "Mark P. Haugan",
+      "C. L\u00e4mmerzahl"
+    ],
+    "year": 2001,
+    "arxiv_id": "gr-qc/0103067v1",
+    "pdf_url": "https://arxiv.org/pdf/gr-qc/0103067v1",
+    "abstract": "Modern formulations of equivalence principles provide the foundation for an efficient approach to understanding and organizing the structural features of gravitation field theories. Since theories' predictions reflect differences in their structures, principles of equivalence also support an efficient experimental strategy for testing gravitation theories and for exploring the range of conceivable gravitation physics. These principles focus attention squarely on empirical consequences of the fundamental structural differences that distinguish one gravitation theory from another. Interestingly, the variety of such consequences makes it possible to design and perform experiments that test equivalence principles stringently but do so in markedly different ways than the most familiar experimental tests."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Equivalence Testing for Psychological Research: A Tutorial",
+    "authors": [
+      "D. Lakens",
+      "Anne M. Scheel",
+      "P. Isager"
+    ],
+    "year": 2018,
+    "arxiv_id": null,
+    "pdf_url": "https://pure.tue.nl/ws/files/116534826/2515245918770963.pdf",
+    "citations": 1262,
+    "abstract": "Psychologists must be able to test both for the presence of an effect and for the absence of an effect. In addition to testing against zero, researchers can use the two one-sided tests (TOST) procedure to test for equivalence and reject the presence of a smallest effect size of interest (SESOI). The TOST procedure can be used to determine if an observed effect is surprisingly small, given that a true effect at least as extreme as the SESOI exists. We explain a range of approaches to determine the SESOI in psychological science and provide detailed examples of how equivalence tests should be performed and reported. Equivalence tests are an important extension of the statistical tools psychologists currently use and enable researchers to falsify predictions about the presence, and declare the absence, of meaningful effects."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "A Comparison of the Bayesian Posterior Probability and the Frequentist $p$-Value in Testing Equivalence Hypotheses",
+    "authors": [
+      "Daniel Ochieng"
+    ],
+    "year": 2025,
+    "arxiv_id": "2507.19685",
+    "pdf_url": "https://arxiv.org/pdf/2507.19685.pdf",
+    "citations": 0,
+    "abstract": "Equivalence tests, otherwise known as parity or similarity tests, are frequently used in ``bioequivalence studies\"to establish practical equivalence rather than the usual statistical significant difference. In this article, we propose an equivalence test using both the $p$-value and a Bayesian procedure by computing the posterior probability that the null hypothesis is true. Since these posterior probabilities follow the uniform $[0,1]$ distribution under the null hypothesis, we use them in a Two One-Sided Test (TOST) procedure to perform equivalence tests. For certain specifications of the prior parameters, test based on these posterior probabilities are more powerful and less conservative than those based on the $p$-value. We compare the parameter values that maximize the power functions of tests based on these two measures of evidence when using different equivalence margins. We also derive the correlation coefficient between these two measures of evidence. Furthermore, we also consider the effect of the prior variance on the conservativity and power function of the test based on the posterior probabilities. Finally, we provide examples and a small-scale simulation study to compare their performance in terms of type I error rate control and power in a single test, as well as in multiple testing, considering the power of the false discovery rate procedure."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "TOST equivalence testing",
+    "authors": [
+      "D. Lakens"
+    ],
+    "year": 2016,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 1,
+    "abstract": ""
+  },
+  {
+    "source": "semanticscholar",
+    "title": "The null need not be nil: Clarifying the parallel arbitrariness of difference testing and equivalence testing.",
+    "authors": [
+      "P. Hibbing",
+      "Gregory J. Welk",
+      "Philip M. Dixon"
+    ],
+    "year": 2024,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 2,
+    "abstract": "In every statistical analysis, a critical step is to determine the smallest effect size of interest (i.e., the arbitrary dividing line between meaningful and negligible results). Different tests address this in different ways, and the contrasting approaches can sometimes lead to confusion. We discuss a key example of such confusion, whereby equivalence testing is perceived to be more arbitrary than difference testing. Our comments are intended to clarify that the latter methods share parallel arbitrariness, and to show how the contrary perception is fueled by the habituated use of \"nil null hypotheses\" in difference testing. The main premise is that nil null hypotheses give an appearance of objectivity by making the smallest effect size of interest an implicit factor in the interpretation stage of difference testing. When contrasted with the requirements of equivalence testing (where the smallest effect size of interest must be explicitly declared and justified a priori, in the form of the equivalence zone), it is therefore understandable how the misperception of greater arbitrariness could emerge. By combating the latter misperception, our comments serve to promote good practice in both difference testing and equivalence testing."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Minimal-Effect Testing, Equivalence Testing, and the Conventional Null Hypothesis Testing for the Analysis of Bi-Factor Models",
+    "authors": [
+      "Shunji Wang",
+      "Katerina M. Marcoulides",
+      "Jiashan Tang",
+      "Ke-Hai Yuan"
+    ],
+    "year": 2024,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 1,
+    "abstract": "Abstract A necessary step in applying bi-factor models is to evaluate the need for domain factors with a general factor in place. The conventional null hypothesis testing (NHT) was commonly used for such a purpose. However, the conventional NHT meets challenges when the domain loadings are weak or the sample size is insufficient. This article proposes using minimal-effect testing (MET) and equivalence testing (ET) to analyze bi-factor models. A key element in conducting MET and ET is the minimal size of factor loadings that can be regarded as noteworthy in practice, termed as minimal noteworthy size. This article presents two approaches to formulating the minimal noteworthy size and compares the pros and cons of MET, ET, and the conventional NHT. Analysis shows that MET, ET, and the conventional NHT are complementary. Combining them to test the noteworthiness of domain loadings can help researchers make a comprehensive judgment. Real and simulated datasets illustrate the applications of the three methods. Monte Carlo results show that MET and ET can control type I errors reasonably well while maintaining good statistical power."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Equivalence Testing and the Second Generation P-Value",
+    "authors": [
+      "D. Lakens",
+      "Marie Delacre"
+    ],
+    "year": 2018,
+    "arxiv_id": null,
+    "pdf_url": "https://open.lnu.se/index.php/metapsychology/article/download/933/2285",
+    "citations": 11,
+    "abstract": "To move beyond the limitations of null-hypothesis tests, statistical approaches have been developed where the observed data are compared against a range of values that are equivalent to the absence of a meaningful effect. Specifying a range of values around zero allows researchers to statistically reject the presence of effects large enough to matter, and prevents practically insignificant effects from being interpreted as a statistically significant difference. We compare the behavior of the recently proposed second generation p-value (Blume, D\u2019Agostino McGowan, Dupont, & Greevy, 2018) with the more established Two One-Sided Tests (TOST) equivalence testing procedure (Schuirmann, 1987). We show that the two approaches yield almost identical results under optimal conditions. Under suboptimal conditions (e.g., when the confidence interval is wider than the equivalence range, or when confidence intervals are asymmetric) the second generation p-value becomes difficult to interpret. The second generation p-value is interpretable in a dichotomous manner (i.e., when the SGPV equals 0 or 1 because the confidence intervals lies completely within or outside of the equivalence range), but this dichotomous interpretation does not require calculations. We conclude that equivalence tests yield more consistent p-values, distinguish between datasets that yield the same second generation p-value, and allow for easier control of Type I and Type II error rates."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "An Introduction to Equivalence Testing in Jamovi for Nonsignificant Results in Speech, Language, and Hearing Research.",
+    "authors": [
+      "C. Brydges",
+      "Laura Gaeta"
+    ],
+    "year": 2025,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 0,
+    "abstract": ""
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Multivariate Adjustments for Average Equivalence Testing",
+    "authors": [
+      "Younes Boulaguiem",
+      "L. Insolia",
+      "Maria-Pia Victoria-Feser",
+      "D-L Couturier",
+      "St'ephane Guerrier"
+    ],
+    "year": 2024,
+    "arxiv_id": "2411.16429",
+    "pdf_url": "https://arxiv.org/pdf/2411.16429.pdf",
+    "citations": 2,
+    "abstract": "Multivariate (average) equivalence testing is widely used to assess whether the means of two conditions of interest are \u201cequivalent\u201d for different outcomes simultaneously. In pharmacological research for example, many regulatory agencies require the generic product and its brand\u2010name counterpart to have equivalent means both for the AUC and Cmax pharmacokinetics parameters. The multivariate Two One\u2010Sided Tests (TOST) procedure is typically used in this context by checking if, outcome by outcome, the marginal 100(1\u22122\u03b1)%$$ 100\\left(1-2\\alpha \\right)\\% $$ confidence intervals for the difference in means between the two conditions of interest lie within predefined lower and upper equivalence limits. This procedure, already known to be conservative in the univariate case, leads to a rapid power loss when the number of outcomes increases, especially when one or more outcome variances are relatively large. In this work, we propose a finite\u2010sample adjustment for this procedure, the multivariate \u03b1$$ \\alpha $$ \u2010TOST, that consists in a correction of \u03b1$$ \\alpha $$ , the significance level, taking the (arbitrary) dependence between the outcomes of interest into account and making it uniformly more powerful than the conventional multivariate TOST. We present an iterative algorithm allowing to efficiently define \u03b1*$$ {\\alpha}^{\\ast } $$ , the corrected significance level, a task that proves challenging in the multivariate setting due to the inter\u2010relationship between \u03b1*$$ {\\alpha}^{\\ast } $$ and the sets of values belonging to the null hypothesis space and defining the test size. We study the operating characteristics of the multivariate \u03b1$$ \\alpha $$ \u2010TOST both theoretically and via an extensive simulation study considering cases relevant for real\u2010world analyses\u2014that is, relatively small sample sizes, unknown and possibly heterogeneous variances as well as different correlation structures\u2014and show the superior finite\u2010sample properties of the multivariate \u03b1$$ \\alpha $$ \u2010TOST compared to its conventional counterpart. We finally re\u2010visit a case study on ticlopidine hydrochloride and compare both methods when simultaneously assessing bioequivalence for multiple pharmacokinetic parameters."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Improving Inferences about Null Effects with Bayes Factors and Equivalence Tests.",
+    "authors": [
+      "D. Lakens",
+      "N. McLatchie",
+      "P. Isager",
+      "Anne M. Scheel",
+      "Z. Dienes"
+    ],
+    "year": 2018,
+    "arxiv_id": null,
+    "pdf_url": "https://eprints.lancs.ac.uk/id/eprint/125346/1/2018.05.18_Lakens_McLatchie_Isager_Scheel_Dienes_Improving_Inferences_About_Null_Effects_With_Bayes_Factors_And_Equivalence_Tests_R1.pdf",
+    "citations": 251,
+    "abstract": "Researchers often conclude an effect is absent when a null-hypothesis significance test yields a non-significant p-value. However, it is neither logically nor statistically correct to conclude an effect is absent when a hypothesis test is not significant. We present two methods to evaluate the presence or absence of effects: Equivalence testing (based on frequentist statistics) and Bayes factors (based on Bayesian statistics). In four examples from the gerontology literature we illustrate different ways to specify alternative models that can be used to reject the presence of a meaningful or predicted effect in hypothesis tests. We provide detailed explanations of how to calculate, report, and interpret Bayes factors and equivalence tests. We also discuss how to design informative studies that can provide support for a null model or for the absence of a meaningful effect. The conceptual differences between Bayes factors and equivalence tests are discussed, and we also note when and why they might lead to similar or different inferences in practice. It is important that researchers are able to falsify predictions or can quantify the support for predicted null-effects. Bayes factors and equivalence tests provide useful statistical tools to improve inferences about null effects."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "The that-trace effect and island boundary-gap effect are the same:\n Demonstrating equivalence with null hypothesis significance testing and\n psychometrics",
+    "authors": [
+      "Adam M. Morgan"
+    ],
+    "year": 2022,
+    "arxiv_id": null,
+    "pdf_url": "https://escholarship.org/content/qt1gp237sm/supp/qt1gp237sm.pdf",
+    "citations": 4,
+    "abstract": "This paper demonstrates a novel approach in experimental syntax, leveraging psychometric methods to resolve a decades-old puzzle. Specifically, gaps in subject position are more acceptable than gaps in object position in non-islands, while the reverse is true in islands (the Island Boundary-Gap Effect ). Attempts at explaining this asymmetry generally attribute it to a violation of the same constraint that renders gaps unacceptable after the overt complementizer \u2018 that \u2019 (the That-Trace Effect ). However, the two effects involve distinct syntactic structures, and there is no a priori reason to believe they are the same beyond the elegance of a unified account. One limitation has been the difficulty of testing for equivalence in the Null Hypothesis Significance Testing framework: when two constructs behave similarly, it generally constitutes an uninterpretable null result. Experiments 1 and 2 use standard experimental methods to circumvent this problem, but ultimately provide evidence that is at best just consistent with equivalence. Experiment 3 demonstrates a novel approach which shows that individual differences in the That-Trace Effect correlate with individual differences in the Island Boundary-Gap Effect, after removing correlated variance from carefully-chosen controls. This psychometric approach provides positive evidence that the two effects do indeed derive from the same underlying phenomenon."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Establishing driving simulator validity: drawbacks of null-hypothesis significance testing when compared to equivalence tests and Bayes factors",
+    "authors": [
+      "Chantal Himmels",
+      "Klemens Weigl",
+      "Andreas Riener",
+      "Joost Venrooij"
+    ],
+    "year": 2023,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 3,
+    "abstract": "Abstract The validity of driving simulators is a topic that has been addressed ever since their first use. In practice, a comparison of field data and simulator data is often used for validation purposes. A systematic literature search was conducted which identified large heterogeneity in both study designs and statistical methods used in research on simulator validity. Most of the included studies concluded simulator validity (thus equivalence of field data and simulator data) from non-significant results in Null-Hypothesis Significance Testing (NHST), which is a well-known yet somewhat controversial practice. In this work, the consequences of both study design choice and the choice of the statistical method are outlined and alternatives such as using Bayes factor hypothesis testing and equivalence tests are discussed and applied to a real data example. The present paper is intended to shed light on the influence of the statistical method on conclusions drawn from experimental data. For research on driving simulator validity, we highly encourage the use of equivalence tests or Bayes factor hypothesis tests, in particular when evidence of the data suggests that an effect might be absent."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "The Bayes factor , HDI-ROPE and frequentist equivalence testing are actually all equivalent",
+    "authors": [
+      "Harlan Campbell",
+      "P. Gustafson"
+    ],
+    "year": 2021,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 3,
+    "abstract": ""
+  },
+  {
+    "source": "arxiv",
+    "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+    "authors": [
+      "Teun van der Weij",
+      "Felix Hofst\u00e4tter",
+      "Ollie Jaffe",
+      "Samuel F. Brown",
+      "Francis Rhys Ward"
+    ],
+    "year": 2024,
+    "arxiv_id": "2406.07358v4",
+    "pdf_url": "https://arxiv.org/pdf/2406.07358v4",
+    "abstract": "Trustworthy capability evaluations are crucial for ensuring the safety of AI systems, and are becoming a key component of AI regulation. However, the developers of an AI system, or the AI system itself, may have incentives for evaluations to understate the AI's actual capability. These conflicting interests lead to the problem of sandbagging, which we define as strategic underperformance on an evaluation. In this paper we assess sandbagging capabilities in contemporary language models (LMs). We prompt frontier LMs, like GPT-4 and Claude 3 Opus, to selectively underperform on dangerous capability evaluations, while maintaining performance on general (harmless) capability evaluations. Moreover, we find that models can be fine-tuned, on a synthetic dataset, to hide specific capabilities unless given a password. This behaviour generalizes to high-quality, held-out benchmarks such as WMDP. In addition, we show that both frontier and smaller models can be prompted or password-locked to target specific scores on a capability evaluation. We have mediocre success in password-locking a model to mimic the answers a weaker model would give. Overall, our results suggest that capability evaluations are vulnerable to sandbagging. This vulnerability decreases the trustworthiness of evaluations, and thereby undermines important safety decisions regarding the development and deployment of advanced AI systems.",
+    "citations": 103
+  },
+  {
+    "source": "arxiv",
+    "title": "Discriminating Similar Languages: Evaluations and Explorations",
+    "authors": [
+      "Cyril Goutte",
+      "Serge L\u00e9ger",
+      "Shervin Malmasi",
+      "Marcos Zampieri"
+    ],
+    "year": 2016,
+    "arxiv_id": "1610.00031v1",
+    "pdf_url": "https://arxiv.org/pdf/1610.00031v1",
+    "abstract": "We present an analysis of the performance of machine learning classifiers on discriminating between similar languages and language varieties. We carried out a number of experiments using the results of the two editions of the Discriminating between Similar Languages (DSL) shared task. We investigate the progress made between the two tasks, estimate an upper bound on possible performance using ensemble and oracle combination, and provide learning curves to help us understand which languages are more challenging. A number of difficult sentences are identified and investigated further with human annotation."
+  },
+  {
+    "source": "arxiv",
+    "title": "Noise Injection Reveals Hidden Capabilities of Sandbagging Language Models",
+    "authors": [
+      "Cameron Tice",
+      "Philipp Alexander Kreer",
+      "Nathan Helm-Burger",
+      "Prithviraj Singh Shahani",
+      "Fedor Ryzhenkov",
+      "Fabien Roger",
+      "Clement Neo",
+      "Jacob Haimes"
+    ],
+    "year": 2024,
+    "arxiv_id": "2412.01784v3",
+    "pdf_url": "https://arxiv.org/pdf/2412.01784v3",
+    "abstract": "Capability evaluations play a crucial role in assessing and regulating frontier AI systems. The effectiveness of these evaluations faces a significant challenge: strategic underperformance, or ``sandbagging'', where models deliberately underperform during evaluation. Sandbagging can manifest either through explicit developer intervention or through unintended model behavior, presenting a fundamental obstacle to accurate capability assessment. We introduce a novel sandbagging detection method based on injecting noise of varying magnitudes into model weights. While non-sandbagging models show predictable performance degradation with increasing noise, we demonstrate that sandbagging models exhibit anomalous performance improvements, likely due to disruption of underperformance mechanisms while core capabilities remain partially intact. Through experiments across various model architectures, sizes, and sandbagging techniques, we establish this distinctive response pattern as a reliable, model-agnostic signal for detecting sandbagging behavior. Importantly, we find noise-injection is capable of eliciting the full performance of Mistral Large 120B in a setting where the model underperforms without being instructed to do so. Our findings provide a practical tool for AI evaluation and oversight, addressing a challenge in ensuring accurate capability assessment of frontier AI systems.",
+    "citations": 18
+  },
+  {
+    "source": "arxiv",
+    "title": "Option-Order Randomisation Reveals a Distributional Position Attractor in Prompted Sandbagging",
+    "authors": [
+      "Jon-Paul Cacioli"
+    ],
+    "year": 2026,
+    "arxiv_id": "2604.26206v1",
+    "pdf_url": "https://arxiv.org/pdf/2604.26206v1",
+    "abstract": "A predecessor pilot (Cacioli, 2026) found that Llama-3-8B implements prompted sandbagging as positional collapse rather than answer avoidance. However, fixed option ordering in MMLU-Pro left open whether this reflected a model-level position-dominant policy or dataset-level distractor structure. This pre-registered follow-up (3 models, 2,000 MMLU-Pro items, 4 conditions, 24,000 primary trials) added cyclic option-order randomisation as the critical control. The pre-registered item-level same-letter diagnostic did not confirm deterministic position-tracking (same-letter rate 37.3%, below the 50% threshold). However, pre-specified supporting analyses revealed that the response-position distribution under sandbagging was highly stable under complete content rotation (Pearson r = 0.9994; Jensen-Shannon divergence = 0.027, compared to 0.386 between honest and sandbagging conditions). Accuracy spiked to 72.1% when the correct answer coincidentally occupied the preferred position E, and fell to 4.3% at position A. The data provide strong evidence for a soft distributional attractor: under sandbagging instruction, the model enters a low-entropy response-position basin centred on E/F/G that is highly stable and largely content-invariant at the aggregate level. Qwen-2.5-7B served as a negative control (non-compliant, no distributional shift). These results provide evidence, at the 7-9 billion parameter scale, that response-position entropy is a promising black-box behavioural signature of this sandbagging mode."
+  },
+  {
+    "source": "arxiv",
+    "title": "LLMs Can Covertly Sandbag on Capability Evaluations Against Chain-of-Thought Monitoring",
+    "authors": [
+      "Chloe Li",
+      "Mary Phuong",
+      "Noah Y. Siegel"
+    ],
+    "year": 2025,
+    "arxiv_id": "2508.00943v2",
+    "pdf_url": "https://arxiv.org/pdf/2508.00943v2",
+    "abstract": "Trustworthy evaluations of dangerous capabilities are increasingly crucial for determining whether an AI system is safe to deploy. One empirically demonstrated threat is sandbagging - the strategic underperformance on evaluations by AI models or their developers. A promising defense is to monitor a model's chain-of-thought (CoT) reasoning, as this could reveal its intentions and plans. In this work, we measure the ability of models to sandbag on dangerous capability evaluations against a CoT monitor by prompting them to sandbag while being either monitor-oblivious or monitor-aware. We show that both frontier models and small open-sourced models can covertly sandbag against CoT monitoring 0-shot without hints. However, they cannot yet do so reliably: they bypass the monitor 16-36% of the time when monitor-aware, conditioned on sandbagging successfully. We qualitatively analyzed the uncaught CoTs to understand why the monitor failed. We reveal a rich attack surface for CoT monitoring and contribute five covert sandbagging policies generated by models. These results inform potential failure modes of CoT monitoring and may help build more diverse sandbagging model organisms."
+  },
+  {
+    "source": "arxiv",
+    "title": "A Zero-shot and Few-shot Study of Instruction-Finetuned Large Language Models Applied to Clinical and Biomedical Tasks",
+    "authors": [
+      "Yanis Labrak",
+      "Mickael Rouvier",
+      "Richard Dufour"
+    ],
+    "year": 2023,
+    "arxiv_id": "2307.12114v3",
+    "pdf_url": "https://arxiv.org/pdf/2307.12114v3",
+    "abstract": "We evaluate four state-of-the-art instruction-tuned large language models (LLMs) -- ChatGPT, Flan-T5 UL2, Tk-Instruct, and Alpaca -- on a set of 13 real-world clinical and biomedical natural language processing (NLP) tasks in English, such as named-entity recognition (NER), question-answering (QA), relation extraction (RE), etc. Our overall results demonstrate that the evaluated LLMs begin to approach performance of state-of-the-art models in zero- and few-shot scenarios for most tasks, and particularly well for the QA task, even though they have never seen examples from these tasks before. However, we observed that the classification and RE tasks perform below what can be achieved with a specifically trained model for the medical field, such as PubMedBERT. Finally, we noted that no LLM outperforms all the others on all the studied tasks, with some models being better suited for certain tasks than others."
+  },
+  {
+    "source": "arxiv",
+    "title": "EchoMind: An Interrelated Multi-level Benchmark for Evaluating Empathetic Speech Language Models",
+    "authors": [
+      "Li Zhou",
+      "Lutong Yu",
+      "You Lyu",
+      "Yihang Lin",
+      "Zefeng Zhao",
+      "Junyi Ao",
+      "Yuhao Zhang",
+      "Benyou Wang"
+    ],
+    "year": 2025,
+    "arxiv_id": "2510.22758v2",
+    "pdf_url": "https://arxiv.org/pdf/2510.22758v2",
+    "abstract": "Speech Language Models (SLMs) have made significant progress in spoken language understanding. Yet it remains unclear whether they can fully perceive non lexical vocal cues alongside spoken words, and respond with empathy that aligns with both emotional and contextual factors. Existing benchmarks typically evaluate linguistic, acoustic, reasoning, or dialogue abilities in isolation, overlooking the integration of these skills that is crucial for human-like, emotionally intelligent conversation. We present EchoMind, the first interrelated, multi-level benchmark that simulates the cognitive process of empathetic dialogue through sequential, context-linked tasks: spoken-content understanding, vocal-cue perception, integrated reasoning, and response generation. All tasks share identical and semantically neutral scripts that are free of explicit emotional or contextual cues, and controlled variations in vocal style are used to test the effect of delivery independent of the transcript. EchoMind is grounded in an empathy-oriented framework spanning 3 coarse and 12 fine-grained dimensions, encompassing 39 vocal attributes, and evaluated using both objective and subjective metrics. Testing 12 advanced SLMs reveals that even state-of-the-art models struggle with high-expressive vocal cues, limiting empathetic response quality. Analyses of prompt strength, speech source, and ideal vocal cue recognition reveal persistent weaknesses in instruction-following, resilience to natural speech variability, and effective use of vocal cues for empathy. These results underscore the need for SLMs that integrate linguistic content with diverse vocal cues to achieve truly empathetic conversational ability."
+  },
+  {
+    "source": "arxiv",
+    "title": "Modeling Language Change in Historical Corpora: The Case of Portuguese",
+    "authors": [
+      "Marcos Zampieri",
+      "Shervin Malmasi",
+      "Mark Dras"
+    ],
+    "year": 2016,
+    "arxiv_id": "1610.00030v1",
+    "pdf_url": "https://arxiv.org/pdf/1610.00030v1",
+    "abstract": "This paper presents a number of experiments to model changes in a historical Portuguese corpus composed of literary texts for the purpose of temporal text classification. Algorithms were trained to classify texts with respect to their publication date taking into account lexical variation represented as word n-grams, and morphosyntactic variation represented by part-of-speech (POS) distribution. We report results of 99.8% accuracy using word unigram features with a Support Vector Machines classifier to predict the publication date of documents in time intervals of both one century and half a century. A feature analysis is performed to investigate the most informative features for this task and how they are linked to language change."
+  },
+  {
+    "source": "arxiv",
+    "title": "A Comprehensive Evaluation of Semantic Relation Knowledge of Pretrained Language Models and Humans",
+    "authors": [
+      "Zhihan Cao",
+      "Hiroaki Yamada",
+      "Simone Teufel",
+      "Takenobu Tokunaga"
+    ],
+    "year": 2024,
+    "arxiv_id": "2412.01131v5",
+    "pdf_url": "https://arxiv.org/pdf/2412.01131v5",
+    "abstract": "Recently, much work has concerned itself with the enigma of what exactly pretrained language models~(PLMs) learn about different aspects of language, and how they learn it. One stream of this type of research investigates the knowledge that PLMs have about semantic relations. However, many aspects of semantic relations were left unexplored. Generally, only one relation has been considered, namely hypernymy. Furthermore, previous work did not measure humans' performance on the same task as that performed by the PLMs. This means that at this point in time, there is only an incomplete view of the extent of these models' semantic relation knowledge. To address this gap, we introduce a comprehensive evaluation framework covering five relations beyond hypernymy, namely hyponymy, holonymy, meronymy, antonymy, and synonymy. We use five metrics (two newly introduced here) for recently untreated aspects of semantic relation knowledge, namely soundness, completeness, symmetry, prototypicality, and distinguishability. Using these, we can fairly compare humans and models on the same task. Our extensive experiments involve six PLMs, four masked and two causal language models. The results reveal a significant knowledge gap between humans and models for all semantic relations. In general, causal language models, despite their wide use, do not always perform significantly better than masked language models. Antonymy is the outlier relation where all models perform reasonably well. The evaluation materials can be found at https://github.com/hancules/ProbeResponses."
+  },
+  {
+    "source": "arxiv",
+    "title": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+    "authors": [
+      "Peng Xu",
+      "Wenqi Shao",
+      "Kaipeng Zhang",
+      "Peng Gao",
+      "Shuo Liu",
+      "Meng Lei",
+      "Fanqing Meng",
+      "Siyuan Huang"
+    ],
+    "year": 2023,
+    "arxiv_id": "2306.09265v1",
+    "pdf_url": "https://arxiv.org/pdf/2306.09265v1",
+    "abstract": "Large Vision-Language Models (LVLMs) have recently played a dominant role in multimodal vision-language learning. Despite the great success, it lacks a holistic evaluation of their efficacy. This paper presents a comprehensive evaluation of publicly available large multimodal models by building a LVLM evaluation Hub (LVLM-eHub). Our LVLM-eHub consists of $8$ representative LVLMs such as InstructBLIP and MiniGPT-4, which are thoroughly evaluated by a quantitative capability evaluation and an online arena platform. The former evaluates $6$ categories of multimodal capabilities of LVLMs such as visual question answering and embodied artificial intelligence on $47$ standard text-related visual benchmarks, while the latter provides the user-level evaluation of LVLMs in an open-world question-answering scenario. The study reveals several innovative findings. First, instruction-tuned LVLM with massive in-domain data such as InstructBLIP heavily overfits many existing tasks, generalizing poorly in the open-world scenario. Second, instruction-tuned LVLM with moderate instruction-following data may result in object hallucination issues (i.e., generate objects that are inconsistent with target images in the descriptions). It either makes the current evaluation metric such as CIDEr for image captioning ineffective or generates wrong answers. Third, employing a multi-turn reasoning evaluation framework can mitigate the issue of object hallucination, shedding light on developing an effective pipeline for LVLM evaluation. The findings provide a foundational framework for the conception and assessment of innovative strategies aimed at enhancing zero-shot multimodal techniques. Our LVLM-eHub will be available at https://github.com/OpenGVLab/Multi-Modality-Arena"
+  },
+  {
+    "source": "arxiv",
+    "title": "Acoustic Prompt Tuning: Empowering Large Language Models with Audition Capabilities",
+    "authors": [
+      "Jinhua Liang",
+      "Xubo Liu",
+      "Wenwu Wang",
+      "Mark D. Plumbley",
+      "Huy Phan",
+      "Emmanouil Benetos"
+    ],
+    "year": 2023,
+    "arxiv_id": "2312.00249v2",
+    "pdf_url": "https://arxiv.org/pdf/2312.00249v2",
+    "abstract": "The auditory system plays a substantial role in shaping the overall human perceptual experience. While prevailing large language models (LLMs) and visual language models (VLMs) have shown their promise in solving a wide variety of language and vision understanding tasks, only a few of them can be generalised to the audio domain without compromising their domain-specific capability. In this work, we introduce Acoustic Prompt Tuning (APT), a new adapter extending LLMs and VLMs to the audio domain by injecting audio embeddings to the input of LLMs, namely soft prompting. Specifically, APT applies an instruction-aware audio aligner to generate soft prompts, conditioned on both input text and sounds, as the inputs to the language model. To mitigate data scarcity in the audio domain, a curriculum learning strategy is proposed by formulating diverse audio tasks in a sequential manner. Moreover, we improve the audio language model by using interleaved audio-text embeddings as the input sequence. In this improved model, zero constraints are imposed on the input format, thus it is capable of tackling diverse modelling tasks, such as few-shot audio classification and audio comparison. To further evaluate the advanced ability of the audio networks, we introduce natural language audio reasoning (NLAR), a new task that analyses two audio clips by comparison and summarisation. Experiments show that APT-enhanced LLMs (namely APT-LLMs) achieve competitive results compared to the expert models (i.e., the networks trained on the target datasets) across various tasks. We finally demonstrate APT's ability in extending frozen VLMs to the audio domain without fine-tuning, achieving promising results in audio-visual question and answering. Our code and model weights will be released at https://github.com/JinhuaLiang/APT"
+  },
+  {
+    "source": "arxiv",
+    "title": "How Important Is Tokenization in French Medical Masked Language Models?",
+    "authors": [
+      "Yanis Labrak",
+      "Adrien Bazoge",
+      "Beatrice Daille",
+      "Mickael Rouvier",
+      "Richard Dufour"
+    ],
+    "year": 2024,
+    "arxiv_id": "2402.15010v2",
+    "pdf_url": "https://arxiv.org/pdf/2402.15010v2",
+    "abstract": "Subword tokenization has become the prevailing standard in the field of natural language processing (NLP) over recent years, primarily due to the widespread utilization of pre-trained language models. This shift began with Byte-Pair Encoding (BPE) and was later followed by the adoption of SentencePiece and WordPiece. While subword tokenization consistently outperforms character and word-level tokenization, the precise factors contributing to its success remain unclear. Key aspects such as the optimal segmentation granularity for diverse tasks and languages, the influence of data sources on tokenizers, and the role of morphological information in Indo-European languages remain insufficiently explored. This is particularly pertinent for biomedical terminology, characterized by specific rules governing morpheme combinations. Despite the agglutinative nature of biomedical terminology, existing language models do not explicitly incorporate this knowledge, leading to inconsistent tokenization strategies for common terms. In this paper, we seek to delve into the complexities of subword tokenization in French biomedical domain across a variety of NLP tasks and pinpoint areas where further enhancements can be made. We analyze classical tokenization algorithms, including BPE and SentencePiece, and introduce an original tokenization strategy that integrates morpheme-enriched word segmentation into existing tokenization methods."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "In-Context Environments Induce Evaluation-Awareness in Language Models",
+    "authors": [
+      "Maheep Chaudhary"
+    ],
+    "year": 2026,
+    "arxiv_id": "2603.03824",
+    "pdf_url": "https://arxiv.org/pdf/2603.03824.pdf",
+    "citations": 0,
+    "abstract": "Humans often become more self-aware under threat, yet can lose self-awareness when absorbed in a task; we hypothesize that language models exhibit environment-dependent \\textit{evaluation awareness}. This raises concerns that models could strategically underperform, or \\textit{sandbag}, to avoid triggering capability-limiting interventions such as unlearning or shutdown. Prior work demonstrates sandbagging under hand-crafted prompts, but this underestimates the true vulnerability ceiling. We introduce a black-box adversarial optimization framework treating the in-context prompt as an optimizable environment, and develop two approaches to characterize sandbagging: (1) measuring whether models expressing intent to underperform can actually execute it across different task structures, and (2) causally isolating whether underperformance is driven by genuine evaluation-aware reasoning or shallow prompt-following. Evaluating Claude-3.5-Haiku, GPT-4o-mini, and Llama-3.3-70B across four benchmarks (Arithmetic, GSM8K, MMLU, and HumanEval), optimized prompts induce up to 94 percentage point (pp) degradation on arithmetic (GPT-4o-mini: 97.8\\%$\\rightarrow$4.0\\%), far exceeding hand-crafted baselines which produce near-zero behavioral change. Code generation exhibits model-dependent resistance: Claude degrades only 0.6pp, while Llama's accuracy drops to 0\\%. The intent -- execution gap reveals a monotonic resistance ordering: Arithmetic $<$ GSM8K $<$ MMLU, demonstrating that vulnerability is governed by task structure rather than prompt strength. CoT causal intervention confirms that 99.3\\% of sandbagging is causally driven by verbalized eval-aware reasoning, ruling out shallow instruction-following. These findings demonstrate that adversarially optimized prompts pose a substantially greater threat to evaluation reliability than previously understood."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Instruction Complexity Induces Positional Collapse in Adversarial LLM Evaluation",
+    "authors": [
+      "Jon-Paul Cacioli"
+    ],
+    "year": 2026,
+    "arxiv_id": "2604.27249",
+    "pdf_url": "https://arxiv.org/pdf/2604.27249.pdf",
+    "citations": 0,
+    "abstract": "When instructed to underperform on multiple-choice evaluations, do language models engage with question content or fall back on positional shortcuts? We map the boundary between these regimes using a six-condition adversarial instruction-specificity gradient administered to two instruction-tuned LLMs (Llama-3-8B and Llama-3.1-8B) on 2,000 MMLU-Pro items. Distributional screening (response-position entropy) and an independent content-engagement criterion (difficulty-accuracy correlation) jointly characterise each condition. The gradient reveals three regimes rather than a monotonic transition. Vague adversarial instructions produce moderate accuracy reduction with preserved content engagement. Standard sandbagging and capability-imitation instructions produce positional entropy collapse with partial content engagement. A two-step answer-aware avoidance instruction produces extreme positional collapse, with near-total concentration on a single response position (99.9% and 87.4%) and no measurable content sensitivity. This was the only multi-step instruction tested, and it produced the most extreme shortcut. The attractor position matches each model's content-absent null-prompt default. The effect replicates across both models and four academic domains. Distributional collapse and content engagement can co-occur (50% concordance between screening criteria), indicating that entropy-based screening and difficulty-based content assessment capture partially independent dimensions of response validity. Results suggest that instruction complexity can determine whether adversarial compliance uses content-aware or content-blind mechanisms in small instruction-tuned LLMs under greedy decoding."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Why do small language models underperform? Studying Language Model Saturation via the Softmax Bottleneck",
+    "authors": [
+      "Nathan Godey",
+      "\u00c9ric de la Clergerie",
+      "Beno\u00eet Sagot"
+    ],
+    "year": 2024,
+    "arxiv_id": "2404.07647",
+    "pdf_url": "https://arxiv.org/pdf/2404.07647.pdf",
+    "citations": 22,
+    "abstract": "Recent advances in language modeling consist in pretraining highly parameterized neural networks on extremely large web-mined text corpora. Training and inference with such models can be costly in practice, which incentivizes the use of smaller counterparts. However, it has been observed that smaller models can suffer from saturation, characterized as a drop in performance at some advanced point in training followed by a plateau. In this paper, we find that such saturation can be explained by a mismatch between the hidden dimension of smaller models and the high rank of the target contextual probability distribution. This mismatch affects the performance of the linear prediction head used in such models through the well-known softmax bottleneck phenomenon. We measure the effect of the softmax bottleneck in various settings and find that models based on less than 1000 hidden dimensions tend to adopt degenerate latent representations in late pretraining, which leads to reduced evaluation performance."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Probing and Steering Evaluation Awareness of Language Models",
+    "authors": [
+      "Jord Nguyen",
+      "Khiem Hoang",
+      "Carlo Leonardo Attubato",
+      "Felix Hofst\u00e4tter"
+    ],
+    "year": 2025,
+    "arxiv_id": "2507.01786",
+    "pdf_url": "https://arxiv.org/pdf/2507.01786.pdf",
+    "citations": 16,
+    "abstract": "Language models can distinguish between testing and deployment phases -- a capability known as evaluation awareness. This has significant safety and policy implications, potentially undermining the reliability of evaluations that are central to AI governance frameworks and voluntary industry commitments. In this paper, we study evaluation awareness in Llama-3.3-70B-Instruct. We show that linear probes can separate real-world evaluation and deployment prompts, suggesting that current models internally represent this distinction. We also find that current safety evaluations are correctly classified by the probes, suggesting that they already appear artificial or inauthentic to models. Our findings underscore the importance of ensuring trustworthy evaluations and understanding deceptive capabilities. More broadly, our work showcases how model internals may be leveraged to support blackbox methods in safety audits, especially for future models more competent at evaluation awareness and deception."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "ConvBench: A Multi-Turn Conversation Evaluation Benchmark with Hierarchical Capability for Large Vision-Language Models",
+    "authors": [
+      "Shuo Liu",
+      "Kaining Ying",
+      "Hao Zhang",
+      "Yue Yang",
+      "Yuqi Lin",
+      "Tianle Zhang",
+      "Chuanhao Li",
+      "Yu Qiao"
+    ],
+    "year": 2024,
+    "arxiv_id": "2403.20194",
+    "pdf_url": "https://arxiv.org/pdf/2403.20194.pdf",
+    "citations": 22,
+    "abstract": "This paper presents ConvBench, a novel multi-turn conversation evaluation benchmark tailored for Large Vision-Language Models (LVLMs). Unlike existing benchmarks that assess individual capabilities in single-turn dialogues, ConvBench adopts a three-level multimodal capability hierarchy, mimicking human cognitive processes by stacking up perception, reasoning, and creativity. Each level focuses on a distinct capability, mirroring the cognitive progression from basic perception to logical reasoning and ultimately to advanced creativity. ConvBench comprises 577 meticulously curated multi-turn conversations encompassing 215 tasks reflective of real-world demands. Automatic evaluations quantify response performance at each turn and overall conversation level. Leveraging the capability hierarchy, ConvBench enables precise attribution of conversation mistakes to specific levels. Experimental results reveal a performance gap between multi-modal models, including GPT4-V, and human performance in multi-turn conversations. Additionally, weak fine-grained perception in multi-modal models contributes to reasoning and creation failures. ConvBench serves as a catalyst for further research aimed at enhancing visual dialogues."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Automating expert-level medical reasoning evaluation of large language models",
+    "authors": [
+      "Shuang Zhou",
+      "Wenya Xie",
+      "Jiaxi Li",
+      "Zaifu Zhan",
+      "Meijia Song",
+      "Han Yang",
+      "Cheyenna M. Espinoza",
+      "Lindsay Welton"
+    ],
+    "year": 2025,
+    "arxiv_id": "2507.07988",
+    "pdf_url": "https://arxiv.org/pdf/2507.07988.pdf",
+    "citations": 20,
+    "abstract": "As large language models (LLMs) become increasingly integrated into clinical decision-making, ensuring trustworthy reasoning is paramount. However, current evaluation strategies of LLMs\u2019 medical reasoning capability either suffer from unsatisfactory assessment or poor scalability, and a rigorous benchmark remains absent. To address this, we present MedThink-Bench, a benchmark designed for rigorous and scalable assessment of LLMs\u2019 medical reasoning. MedThink-Bench comprises 500 high-complexity questions spanning ten medical domains, accompanied by expert-authored, step-by-step rationales that elucidate intermediate reasoning processes. Further, we introduce LLM-w-Rationale, an evaluation framework that combines fine-grained rationale assessment with an LLM-as-a-Judge paradigm, enabling expert-level fidelity in evaluating reasoning quality while preserving scalability. Results show that LLM-w-Rationale correlates strongly with expert evaluation (Pearson coefficient up to 0.87) while requiring only 1.4% of the evaluation time. Overall, MedThink-Bench establishes a rigorous and scalable standard for evaluating medical reasoning in LLMs, advancing their safe and responsible deployment in clinical practice."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Automated Creativity Evaluation for Large Language Models: A Reference-Based Approach",
+    "authors": [
+      "Ruizhe Li",
+      "Chiwei Zhu",
+      "Benfeng Xu",
+      "Xiaorui Wang",
+      "Zhendong Mao"
+    ],
+    "year": 2025,
+    "arxiv_id": "2504.15784",
+    "pdf_url": "https://arxiv.org/pdf/2504.15784.pdf",
+    "citations": 21,
+    "abstract": "Creative writing is a key capability of Large Language Models (LLMs), with potential applications in literature, storytelling, and various creative domains. However, evaluating the creativity of machine-generated texts remains a significant challenge, as existing methods either rely on costly manual annotations or fail to align closely with human assessments. In this paper, we propose an effective automated evaluation method based on the Torrance Test of Creative Writing (TTCW), which evaluates creativity as product. Our method employs a reference-based Likert-style approach, scoring generated creative texts relative to high-quality reference texts across various tests. Experimental results demonstrate that our method significantly improves the alignment between LLM evaluations and human assessments, achieving a pairwise accuracy of 0.75 (+15\\%)."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Prometheus: Inducing Fine-grained Evaluation Capability in Language Models",
+    "authors": [
+      "Seungone Kim",
+      "Jamin Shin",
+      "Yejin Cho",
+      "Joel Jang",
+      "S. Longpre",
+      "Hwaran Lee",
+      "Sangdoo Yun",
+      "Seongjin Shin"
+    ],
+    "year": 2023,
+    "arxiv_id": "2310.08491",
+    "pdf_url": "https://arxiv.org/pdf/2310.08491",
+    "citations": 520,
+    "abstract": "Recently, using a powerful proprietary Large Language Model (LLM) (e.g., GPT-4) as an evaluator for long-form responses has become the de facto standard. However, for practitioners with large-scale evaluation tasks and custom criteria in consideration (e.g., child-readability), using proprietary LLMs as an evaluator is unreliable due to the closed-source nature, uncontrolled versioning, and prohibitive costs. In this work, we propose Prometheus, a fully open-source LLM that is on par with GPT-4's evaluation capabilities when the appropriate reference materials (reference answer, score rubric) are accompanied. We first construct the Feedback Collection, a new dataset that consists of 1K fine-grained score rubrics, 20K instructions, and 100K responses and language feedback generated by GPT-4. Using the Feedback Collection, we train Prometheus, a 13B evaluator LLM that can assess any given long-form text based on customized score rubric provided by the user. Experimental results show that Prometheus scores a Pearson correlation of 0.897 with human evaluators when evaluating with 45 customized score rubrics, which is on par with GPT-4 (0.882), and greatly outperforms ChatGPT (0.392). Furthermore, measuring correlation with GPT-4 with 1222 customized score rubrics across four benchmarks (MT Bench, Vicuna Bench, Feedback Bench, Flask Eval) shows similar trends, bolstering Prometheus's capability as an evaluator LLM. Lastly, Prometheus achieves the highest accuracy on two human preference benchmarks (HHH Alignment&MT Bench Human Judgment) compared to open-sourced reward models explicitly trained on human preference datasets, highlighting its potential as an universal reward model. We open-source our code, dataset, and model at https://kaistai.github.io/prometheus/."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Evaluation of Large Language Models as Solution Generators in Complex Optimization",
+    "authors": [
+      "Beichen Huang",
+      "Xingyu Wu",
+      "Yu Zhou",
+      "Jibin Wu",
+      "Liang Feng",
+      "Ran Cheng",
+      "Kay Chen Tan"
+    ],
+    "year": 2025,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 12,
+    "abstract": "Large language models (LLMs) have demonstrated exceptional performance not only in natural language processing tasks but also in a great variety of non-linguistic domains. In diverse optimization scenarios, there is also a rising trend of applying LLMs. However, whether the application of LLMs in complex numerical optimization problems is genuinely beneficial remains unexplored. This paper aims to provide a comprehensive evaluation of LLMs in optimization, encompassing both discrete and continuous optimization problems to evaluate their effectiveness and unique contributions in this field. Our findings reveal the limitations and future possibilities of LLMs in optimization. Specifically, despite their significant computational power, LLMs still significantly underperform in numerical optimization tasks, largely due to a mismatch between the problem domain and their processing capabilities. However, while LLMs may not be optimal for traditional numerical optimization, their broader potential remains promising. Notably, LLMs can assist numerical optimizers by reducing reliance on domain-specific knowledge through prompt processing and by solving problems in non-numerical domains. To the best of our knowledge, this work presents the first systematic evaluation of LLMs for numerical optimization. Our findings pave the way for a deeper understanding of LLMs\u2019 role in optimization and guide future application of LLMs in a wide range of scenarios."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Token Pruning in Multimodal Large Language Models: Are We Solving the Right Problem?",
+    "authors": [
+      "Zichen Wen",
+      "Yifeng Gao",
+      "Weijia Li",
+      "Conghui He",
+      "Linfeng Zhang"
+    ],
+    "year": 2025,
+    "arxiv_id": "2502.11501",
+    "pdf_url": "https://arxiv.org/pdf/2502.11501.pdf",
+    "citations": 74,
+    "abstract": "Multimodal large language models (MLLMs) have shown remarkable performance for cross-modal understanding and generation, yet still suffer from severe inference costs. Recently, abundant works have been proposed to solve this problem with token pruning, which identifies the redundant tokens in MLLMs and then prunes them to reduce the computation and KV storage costs, leading to significant acceleration without training. While these methods claim efficiency gains, critical questions about their fundamental design and evaluation remain unanswered: Why do many existing approaches underperform even compared to naive random token selection? Are attention-based scoring sufficient for reliably identifying redundant tokens? Is language information really helpful during token pruning? What makes a good trade-off between token importance and duplication? Are current evaluation protocols comprehensive and unbiased? The ignorance of previous research on these problems hinders the long-term development of token pruning. In this paper, we answer these questions one by one, providing insights into the design of future token pruning methods."
+  },
+  {
+    "source": "arxiv",
+    "title": "Prompt-Activation Duality: Improving Activation Steering via Attention-Level Interventions",
+    "authors": [
+      "Diancheng Kang",
+      "Zheyuan Liu",
+      "Ningshan Ma",
+      "Yue Huang",
+      "Zhaoxuan Tan",
+      "Meng Jiang"
+    ],
+    "year": 2026,
+    "arxiv_id": "2605.10664v2",
+    "pdf_url": "https://arxiv.org/pdf/2605.10664v2",
+    "abstract": "Activation steering controls language model behavior by adding directions to internal representations at inference time, but standard residual-stream steering can fail in stateful dialogue. We identify KV-cache contamination as a key failure mode: steered token states are stored and repeatedly reused, turning a local perturbation into cumulative coherence degradation. To address this challenge, we propose Gated Cropped Attention-Delta steering (GCAD), which extracts steering signals from system-prompt contributions to self-attention and applies them with token-level gating. Across persona-steering experiments, GCAD preserves trait control while substantially improving long-horizon coherence. On the main multi-turn benchmark, GCAD improves average coherence drift from -18.6 to -1.9 and raises turn-10 trait expression from 78.0 to 93.1. These results suggest that activation steering becomes more reliable when interventions follow the prompt-mediated pathways that models already use for behavioral control."
+  },
+  {
+    "source": "arxiv",
+    "title": "Depth-Wise Activation Steering for Honest Language Models",
+    "authors": [
+      "Gracjan G\u00f3ral",
+      "Marysia Winkels",
+      "Steven Basart"
+    ],
+    "year": 2025,
+    "arxiv_id": "2512.07667v1",
+    "pdf_url": "https://arxiv.org/pdf/2512.07667v1",
+    "abstract": "Large language models sometimes assert falsehoods despite internally representing the correct answer, failures of honesty rather than accuracy, which undermines auditability and safety. Existing approaches largely optimize factual correctness or depend on retraining and brittle single-layer edits, offering limited leverage over truthful reporting. We present a training-free activation steering method that weights steering strength across network depth using a Gaussian schedule. On the MASK benchmark, which separates honesty from knowledge, we evaluate seven models spanning the LLaMA, Qwen, and Mistral families and find that Gaussian scheduling improves honesty over no-steering and single-layer baselines in six of seven models. Equal-budget ablations on LLaMA-3.1-8B-Instruct and Qwen-2.5-7B-Instruct show the Gaussian schedule outperforms random, uniform, and box-filter depth allocations, indicating that how intervention is distributed across depth materially affects outcomes beyond total strength. The method is simple, model-agnostic, requires no finetuning, and provides a low-cost control knob for eliciting truthful reporting from models' existing capabilities.",
+    "citations": 6
+  },
+  {
+    "source": "arxiv",
+    "title": "All Languages Matter: On the Multilingual Safety of Large Language Models",
+    "authors": [
+      "Wenxuan Wang",
+      "Zhaopeng Tu",
+      "Chang Chen",
+      "Youliang Yuan",
+      "Jen-tse Huang",
+      "Wenxiang Jiao",
+      "Michael R. Lyu"
+    ],
+    "year": 2023,
+    "arxiv_id": "2310.00905v2",
+    "pdf_url": "https://arxiv.org/pdf/2310.00905v2",
+    "abstract": "Safety lies at the core of developing and deploying large language models (LLMs). However, previous safety benchmarks only concern the safety in one language, e.g. the majority language in the pretraining data such as English. In this work, we build the first multilingual safety benchmark for LLMs, XSafety, in response to the global deployment of LLMs in practice. XSafety covers 14 kinds of commonly used safety issues across 10 languages that span several language families. We utilize XSafety to empirically study the multilingual safety for 4 widely-used LLMs, including both close-API and open-source models. Experimental results show that all LLMs produce significantly more unsafe responses for non-English queries than English ones, indicating the necessity of developing safety alignment for non-English languages. In addition, we propose several simple and effective prompting methods to improve the multilingual safety of ChatGPT by evoking safety knowledge and improving cross-lingual generalization of safety alignment. Our prompting method can significantly reduce the ratio of unsafe responses from 19.1% to 9.7% for non-English queries. We release our data at https://github.com/Jarviswang94/Multilingual_safety_benchmark."
+  },
+  {
+    "source": "arxiv",
+    "title": "BarrierSteer: LLM Safety via Learning Barrier Steering",
+    "authors": [
+      "Thanh Q. Tran",
+      "Arun Verma",
+      "Kiwan Wong",
+      "Bryan Kian Hsiang Low",
+      "Daniela Rus",
+      "Wei Xiao"
+    ],
+    "year": 2026,
+    "arxiv_id": "2602.20102v2",
+    "pdf_url": "https://arxiv.org/pdf/2602.20102v2",
+    "abstract": "Despite the strong performance of large language models (LLMs) across diverse tasks, their susceptibility to adversarial attacks and unsafe content generation remains a significant obstacle to deployment, particularly in high-stakes settings. Addressing this challenge requires safety mechanisms that are both practically effective and theoretically grounded. In this paper, we introduce BarrierSteer, a novel inference-time framework that improves response safety by embedding learned nonlinear safety constraints directly into the model's latent representation space. BarrierSteer treats hidden-state safety classifiers as Control Barrier Functions (CBFs), enabling constraint-guided steering of unsafe latent trajectories during generation. By composing multiple safety constraints through efficient constraint merging without modifying the underlying LLM parameters, BarrierSteer preserves model utility. We provide theoretical results showing that applying CBFs in the latent space yields a principled, modular, and computationally efficient approach for steering with respect to learned safety constraints, with guarantees conditional on the learned barriers capturing the intended safety property. Our extensive experimental results across multiple model families and datasets demonstrate that BarrierSteer substantially reduces adversarial attack success rates and unsafe generations, outperforming the existing method. The code is available in our \\href{https://github.com/thanhquangtran/BarrierSteer}{GitHub repository}."
+  },
+  {
+    "source": "arxiv",
+    "title": "Head-Specific Intervention Can Induce Misaligned AI Coordination in Large Language Models",
+    "authors": [
+      "Paul Darm",
+      "Annalisa Riccardi"
+    ],
+    "year": 2025,
+    "arxiv_id": "2502.05945v3",
+    "pdf_url": "https://arxiv.org/pdf/2502.05945v3",
+    "abstract": "Robust alignment guardrails for large language models (LLMs) are becoming increasingly important with their widespread application. In contrast to previous studies, we demonstrate that inference-time activation interventions can bypass safety alignments and effectively steer model generations towards harmful AI coordination. Our method applies fine-grained interventions at specific attention heads, which we identify by probing each head in a simple binary choice task. We then show that interventions on these heads generalise to the open-ended generation setting, effectively circumventing safety guardrails. We demonstrate that intervening on a few attention heads is more effective than intervening on full layers or supervised fine-tuning. We further show that only a few example completions are needed to compute effective steering directions, which is an advantage over classical fine-tuning. We also demonstrate that applying interventions in the negative direction can prevent a common jailbreak attack. Our results suggest that, at the attention head level, activations encode fine-grained linearly separable behaviours. Practically, the approach offers a straightforward methodology to steer large language model behaviour, which could be extended to diverse domains beyond safety, requiring fine-grained control over the model output. The code and datasets for this study can be found on https://github.com/PaulDrm/targeted_intervention."
+  },
+  {
+    "source": "arxiv",
+    "title": "LLM-as-a-Judge: Rapid Evaluation of Legal Document Recommendation for Retrieval-Augmented Generation",
+    "authors": [
+      "Anu Pradhan",
+      "Alexandra Ortan",
+      "Apurv Verma",
+      "Madhavan Seshadri"
+    ],
+    "year": 2025,
+    "arxiv_id": "2509.12382v1",
+    "pdf_url": "https://arxiv.org/pdf/2509.12382v1",
+    "abstract": "The evaluation bottleneck in recommendation systems has become particularly acute with the rise of Generative AI, where traditional metrics fall short of capturing nuanced quality dimensions that matter in specialized domains like legal research. Can we trust Large Language Models to serve as reliable judges of their own kind? This paper investigates LLM-as-a-Judge as a principled approach to evaluating Retrieval-Augmented Generation systems in legal contexts, where the stakes of recommendation quality are exceptionally high.   We tackle two fundamental questions that determine practical viability: which inter-rater reliability metrics best capture the alignment between LLM and human assessments, and how do we conduct statistically sound comparisons between competing systems? Through systematic experimentation, we discover that traditional agreement metrics like Krippendorff's alpha can be misleading in the skewed distributions typical of AI system evaluations. Instead, Gwet's AC2 and rank correlation coefficients emerge as more robust indicators for judge selection, while the Wilcoxon Signed-Rank Test with Benjamini-Hochberg corrections provides the statistical rigor needed for reliable system comparisons.   Our findings suggest a path toward scalable, cost-effective evaluation that maintains the precision demanded by legal applications, transforming what was once a human-intensive bottleneck into an automated, yet statistically principled, evaluation framework."
+  },
+  {
+    "source": "arxiv",
+    "title": "EmoShift: Lightweight Activation Steering for Enhanced Emotion-Aware Speech Synthesis",
+    "authors": [
+      "Li Zhou",
+      "Hao Jiang",
+      "Junjie Li",
+      "Tianrui Wang",
+      "Haizhou Li"
+    ],
+    "year": 2026,
+    "arxiv_id": "2601.22873v1",
+    "pdf_url": "https://arxiv.org/pdf/2601.22873v1",
+    "abstract": "Achieving precise and controllable emotional expression is crucial for producing natural and context-appropriate speech in text-to-speech (TTS) synthesis. However, many emotion-aware TTS systems, including large language model (LLM)-based designs, rely on scaling fixed emotion embeddings or external guidance, limiting their ability to model emotion-specific latent characteristics. To address this gap, we present EmoShift, a lightweight activation-steering framework incorporating a EmoSteer layer, which learns a steering vector for each target emotion in the output embedding space to capture its latent offset and maintain stable, appropriate expression across utterances and categories. With only 10M trainable parameters,less than 1/30 of full fine-tuning, EmoShift outperforms zero-shot and fully fine-tuned baselines in objective and subjective evaluations, enhancing emotional expressiveness while preserving naturalness and speaker similarity. Further analysis confirms the proposed EmoSteer layer's effectiveness and reveals its potential for controllable emotional intensity in speech synthesis."
+  },
+  {
+    "source": "arxiv",
+    "title": "Towards Reliable Evaluation of Behavior Steering Interventions in LLMs",
+    "authors": [
+      "Itamar Pres",
+      "Laura Ruis",
+      "Ekdeep Singh Lubana",
+      "David Krueger"
+    ],
+    "year": 2024,
+    "arxiv_id": "2410.17245v1",
+    "pdf_url": "https://arxiv.org/pdf/2410.17245v1",
+    "abstract": "Representation engineering methods have recently shown promise for enabling efficient steering of model behavior. However, evaluation pipelines for these methods have primarily relied on subjective demonstrations, instead of quantitative, objective metrics. We aim to take a step towards addressing this issue by advocating for four properties missing from current evaluations: (i) contexts sufficiently similar to downstream tasks should be used for assessing intervention quality; (ii) model likelihoods should be accounted for; (iii) evaluations should allow for standardized comparisons across different target behaviors; and (iv) baseline comparisons should be offered. We introduce an evaluation pipeline grounded in these criteria, offering both a quantitative and visual analysis of how effectively a given method works. We use this pipeline to evaluate two representation engineering methods on how effectively they can steer behaviors such as truthfulness and corrigibility, finding that some interventions are less effective than previously reported."
+  },
+  {
+    "source": "arxiv",
+    "title": "Trojan Activation Attack: Red-Teaming Large Language Models using Activation Steering for Safety-Alignment",
+    "authors": [
+      "Haoran Wang",
+      "Kai Shu"
+    ],
+    "year": 2023,
+    "arxiv_id": "2311.09433v3",
+    "pdf_url": "https://arxiv.org/pdf/2311.09433v3",
+    "abstract": "To ensure AI safety, instruction-tuned Large Language Models (LLMs) are specifically trained to ensure alignment, which refers to making models behave in accordance with human intentions. While these models have demonstrated commendable results on various safety benchmarks, the vulnerability of their safety alignment has not been extensively studied. This is particularly troubling given the potential harm that LLMs can inflict. Existing attack methods on LLMs often rely on poisoned training data or the injection of malicious prompts. These approaches compromise the stealthiness and generalizability of the attacks, making them susceptible to detection. Additionally, these models often demand substantial computational resources for implementation, making them less practical for real-world applications. In this work, we study a different attack scenario, called Trojan Activation Attack (TA^2), which injects trojan steering vectors into the activation layers of LLMs. These malicious steering vectors can be triggered at inference time to steer the models toward attacker-desired behaviors by manipulating their activations. Our experiment results on four primary alignment tasks show that TA^2 is highly effective and adds little or no overhead to attack efficiency. Additionally, we discuss potential countermeasures against such activation attacks."
+  },
+  {
+    "source": "arxiv",
+    "title": "MetaSC: Test-Time Safety Specification Optimization for Language Models",
+    "authors": [
+      "V\u00edctor Gallego"
+    ],
+    "year": 2025,
+    "arxiv_id": "2502.07985v2",
+    "pdf_url": "https://arxiv.org/pdf/2502.07985v2",
+    "abstract": "We propose a novel dynamic safety framework that optimizes language model (LM) safety reasoning at inference time without modifying model weights. Building on recent advances in self-critique methods, our approach leverages a meta-critique mechanism that iteratively updates safety prompts-termed specifications-to drive the critique and revision process adaptively. This test-time optimization not only improves performance against adversarial jailbreak requests but also in diverse general safety-related tasks, such as avoiding moral harm or pursuing honest responses. Our empirical evaluations across several language models demonstrate that dynamically optimized safety prompts yield significantly higher safety scores compared to fixed system prompts and static self-critique defenses. Code released at https://github.com/vicgalle/meta-self-critique.git ."
+  },
+  {
+    "source": "arxiv",
+    "title": "Extending Activation Steering to Broad Skills and Multiple Behaviours",
+    "authors": [
+      "Teun van der Weij",
+      "Massimo Poesio",
+      "Nandi Schoots"
+    ],
+    "year": 2024,
+    "arxiv_id": "2403.05767v1",
+    "pdf_url": "https://arxiv.org/pdf/2403.05767v1",
+    "abstract": "Current large language models have dangerous capabilities, which are likely to become more problematic in the future. Activation steering techniques can be used to reduce risks from these capabilities. In this paper, we investigate the efficacy of activation steering for broad skills and multiple behaviours. First, by comparing the effects of reducing performance on general coding ability and Python-specific ability, we find that steering broader skills is competitive to steering narrower skills. Second, we steer models to become more or less myopic and wealth-seeking, among other behaviours. In our experiments, combining steering vectors for multiple different behaviours into one steering vector is largely unsuccessful. On the other hand, injecting individual steering vectors at different places in a model simultaneously is promising."
+  },
+  {
+    "source": "arxiv",
+    "title": "Safety Arithmetic: A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations",
+    "authors": [
+      "Rima Hazra",
+      "Sayan Layek",
+      "Somnath Banerjee",
+      "Soujanya Poria"
+    ],
+    "year": 2024,
+    "arxiv_id": "2406.11801v2",
+    "pdf_url": "https://arxiv.org/pdf/2406.11801v2",
+    "abstract": "Ensuring the safe alignment of large language models (LLMs) with human values is critical as they become integral to applications like translation and question answering. Current alignment methods struggle with dynamic user intentions and complex objectives, making models vulnerable to generating harmful content. We propose Safety Arithmetic, a training-free framework enhancing LLM safety across different scenarios: Base models, Supervised fine-tuned models (SFT), and Edited models. Safety Arithmetic involves Harm Direction Removal to avoid harmful content and Safety Alignment to promote safe responses. Additionally, we present NoIntentEdit, a dataset highlighting edit instances that could compromise model safety if used unintentionally. Our experiments show that Safety Arithmetic significantly improves safety measures, reduces over-safety, and maintains model utility, outperforming existing methods in ensuring safe content generation."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Activation Space Interventions Can Be Transferred Between Large Language Models",
+    "authors": [
+      "Narmeen Oozeer",
+      "Dhruv Nathawani",
+      "Nirmalendu Prakash",
+      "Michael Lan",
+      "Abir Harrasse",
+      "Amirali Abdullah"
+    ],
+    "year": 2025,
+    "arxiv_id": "2503.04429",
+    "pdf_url": "https://arxiv.org/pdf/2503.04429.pdf",
+    "citations": 13,
+    "abstract": "The study of representation universality in AI models reveals growing convergence across domains, modalities, and architectures. However, the practical applications of representation universality remain largely unexplored. We bridge this gap by demonstrating that safety interventions can be transferred between models through learned mappings of their shared activation spaces. We demonstrate this approach on two well-established AI safety tasks: backdoor removal and refusal of harmful prompts, showing successful transfer of steering vectors that alter the models'outputs in a predictable way. Additionally, we propose a new task, \\textit{corrupted capabilities}, where models are fine-tuned to embed knowledge tied to a backdoor. This tests their ability to separate useful skills from backdoors, reflecting real-world challenges. Extensive experiments across Llama, Qwen and Gemma model families show that our method enables using smaller models to efficiently align larger ones. Furthermore, we demonstrate that autoencoder mappings between base and fine-tuned models can serve as reliable ``lightweight safety switches\", allowing dynamic toggling between model behaviors."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Trojan Activation Attack: Red-Teaming Large Language Models using Steering Vectors for Safety-Alignment",
+    "authors": [
+      "Haoran Wang",
+      "Kai Shu"
+    ],
+    "year": 2023,
+    "arxiv_id": "2311.09433",
+    "pdf_url": "https://arxiv.org/pdf/2311.09433.pdf",
+    "citations": 32,
+    "abstract": "To ensure AI safety, instruction-tuned Large Language Models (LLMs) are specifically trained to ensure alignment, which refers to making models behave in accordance with human intentions. While these models have demonstrated commendable results on various safety benchmarks, the vulnerability of their safety alignment has not been extensively studied. This is particularly troubling given the potential harm that LLMs can inflict. Existing attack methods on LLMs often rely on poisoned training data or the injection of malicious prompts. These approaches compromise the stealthiness and generalizability of the attacks, making them susceptible to detection. Additionally, these models often demand substantial computational resources for implementation, making them less practical for real-world applications. In this work, we study a different attack scenario, called Trojan Activation Attack (TA2), which injects trojan steering vectors into the activation layers of LLMs. These malicious steering vectors can be triggered at inference time to steer the models toward attacker-desired behaviors by manipulating their activations. Our experiment results on four primary alignment tasks show that TA2 is highly effective and adds little or no overhead to attack efficiency. Additionally, we discuss potential countermeasures against such activation attacks."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Backdoor Activation Attack: Attack Large Language Models using Activation Steering for Safety-Alignment",
+    "authors": [
+      "Haoran Wang",
+      "Kai Shu"
+    ],
+    "year": 2023,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 33,
+    "abstract": ""
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models",
+    "authors": [
+      "Chen Xiong",
+      "Zhiyuan He",
+      "Pin-Yu Chen",
+      "Ching-Yun Ko",
+      "Tsung-Yi Ho"
+    ],
+    "year": 2026,
+    "arxiv_id": "2602.04896",
+    "pdf_url": "https://arxiv.org/pdf/2602.04896.pdf",
+    "citations": 5,
+    "abstract": "Activation steering is a practical post-training model alignment technique to enhance the utility of Large Language Models (LLMs). Prior to deploying a model as a service, developers can steer a pre-trained model toward specific behavioral objectives, such as compliance or instruction adherence, without the need for retraining. This process is as simple as adding a steering vector to the model's internal representations. However, this capability unintentionally introduces critical and under-explored safety risks. We identify a phenomenon termed Steering Externalities, where steering vectors derived from entirely benign datasets-such as those enforcing strict compliance or specific output formats like JSON-inadvertently erode safety guardrails. Experiments reveal that these interventions act as a force multiplier, creating new vulnerabilities to jailbreaks and increasing attack success rates to over 80% on standard benchmarks by bypassing the initial safety alignment. Ultimately, our results expose a critical blind spot in deployment: benign activation steering systematically erodes the\"safety margin,\"rendering models more vulnerable to black-box attacks and proving that inference-time utility improvements must be rigorously audited for unintended safety externalities."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Cultural Value Alignment Via Latent Activation Steering in Large Language Models",
+    "authors": [
+      "Trung-Anh Dang",
+      "Sarah Masud"
+    ],
+    "year": 2026,
+    "arxiv_id": "2605.26365",
+    "pdf_url": "https://arxiv.org/pdf/2605.26365.pdf",
+    "citations": 0,
+    "abstract": "Large Language Models (LLMs) often exhibit homogenized cultural perspectives. While the World Values Survey (WVS) provides a gold standard for mapping human values, traditional direct prompting of LLMs on WVS often fails to access the model's latent cultural depth, leading to safety-aligned refusals or neutral responses. Here, we propose a generalizable framework for cultural evaluation and intervention that transitions from abstract queries to scenario-based behavioral probing. By extracting implicit token probabilities across 300 situational dilemmas, we bypass surface-level alignment to map the latent coordinates of LLMs cultural value. We further introduce activation steering to shift these internal alignments during the forward pass without retraining. Across multiple LLMs, we find substantial variation in adaptability and uncover a consistent phenomenon of latent entanglement, where interventions along one cultural dimension induce shifts along another. These results suggest that cultural values are encoded as coupled structures, limiting precise alignment. This work establishes a computationally efficient framework for cultural steering, highlighting the structural complexities when navigating global value with LLMs."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Activation Steering for Masked Diffusion Language Models",
+    "authors": [
+      "Adi Shnaidman",
+      "Erin Feiglin",
+      "Osher Yaari",
+      "Efrat Mentel",
+      "Amit Levi",
+      "R. Lapid"
+    ],
+    "year": 2025,
+    "arxiv_id": "2512.24143",
+    "pdf_url": "https://arxiv.org/pdf/2512.24143.pdf",
+    "citations": 4,
+    "abstract": "Masked diffusion language models (MDLMs) generate text via iterative masked-token denoising, enabling mask-parallel decoding and distinct controllability and efficiency tradeoffs from autoregressive LLMs. Yet, efficient representation-level mechanisms for inference-time control in MDLMs remain largely unexplored. To address this gap, we introduce an activation steering primitive for MDLMs: we extract a single low-dimensional direction from contrastive prompt sets using one prompt-only forward pass, and apply a global intervention on residual-stream activations throughout reverse diffusion, without performing optimization or altering the diffusion sampling procedure. Using safety refusal as a deployment-relevant case study, we find that refusal behavior in multiple MDLMs is governed by a consistent, approximately one-dimensional activation subspace. Applying the corresponding direction yields large and systematic behavioral shifts and is substantially more effective than prompt-based and optimization-based baselines. We further uncover diffusion-specific accessibility: effective directions can be extracted not only from post-instruction tokens, but also from pre-instruction tokens that are typically ineffective in autoregressive models due to causal attention. Ablations localize maximal leverage to early denoising steps and mid-to-late transformer layers, with early diffusion blocks contributing disproportionately. Finally, in an MDLM trained on English and Chinese, extracted directions transfer strongly between English and Chinese, but do not reliably generalize to an autoregressive architecture, highlighting architecture-dependent representations of safety constraints."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Internal Activation Revision: Safeguarding Vision Language Models Without Parameter Update",
+    "authors": [
+      "Qing Li",
+      "Jiahui Geng",
+      "Zongxiong Chen",
+      "Kun Song",
+      "Lei Ma",
+      "Fakhri Karray"
+    ],
+    "year": 2025,
+    "arxiv_id": "2501.16378",
+    "pdf_url": "https://arxiv.org/pdf/2501.16378.pdf",
+    "citations": 15,
+    "abstract": "Warning: This paper contains offensive content that may disturb some readers. Vision-language models (VLMs) demonstrate strong multimodal capabilities but have been found to be more susceptible to generating harmful content compared to their backbone large language models (LLMs). Our investigation reveals that the integration of images significantly shifts the model's internal activations during the forward pass, diverging from those triggered by textual input. Moreover, the safety alignments of LLMs embedded within VLMs are not sufficiently robust to handle the activations discrepancies, making the models vulnerable to even the simplest jailbreaking attacks. To address this issue, we propose an internal activation revision approach that efficiently revises activations during generation, steering the model toward safer outputs. Our framework incorporates revisions at both the layer and head levels, offering control over the model's generation at varying levels of granularity. In addition, we explore three strategies for constructing positive and negative samples and two approaches for extracting revision vectors, resulting in different variants of our method. Comprehensive experiments demonstrate that the internal activation revision method significantly improves the safety of widely used VLMs, reducing attack success rates by an average of 48.94%, 34.34%, 43.92%, and 52.98% on SafeBench, Safe-Unsafe, Unsafe, and MM-SafetyBench, respectively, while minimally impacting model helpfulness."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Activation Steering Decoding: Mitigating Hallucination in Large Vision-Language Models through Bidirectional Hidden State Intervention",
+    "authors": [
+      "Zhiyang Chen",
+      "Yousong Zhu",
+      "Yufei Zhan",
+      "Ailin Deng",
+      "Zhirui Chen",
+      "Bryan Hooi. 2024",
+      "Seeing",
+      "Chaoya Jiang"
+    ],
+    "year": 2025,
+    "arxiv_id": null,
+    "pdf_url": "",
+    "citations": 32,
+    "abstract": "Large Vision-Language Models (LVLMs) have demonstrated impressive capabilities in multi-modal understanding, but they frequently suffer from hallucination - generating content inconsistent with visual inputs. In this work, we explore a novel perspective on hallucination mitigation by examining the intermediate activations of LVLMs during generation. Our investigation reveals that hallucinated content manifests as distinct, identifiable patterns in the model\u2019s hidden state space. Motivated by this finding, we propose A ctivation S teering D ecoding (ASD), a training-free approach that mitigates hallucination through targeted intervention in the model\u2019s intermediate activations. ASD operates by first identifying directional patterns of hallucination in the activation space using a small calibration set, then employing a contrast decoding mechanism that computes the difference between positive and negative steering predictions. This approach effectively suppresses hallucination patterns while preserving the model\u2019s general capabilities. Extensive experiments demonstrate that our method significantly reduces hallucination across multiple benchmarks while maintaining performance on general visual understanding tasks. Notably, our approach requires no model re-training or architectural modifications, making it readily applicable to existing deployed models."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering",
+    "authors": [
+      "Marco Valentino",
+      "Geonhee Kim",
+      "Dhairya Dalal",
+      "Zhixue Zhao",
+      "Andr\u00e9 Freitas"
+    ],
+    "year": 2025,
+    "arxiv_id": "2505.12189",
+    "pdf_url": "https://arxiv.org/pdf/2505.12189.pdf",
+    "citations": 18,
+    "abstract": "Large language models (LLMs) exhibit reasoning biases, often conflating content plausibility with formal logical validity. This can lead to wrong inferences in critical domains, where plausible arguments are incorrectly deemed logically valid or vice versa. This paper investigates how content biases on reasoning can be mitigated through activation steering, an inference-time technique that modulates internal activations. Specifically, after localising the layers responsible for formal and plausible inference, we investigate activation steering on a controlled syllogistic reasoning task, designed to disentangle formal validity from content plausibility. An extensive empirical analysis reveals that contrastive steering methods consistently support linear control over content biases. However, a static approach is insufficient to debias all the tested models. We then investigate how to control content effects by dynamically determining the steering parameters through fine-grained conditional methods. By introducing a novel kNN-based conditional approach (K-CAST), we demonstrate that conditional steering can effectively reduce biases on unresponsive models, achieving up to 15% absolute improvement in formal reasoning accuracy. Finally, we found that steering for content effects is robust to prompt variations, incurs minimal side effects on multilingual language modeling capabilities, and can partially generalize to different reasoning tasks. In practice, we demonstrate that activation-level interventions offer a scalable inference-time strategy for enhancing the robustness of LLMs, contributing towards more systematic and unbiased reasoning capabilities"
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Beyond Linear Probes: Dynamic Safety Monitoring for Language Models",
+    "authors": [
+      "James Oldfield",
+      "Philip H. S. Torr",
+      "Ioannis Patras",
+      "A. Bibi",
+      "Fazl Barez"
+    ],
+    "year": 2025,
+    "arxiv_id": "2509.26238",
+    "pdf_url": "https://arxiv.org/pdf/2509.26238.pdf",
+    "citations": 10,
+    "abstract": "Monitoring large language models'(LLMs) activations is an effective way to detect harmful requests before they lead to unsafe outputs. However, traditional safety monitors often require the same amount of compute for every query. This creates a trade-off: expensive monitors waste resources on easy inputs, while cheap ones risk missing subtle cases. We argue that safety monitors should be flexible--costs should rise only when inputs are difficult to assess, or when more compute is available. To achieve this, we introduce Truncated Polynomial Classifiers (TPCs), a natural extension of linear probes for dynamic activation monitoring. Our key insight is that polynomials can be trained and evaluated progressively, term-by-term. At test-time, one can early-stop for lightweight monitoring, or use more terms for stronger guardrails when needed. TPCs provide two modes of use. First, as a safety dial: by evaluating more terms, developers and regulators can\"buy\"stronger guardrails from the same model. Second, as an adaptive cascade: clear cases exit early after low-order checks, and higher-order guardrails are evaluated only for ambiguous inputs, reducing overall monitoring costs. On WildGuardMix, across 4 models with up to 30B parameters, we show that TPCs compete with or outperform MLP-based probe baselines of the same size for harmful prompt classification, all the while being more interpretable than their black-box counterparts. Our code is available at http://github.com/james-oldfield/tpc."
+  },
+  {
+    "source": "semanticscholar",
+    "title": "Interpretable Steering of Large Language Models with Feature Guided Activation Additions",
+    "authors": [
+      "S. Soo",
+      "Chen Guang",
+      "Wesley Teng",
+      "Chandrasekaran Balaganesh",
+      "Guoxia Tan",
+      "Yang Ming"
+    ],
+    "year": 2025,
+    "arxiv_id": "2501.09929",
+    "pdf_url": "https://arxiv.org/pdf/2501.09929.pdf",
+    "citations": 33,
+    "abstract": "Effective and reliable control over large language model (LLM) behavior is a significant challenge. While activation steering methods, which add steering vectors to a model's hidden states, are a promising approach, existing techniques often lack precision and interpretability in how they influence model outputs. We introduce Feature Guided Activation Additions (FGAA), a novel activation steering method that leverages insights from Contrastive Activation Addition (CAA) and Sparse Autoencoder-Targeted Steering (SAE-TS). By operating in the latent space of a Sparse Autoencoder (SAE) and employing optimization techniques to select desired SAE features, FGAA constructs precise steering vectors that provide better steering effects while maintaining coherence of steered model outputs. In this regard, evaluations on Gemma-2-2B and Gemma-2-9B models across various steering tasks demonstrate that FGAA outperforms existing steering methods of CAA, SAE decoder steering, and SAE-TS. Our results also highlight important trade-offs between steering scale and general model capabilities that are consistent across all tested steering methods."
+  }
+]
